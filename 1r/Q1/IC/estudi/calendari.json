@@ -142,6 +142,17 @@
   },
   {
     "asignatura" : "IC",
+    "externo" : "atenea-ev-23022327",
+    "fecha" : "2026-12-04T13:35:00Z",
+    "hecho" : false,
+    "id" : "72B90E85-F16E-4564-8AE1-2D71B2C24C9E",
+    "notas" : "",
+    "tipo" : "tarea",
+    "titulo" : "Prova prèvia Pràctica 5",
+    "url" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527337"
+  },
+  {
+    "asignatura" : "IC",
     "externo" : "atenea-ev-22865747",
     "fecha" : "2026-12-06T22:59:00Z",
     "hecho" : false,

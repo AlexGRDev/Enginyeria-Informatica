@@ -1,6 +1,6 @@
 # Guia docent: IC
 
-_Font: api.fib.upc.edu, descarregada el 2026-10-26._
+_Font: api.fib.upc.edu, descarregada el 2026-12-01._
 
 ## Actes Avaluatius
 
@@ -2104,16 +2104,6 @@ no
 #### Email
 
 eduardo.tommy.lopez@upc.edu
-
-#### Is Responsable
-
-no
-
-### Enric Morancho Llena
-
-#### Email
-
-enricm@ac.upc.edu
 
 #### Is Responsable
 
