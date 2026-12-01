@@ -3,7 +3,7 @@
 <!-- kiwi-gei:estat:inici -->
 ## Nota si el examen fuera hoy
 
-Generado por Kiwi GEI el 2026-11-24. Objetivo: **5,5**. Próximo examen: Parcial 2 F, 2026-12-23 (en 29 días).
+Generado por Kiwi GEI el 2026-12-01. Objetivo: **5,5**. Próximo examen: Parcial 2 F, 2026-12-23 (en 22 días).
 
 **Estimación: 1,1 / 10** (-4,4 respecto al objetivo). Cobertura del temario evaluada: 100 %. Pesimista (lo no evaluado cuenta 0): 1,1.
 
