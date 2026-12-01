@@ -646,6 +646,14 @@
       "id" : "4A58DBE2-A14F-48F1-8812-C4FB683923E2",
       "origen" : "2026-11-25|PRO1|16:00",
       "tipo" : "L"
+    },
+    {
+      "code" : "PRO1",
+      "fecha" : "2026-12-01T16:00:00Z",
+      "horas" : 2,
+      "id" : "C6307085-35BF-4BA5-A4EF-C8CEFCFBF0CA",
+      "origen" : "2026-12-01|PRO1|17:00",
+      "tipo" : "T"
     }
   ],
   "notas" : {
