@@ -286,5 +286,205 @@
     "notas" : "Finales terminados (F el 18 ene). Retoma el orden de CONTEXT.md.",
     "tipo" : "estudio",
     "titulo" : "[PwnCollage] Ritmo completo: Reverse Engineering, Memory Errors, Sandboxing"
+  },
+  {
+    "fecha" : "2026-11-26T04:53:00Z",
+    "hecho" : false,
+    "id" : "12AB0905-37C0-4045-AD3F-75375ADCAB20",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527415",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 10"
+  },
+  {
+    "fecha" : "2026-11-29T22:59:00Z",
+    "hecho" : false,
+    "id" : "D70190F6-9FEE-4EA0-B5A3-7CD4ECEB74E7",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527423",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 11"
+  },
+  {
+    "fecha" : "2026-11-22T04:53:00Z",
+    "hecho" : false,
+    "id" : "366D2C67-881A-4F81-85EE-09722C138E3E",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527415",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 10"
+  },
+  {
+    "fecha" : "2026-11-29T22:59:00Z",
+    "hecho" : false,
+    "id" : "18807427-33A1-45D4-913D-D62B8124CCB6",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527423",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 11"
+  },
+  {
+    "fecha" : "2026-11-25T22:59:00Z",
+    "hecho" : false,
+    "id" : "BEBC6F38-023C-4386-B184-78AC07BC8589",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/choice\/view.php?id=5562671",
+    "tipo" : "tarea",
+    "titulo" : "[FM] Revisió del primer parcial FM"
+  },
+  {
+    "fecha" : "2026-11-26T12:40:00Z",
+    "hecho" : false,
+    "id" : "0327AC41-A7B8-4B95-B42E-291C4087675D",
+    "notas" : "Plan automático de Kiwi GEI",
+    "tipo" : "tarea",
+    "titulo" : "[F] Flashcards F (30 s por tarjeta)"
+  },
+  {
+    "fecha" : "2026-11-27T12:40:00Z",
+    "hecho" : false,
+    "id" : "DF0580BD-1847-4026-A296-9F75C23DAD89",
+    "notas" : "Plan automático de Kiwi GEI",
+    "tipo" : "tarea",
+    "titulo" : "[F] Flashcards F (30 s por tarjeta)"
+  },
+  {
+    "fecha" : "2026-12-06T22:59:00Z",
+    "hecho" : false,
+    "id" : "FCD30E04-B3A1-4B01-B368-49AC00D19B15",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527429",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 12"
+  },
+  {
+    "fecha" : "2026-12-13T22:59:00Z",
+    "hecho" : false,
+    "id" : "50213563-55FF-482A-B0FF-63DC6C2D673B",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527440",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 13 (primera)"
+  },
+  {
+    "fecha" : "2026-12-18T13:05:00Z",
+    "hecho" : false,
+    "id" : "55003856-0734-4B98-8AEC-8C6D076A903D",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527339",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Informe previ Pràctica 6"
+  },
+  {
+    "fecha" : "2026-12-20T22:59:00Z",
+    "hecho" : false,
+    "id" : "7683A42E-377C-4A86-A8F8-BDA3346656A6",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527447",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 14"
+  },
+  {
+    "fecha" : "2026-12-04T13:05:00Z",
+    "hecho" : false,
+    "id" : "0AC19D22-29C4-40C0-ABB0-ABDF67FF68E1",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527336",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Informe previ Pràctica 5"
+  },
+  {
+    "fecha" : "2026-12-04T13:35:00Z",
+    "hecho" : false,
+    "id" : "919A9EE3-7F0E-4FB8-82D3-F247E3845E61",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527337",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Prova prèvia Pràctica 5"
+  },
+  {
+    "fecha" : "2026-12-18T22:59:00Z",
+    "hecho" : false,
+    "id" : "2B980661-3FF3-4D16-BCF5-1622433E1AAA",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527340",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Qüestionari Informe Final Pràctica 6"
+  },
+  {
+    "fecha" : "2026-12-16T22:59:00Z",
+    "hecho" : false,
+    "id" : "2BD8DA78-1107-44A0-BB2B-F53458A66BD7",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527441",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 13 (segona)"
+  },
+  {
+    "fecha" : "2026-12-04T13:05:00Z",
+    "hecho" : false,
+    "id" : "DC047C4D-CBDD-434D-A3D0-DCC313F7E7BD",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527336",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Informe previ Pràctica 5"
+  },
+  {
+    "fecha" : "2026-12-18T13:05:00Z",
+    "hecho" : false,
+    "id" : "38DBCF1C-8B40-4DBE-B332-733C9734BDDA",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527339",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Informe previ Pràctica 6"
+  },
+  {
+    "fecha" : "2026-12-06T22:59:00Z",
+    "hecho" : false,
+    "id" : "9DE5C874-915F-4A18-8A0E-58932E5C0EA7",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527429",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 12"
+  },
+  {
+    "fecha" : "2026-12-13T22:59:00Z",
+    "hecho" : false,
+    "id" : "64B79B56-A512-423D-AF32-A7B8528AB4DB",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527440",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 13 (primera)"
+  },
+  {
+    "fecha" : "2026-12-16T22:59:00Z",
+    "hecho" : false,
+    "id" : "20ECF4C4-8C09-4D1C-B4CE-6659D3D4C3B3",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527441",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 13 (segona)"
+  },
+  {
+    "fecha" : "2026-12-18T22:59:00Z",
+    "hecho" : false,
+    "id" : "B97838F9-6EA2-4970-93E1-33D067173B68",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527340",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Qüestionari Informe Final Pràctica 6"
+  },
+  {
+    "fecha" : "2026-12-18T22:59:00Z",
+    "hecho" : false,
+    "id" : "F8484051-37E7-4222-971C-6457C56B57D4",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527340",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Qüestionari Informe Final Pràctica 6"
+  },
+  {
+    "fecha" : "2026-12-04T13:35:00Z",
+    "hecho" : false,
+    "id" : "066AA879-7203-4859-B805-49EF856A9918",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527337",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Prova prèvia Pràctica 5"
+  },
+  {
+    "fecha" : "2026-12-20T22:59:00Z",
+    "hecho" : false,
+    "id" : "A6DBE7F3-6A8F-4FF9-B523-764CA154ABE8",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527447",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Entrega d'exercicis en paper tema 14"
+  },
+  {
+    "fecha" : "2026-12-04T13:35:00Z",
+    "hecho" : false,
+    "id" : "E5E56508-410D-48CD-A8F7-55FB0B63D3C2",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527337",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Prova prèvia Pràctica 5"
   }
 ]
