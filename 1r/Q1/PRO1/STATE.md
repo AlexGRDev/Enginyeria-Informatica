@@ -3,7 +3,7 @@
 <!-- kiwi-gei:estat:inici -->
 ## Nota si el examen fuera hoy
 
-Generado por Kiwi GEI el 2026-11-26. Objetivo: **10,0**. Próximo examen: Final PRO1, 2027-01-08 (en 43 días).
+Generado por Kiwi GEI el 2026-12-01. Objetivo: **10,0**. Próximo examen: Final PRO1, 2027-01-08 (en 38 días).
 
 **Estimación: 2,0 / 10** (-8,0 respecto al objetivo). Cobertura del temario evaluada: 100 %. Pesimista (lo no evaluado cuenta 0): 2,0.
 
