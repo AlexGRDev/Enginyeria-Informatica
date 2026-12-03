@@ -81,7 +81,7 @@
   ],
   "temas" : {
     "Cadenas estilo C (char*)" : {
-      "dominio" : 2.045023000353477,
+      "dominio" : 2.0450230003534773,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -158,7 +158,7 @@
       ]
     },
     "E\/S con std::cin\/std::cout" : {
-      "dominio" : 3.084152944988827,
+      "dominio" : 3.0841529449888268,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -241,7 +241,7 @@
       ]
     },
     "Funciones auxiliares" : {
-      "dominio" : 2.453190857248781,
+      "dominio" : 2.4531908572487806,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -383,7 +383,7 @@
       ]
     },
     "Recursividad" : {
-      "dominio" : 1.515547135107843,
+      "dominio" : 1.5155471351078424,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -454,7 +454,7 @@
       ]
     },
     "Tipos básicos" : {
-      "dominio" : 3.0347584163967265,
+      "dominio" : 3.0469253318045797,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -591,6 +591,12 @@
         {
           "evidencia" : "tarjetas estudiadas",
           "fecha" : "2026-12-02T02:47:20Z",
+          "fuente" : "flashcards",
+          "nota" : 3.229585385313597
+        },
+        {
+          "evidencia" : "tarjetas estudiadas",
+          "fecha" : "2026-12-03T06:41:05Z",
           "fuente" : "flashcards",
           "nota" : 3.229585385313597
         }
