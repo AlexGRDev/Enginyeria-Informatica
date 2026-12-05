@@ -10,6 +10,16 @@
   },
   {
     "asignatura" : "PRO1",
+    "externo" : "raco-exam-1",
+    "fecha" : "2026-10-29T23:00:00Z",
+    "hecho" : false,
+    "id" : "BF4F458F-A3FD-4D1E-A88D-6F3E7437271C",
+    "notas" : "",
+    "tipo" : "examen",
+    "titulo" : "Parcial PRO1"
+  },
+  {
+    "asignatura" : "PRO1",
     "fecha" : "2027-01-08T08:00:00Z",
     "hecho" : false,
     "id" : "C37DABCC-CDA0-43E3-876E-157F1A131207",
