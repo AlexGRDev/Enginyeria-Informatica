@@ -2296,5 +2296,38 @@
     "repeticiones" : 0,
     "respuesta" : "3 V",
     "tema" : "Circuits de CC: Kirchhoff, divisor de tensió, Req, pont de Wheatstone"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C4B1C680-AC54-4D91-9A76-EB6B3A9616F9",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-05",
+    "pregunta" : "Pico a pico ocupa **4 divisiones** a **1 V\/div**. ¿Vpp y amplitud?",
+    "proxima" : "2026-12-05T05:47:19Z",
+    "repeticiones" : 0,
+    "respuesta" : "Vpp = **4 V**; amplitud = **2 V**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "819BB9B1-50C4-4513-810B-1703CEC4D1F2",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-05",
+    "pregunta" : "Periodo **10 ms**. ¿Frecuencia?",
+    "proxima" : "2026-12-05T05:47:19Z",
+    "repeticiones" : 0,
+    "respuesta" : "**100 Hz**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "4DFD4027-36CA-462B-B954-76CBC2778D26",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-05",
+    "pregunta" : "Divisor de tensión: Vin = **6 V**, R1 = **10 kΩ** (arriba), R2 = **20 kΩ** (abajo). ¿Vout?",
+    "proxima" : "2026-12-05T05:47:19Z",
+    "repeticiones" : 0,
+    "respuesta" : "**4 V**",
+    "tema" : "Circuitos"
   }
 ]
