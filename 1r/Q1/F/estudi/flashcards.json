@@ -2329,5 +2329,38 @@
     "repeticiones" : 0,
     "respuesta" : "**4 V**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "96C5A4E5-7410-44C4-B052-7A9C1A22EC6C",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-06",
+    "pregunta" : "Resistencias en serie: **90 Ω**, **30 Ω** y **70 Ω**. ¿Total?",
+    "proxima" : "2026-12-06T05:45:04Z",
+    "repeticiones" : 0,
+    "respuesta" : "**190 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "71E9FA9E-F0CD-4F67-8754-C036A8FF66BD",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-06",
+    "pregunta" : "**30 Ω** en paralelo con **6 Ω**. ¿Resistencia equivalente?",
+    "proxima" : "2026-12-06T05:45:04Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "7596B1B6-D194-4767-8C48-10A9F25D148F",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-06",
+    "pregunta" : "**18 V** sobre **1200 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-06T05:45:04Z",
+    "repeticiones" : 0,
+    "respuesta" : "**15 mA**; **0.27 W**",
+    "tema" : "Ohm"
   }
 ]
