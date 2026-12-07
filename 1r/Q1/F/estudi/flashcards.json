@@ -2362,5 +2362,27 @@
     "repeticiones" : 0,
     "respuesta" : "**15 mA**; **0.27 W**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "3DDC58F1-6D3C-41AB-AC8F-6C6C55E7EFA6",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-07",
+    "pregunta" : "R = **60 Ω**, I = **8 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-07T05:48:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.48 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "117F1B68-1FAA-41E8-86DE-6846ADF7B339",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-07",
+    "pregunta" : "Resistencias en serie: **10 Ω**, **70 Ω** y **40 Ω**. ¿Total?",
+    "proxima" : "2026-12-07T05:48:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**120 Ω**",
+    "tema" : "Circuitos"
   }
 ]
