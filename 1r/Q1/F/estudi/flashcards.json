@@ -2384,5 +2384,27 @@
     "repeticiones" : 0,
     "respuesta" : "**120 Ω**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F6BDF88D-857B-48FA-9C42-4158107A3707",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-08",
+    "pregunta" : "Resistencias en serie: **70 Ω**, **40 Ω** y **90 Ω**. ¿Total?",
+    "proxima" : "2026-12-08T05:46:46Z",
+    "repeticiones" : 0,
+    "respuesta" : "**200 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "46E48C53-FDEC-48EA-935F-F96D5D9B9761",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-08",
+    "pregunta" : "**36 V** sobre **300 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-08T05:46:46Z",
+    "repeticiones" : 0,
+    "respuesta" : "**120 mA**; **4.32 W**",
+    "tema" : "Ohm"
   }
 ]
