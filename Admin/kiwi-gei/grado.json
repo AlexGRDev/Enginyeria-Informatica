@@ -662,6 +662,14 @@
       "id" : "B3C7FC28-2AEE-4DA2-82D5-628E1BC6E67B",
       "origen" : "2026-12-03|F|17:00",
       "tipo" : "T"
+    },
+    {
+      "code" : "PRO1",
+      "fecha" : "2026-12-09T15:00:00Z",
+      "horas" : 3,
+      "id" : "D88CDAAD-6245-4071-B5E7-D72445F76B6A",
+      "origen" : "2026-12-09|PRO1|16:00",
+      "tipo" : "L"
     }
   ],
   "notas" : {
