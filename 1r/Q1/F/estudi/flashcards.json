@@ -2406,5 +2406,38 @@
     "repeticiones" : 0,
     "respuesta" : "**120 mA**; **4.32 W**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "078055AB-EA96-4B69-8293-484F1AF03EFA",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-09",
+    "pregunta" : "**15 V** sobre **100 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-09T05:45:45Z",
+    "repeticiones" : 0,
+    "respuesta" : "**150 mA**; **2.25 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "1DDAB11F-C095-4ADA-8249-37F92B32EADF",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-09",
+    "pregunta" : "**30 Ω** en paralelo con **15 Ω**. ¿Resistencia equivalente?",
+    "proxima" : "2026-12-09T05:45:45Z",
+    "repeticiones" : 0,
+    "respuesta" : "**10 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "72F94C38-481F-4CD8-9A10-BFDF64EFD8EE",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-09",
+    "pregunta" : "Divisor de tensión: Vin = **16 V**, R1 = **10 kΩ** (arriba), R2 = **30 kΩ** (abajo). ¿Vout?",
+    "proxima" : "2026-12-09T05:45:45Z",
+    "repeticiones" : 0,
+    "respuesta" : "**12 V**",
+    "tema" : "Circuitos"
   }
 ]
