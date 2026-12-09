@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ordenació pas a pas</title>
+<meta name="claude:search" content="Visualitzador animat dels algorismes d'ordenació del Tema 8 de PRO1: inserció, selecció, bombolla, fusió de dos vectors ordenats i mergesort amb el seu arbre de crides, més una cursa que compara quantes comparacions fa cadascun. Les barres es mouen físicament, amb la línia de codi C++ ressaltada i l'explicació de cada pas. Com un animador d'algorismes o un depurador visual per a classe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE classroom, calm and exact, Catalan, one plain analogy per algorithm
+   IDEA values are objects that physically move: lifted into a hand, swapped, dropped into aux, merged back
+   PICTURE the vector as bars that slide between rows, bands naming each zone, the mergesort call tree filling in
+   COLOUR white ground, slide navy ink; blue = already sorted, orange = being compared, green = just placed
+   TYPE Georgia titles as in the slides, Libre Franklin text, JetBrains Mono code and indices
+   LAYOUT laptop: stage 2/3 left, code + notes right; phone: one column, stage first */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1726);--ink:light-dark(#1a365d,#e6edf7);--soft:light-dark(#5b6b80,#9fb0c6);--card:light-dark(#f4f6f9,#162238);--line:light-dark(#dde3ea,#2a3a55);--code:light-dark(#1e293b,#0a1220);--bar:light-dark(#cbd5e1,#3a4a63);--sorted:light-dark(#7fb3f5,#3d6fb6);--cmp:#e67e22;--key:light-dark(#e64593,#f472b6);--placed:#22b45a;--min:#8b5cf6;--L:light-dark(#4fd1bd,#2a9d8f);--R:light-dark(#f8c93f,#b8902a);--dur:350ms}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{margin:0}
+body{font-variant-ligatures:none;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(18px,3vw,36px) max(4vw,14px) 40px}
+h1{font:700 clamp(28px,4vw,42px)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--soft);margin:0 0 16px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+button{font:600 15px "Libre Franklin",Arial,sans-serif;min-height:44px;padding:0 15px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--cmp);outline-offset:2px}
+.main{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:920px){.main{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}}
+.stage{background:var(--card);border-radius:16px;padding:16px clamp(10px,2vw,22px) 14px}
+.idea{font:600 clamp(16px,1.9vw,19px)/1.4 "Libre Franklin",sans-serif;margin:0 0 4px;text-wrap:pretty}
+.chip{display:inline-block;font:600 15px "JetBrains Mono",monospace;background:var(--key);color:#fff;border-radius:999px;padding:3px 12px;margin-top:6px}
+.chip:empty{display:none}
+.board{position:relative;margin-top:6px}
+.rl{position:absolute;left:0;font:600 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.ix{position:absolute;text-align:center;font:12px "JetBrains Mono",monospace;color:var(--soft);border-top:2px solid var(--line);padding-top:1px}
+.el{position:absolute;display:flex;flex-direction:column;transition:left var(--dur) ease,top var(--dur) ease,opacity .2s}
+.el .v{height:20px;line-height:20px;text-align:center;font:600 clamp(11px,1.4vw,14px) "JetBrains Mono",monospace}
+.el .b{flex:1;border-radius:5px 5px 2px 2px;background:var(--c,var(--bar));transition:background .2s}
+.el.c-swap .b,.el.c-key .b{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 35%,transparent)}
+.c-sorted{--c:var(--sorted)}.c-cmp,.c-swap{--c:var(--cmp)}.c-key{--c:var(--key)}.c-placed{--c:var(--placed)}.c-min{--c:var(--min)}.c-L{--c:var(--L)}.c-R{--c:var(--R)}.c-move{--c:color-mix(in srgb,var(--cmp) 50%,var(--sorted))}
+.el.c-dim{opacity:.22}
+.hole{position:absolute;height:26px;border:2px dashed var(--soft);border-radius:5px;opacity:.55}
+.pt{position:absolute;transform:translateX(-50%);white-space:nowrap;font:600 12px "JetBrains Mono",monospace;color:var(--cmp);transition:left var(--dur) ease,opacity .2s}
+.bd{position:absolute;height:19px;border-radius:5px;background:color-mix(in srgb,var(--c) 32%,transparent);border:1px solid color-mix(in srgb,var(--c) 70%,transparent);font:600 11.5px/17px "Libre Franklin",sans-serif;padding:0 6px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;transition:left var(--dur) ease,width var(--dur) ease}
+.tree{display:grid;gap:4px;margin-top:10px}
+.tree .tl{font:600 13px "Libre Franklin",sans-serif;color:var(--soft)}
+.lvl{display:grid;gap:4px}
+.node{border:1px solid var(--line);border-radius:6px;font:12px/1.3 "JetBrains Mono",monospace;text-align:center;padding:4px 2px;color:var(--soft);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:var(--bg)}
+.node.ok{background:color-mix(in srgb,var(--sorted) 30%,var(--bg));color:var(--ink);border-color:var(--sorted)}
+.node.stk{border:2px dashed var(--cmp)}
+.node.on{border:2px solid var(--cmp);color:var(--ink);font-weight:600}
+.race{display:grid;gap:14px;margin-top:8px}
+.rh{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:15px}
+.rh span{color:var(--soft);font-variant-numeric:tabular-nums}
+.mini{display:grid;gap:2px;height:72px;align-items:end;margin-top:4px}
+.mini i{display:block;border-radius:3px 3px 1px 1px;background:var(--c,var(--bar))}
+.mini i.mh{height:6px;background:none;border:1px dashed var(--soft)}
+.meter{height:8px;border-radius:4px;background:var(--line);margin-top:6px;overflow:hidden}
+.meter span{display:block;height:100%;background:var(--cmp);transition:width .15s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:13px;color:var(--soft)}
+.sw{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:5px;vertical-align:-2px;background:var(--c,var(--bar))}
+.sw.c-hole{background:none;border:2px dashed var(--soft)}
+.msg{font-size:clamp(16px,1.8vw,18px);line-height:1.45;margin:12px 0 0;padding:13px 16px;background:var(--bg);border-radius:12px;border:1px solid var(--line);min-height:76px}
+.msg.done{border-color:var(--placed);border-width:2px}
+#scrub{width:100%;margin-top:12px;accent-color:var(--cmp)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.ctl .go{background:var(--ink);color:var(--bg);border-color:var(--ink);min-width:116px}
+.ctl label{font-size:14px;color:var(--soft);display:flex;align-items:center;gap:8px}
+input[type=range]{accent-color:var(--cmp)}
+.stats{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--soft);margin-top:8px}
+.stats b{color:var(--ink);font-variant-numeric:tabular-nums}
+.side{display:grid;gap:16px;align-content:start}
+pre{margin:0;background:var(--code);color:#e2e8f0;border-radius:14px;padding:12px 0;overflow-x:auto;font:13px/1.6 "JetBrains Mono",monospace}
+pre:empty{display:none}
+pre div{padding:0 14px;white-space:pre;border-left:4px solid transparent}
+pre div.on{background:rgba(230,126,34,.25);border-left-color:var(--cmp)}
+pre .k{color:#93c5fd}pre .t{color:#f0a35e}
+.note{background:var(--card);border-radius:14px;padding:14px 16px;font-size:15px}
+.note h2{font:700 18px Georgia,serif;margin:0 0 6px}
+.note p{margin:0}
+.inp{display:grid;gap:8px}
+.inp label{font-size:14px;font-weight:600}
+.inp input{font:16px "JetBrains Mono",monospace;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.inp .row{display:flex;flex-wrap:wrap;gap:8px}
+.inp button{background:var(--bg);font-size:14px}
+.err{color:#d9480f;font-size:14px}
+.err:empty{display:none}
+@media(prefers-reduced-motion:reduce){.el,.pt,.bd,.meter span{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Algorismes d'ordenació, pas a pas</h1>
+<p class="sub">Tema 8 de PRO1. Trieu un algorisme i premeu Següent (o la fletxa dreta): els valors es mouen tal com els mou el codi.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Algorisme"></div>
+<div class="main">
+<section class="stage" aria-label="Visualització">
+<p class="idea" id="idea"></p>
+<span class="chip" id="chip"></span>
+<div class="board" id="board"></div>
+<div class="tree" id="tree"></div>
+<div class="race" id="race"></div>
+<div class="legend" id="legend"></div>
+<p class="msg" id="msg" aria-live="polite"></p>
+<input type="range" id="scrub" min="0" value="0" aria-label="Pas">
+<div class="ctl">
+<button id="first">Inici</button>
+<button id="prev">Anterior</button>
+<button id="next" class="go">Següent</button>
+<button id="play">Reprodueix</button>
+<label>Velocitat <input type="range" id="speed" min="1" max="5" value="3"></label>
+</div>
+<div class="stats" id="stats"></div>
+</section>
+<aside class="side">
+<pre id="code" aria-label="Codi"></pre>
+<div class="note"><h2 id="ntitle"></h2><p id="ntext"></p></div>
+<div class="note inp" id="inp"></div>
+</aside>
+</div>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KW=/\b(void|int|for|while|if|else|return|const|and)\b|\b(vector|swap)\b/g;
+const hl=l=>{let o='',p=0;l.replace(KW,(m,k,t,at)=>{o+=esc(l.slice(p,at))+`<span class="${k?'k':'t'}">${esc(m)}</span>`;p=at+m.length;return m});return o+esc(l.slice(p))};
+//GEN
+const rng=(e,d)=>e===d?`v[${e}]`:`v[${e}..${d}]`;
+function genIns(a){const n=a.length,F=[],pos=a.map((_,c)=>[0,c]),slot=a.map((_,c)=>c);let cmp=0,mov=0;
+const S=(k,ex)=>{const M={};for(let c=0;c<k&&c<n;c++)if(slot[c]!==null)M[slot[c]]='sorted';return Object.assign(M,ex)};
+const P=(line,msg,M,ptr,band,chip='')=>F.push({P:pos.map(p=>p.slice()),M,H:slot.flatMap((s,c)=>s===null?[[0,c]]:[]),ptr,band,line,msg,cmp,mov,chip});
+const ord=k=>[[0,0,k,'ordenat','sorted']];
+P(1,`n = ${n}. Un sol element sempre està ordenat: v[0..0] és la part ordenada inicial.`,S(1),{},ord(0));
+for(let i=1;i<n;i++){const x=slot[i],xv=a[x],ch='x = '+xv;
+pos[x]=[1,i];slot[i]=null;
+P(3,`i = ${i}: agafem x = v[${i}] = ${xv}, com qui agafa la carta següent. La casella ${i} queda lliure. Cal ficar x dins de v[0..${i-1}], que ja està ordenat.`,S(i,{[x]:'key'}),{i},ord(i-1),ch);
+let j=i;
+P(4,`j = ${i}: buscarem el lloc de x de dreta a esquerra.`,S(i,{[x]:'key'}),{i,j},ord(i-1),ch);
+for(;;){
+if(j===0){P(5,`j = 0: x és el més petit de tots. j > 0 és fals i, per curtcircuit, v[j - 1] ni tan sols s'avalua: no accedim a v[-1].`,S(i+1,{[x]:'key'}),{i,j},ord(i),ch);break}
+cmp++;const y=slot[j-1],c=a[y]>xv;
+P(5,`v[${j-1}] = ${a[y]} > x = ${xv}? ${c?'Sí: és més gran, li fem lloc.':'No: x va just aquí.'}`,S(i+1,{[x]:'key',[y]:'cmp'}),{i,j},ord(i),ch);
+if(!c)break;
+pos[y]=[0,j];slot[j]=y;slot[j-1]=null;mov++;
+P(6,`v[${j}] = v[${j-1}]: el ${a[y]} es desplaça a la dreta. Ara la casella lliure és la ${j-1}.`,S(i+1,{[x]:'key',[y]:'move'}),{i,j},ord(i),ch);
+j--;pos[x]=[1,j];
+P(7,`--j: ara j = ${j}. x se situa sota la casella lliure.`,S(i+1,{[x]:'key'}),{i,j},ord(i),ch)}
+pos[x]=[0,j];slot[j]=x;mov++;
+P(9,`v[${j}] = x = ${xv}. La part ordenada creix: v[0..${i}] ja està ordenat.`,S(i+1,{[x]:'placed'}),{i,j},ord(i))}
+P(11,`Ordenat! ${cmp} comparacions i ${mov} moviments.`,S(n),{},ord(n-1));F.at(-1).done=1;return F}
+
+function genSel(a){const n=a.length,F=[],pos=a.map((_,c)=>[0,c]),slot=a.map((_,c)=>c);let cmp=0,mov=0;
+const S=(k,ex)=>{const M={};for(let c=0;c<k;c++)M[slot[c]]='sorted';return Object.assign(M,ex)};
+const B=i=>(i?[[0,0,i-1,'definitiu','sorted']]:[]).concat(i<n-1?[[0,i,n-1,'aquí busquem el mínim','cmp']]:[]);
+const P=(line,msg,M,ptr,band)=>F.push({P:pos.map(p=>p.slice()),M,H:[],ptr,band,line,msg,cmp,mov});
+P(1,`n = ${n}. A cada volta busquem el mínim del que queda i el portem al davant.`,{},{},B(0));
+for(let i=0;i<n-1;i++){let p=i;
+P(3,`i = ${i}: de moment, el mínim de v[${i}..${n-1}] és v[${i}] = ${a[slot[i]]}.`,S(i,{[slot[i]]:'min'}),{i,pos_min:i},B(i));
+for(let j=i+1;j<n;j++){cmp++;const o=a[slot[p]],c=a[slot[j]]<o;if(c)p=j;
+P(5,`v[${j}] = ${a[slot[j]]} < v[pos_min] = ${o}? ${c?`Sí: nou mínim, pos_min = ${j}.`:'No.'}`,S(i,c?{[slot[p]]:'min'}:{[slot[p]]:'min',[slot[j]]:'cmp'}),{i,j,pos_min:p},B(i))}
+const A=slot[i],Q=slot[p];slot[i]=Q;slot[p]=A;pos[Q]=[0,i];pos[A]=[0,p];mov++;
+P(6,p===i?`El mínim ja era a v[${i}]: swap no canvia res. v[${i}] = ${a[Q]} ja és definitiu.`:`swap(v[${i}], v[${p}]): el mínim, ${a[Q]}, va al davant. v[${i}] ja és definitiu: no es mourà mai més.`,S(i,p===i?{[Q]:'placed'}:{[Q]:'placed',[A]:'swap'}),{i,pos_min:p},B(i+1))}
+P(8,`Ordenat! ${cmp} comparacions i ${mov} intercanvis.`,S(n),{},[[0,0,n-1,'ordenat','sorted']]);F.at(-1).done=1;return F}
+
+function genBub(a){const n=a.length,F=[],pos=a.map((_,c)=>[0,c]),slot=a.map((_,c)=>c);let cmp=0,mov=0;
+const S=(k,ex)=>{const M={};for(let c=0;c<k;c++)M[slot[c]]='sorted';return Object.assign(M,ex)};
+const B=i=>(i?[[0,0,i-1,'definitiu','sorted']]:[]).concat(i<n-1?[[0,i,n-1,'← la bombolla puja','cmp']]:[]);
+const P=(line,msg,M,ptr,band)=>F.push({P:pos.map(p=>p.slice()),M,H:[],ptr,band,line,msg,cmp,mov});
+P(1,`n = ${n}. Comparem veïns des del final cap al principi: el més petit puja com una bombolla.`,{},{},B(0));
+for(let i=0;i<n-1;i++){
+for(let j=n-1;j>i;j--){cmp++;const A=slot[j],Q=slot[j-1],c=a[A]<a[Q];
+P(4,`i = ${i}, j = ${j}: v[${j}] = ${a[A]} < v[${j-1}] = ${a[Q]}? ${c?'Sí: estan desordenats, els intercanviem.':'No: es queden igual.'}`,S(i,{[A]:'cmp',[Q]:'cmp'}),{i,j},B(i));
+if(c){slot[j]=Q;slot[j-1]=A;pos[A]=[0,j-1];pos[Q]=[0,j];mov++;P(4,`swap(v[${j}], v[${j-1}]): el ${a[A]} puja una posició.`,S(i,{[A]:'swap',[Q]:'swap'}),{i,j},B(i))}}
+P(2,`Fi de la volta i = ${i}: el més petit de v[${i}..${n-1}], el ${a[slot[i]]}, ha pujat fins a v[${i}].`,S(i,{[slot[i]]:'placed'}),{i},B(i+1))}
+P(5,`Ordenat! ${cmp} comparacions i ${mov} intercanvis.`,S(n),{},[[0,0,n-1,'ordenat','sorted']]);F.at(-1).done=1;return F}
+
+function genTwo(u,v){const n=u.length,m=v.length,C=n+m,F=[],pos=u.concat(v).map((_,id)=>id<n?[0,id]:[1,id-n]);let i=0,j=0,k=0,cmp=0,mov=0;
+const H=()=>{const h=[];for(let c=0;c<i;c++)h.push([0,c]);for(let c=0;c<j;c++)h.push([1,c]);for(let c=k;c<C;c++)h.push([2,c]);return h};
+const P=(line,msg,M={})=>F.push({P:pos.map(p=>p.slice()),M,H:H(),ptr:{i,j,k},band:k?[[2,0,k-1,'ordenat','sorted']]:[],line,msg,cmp,mov});
+P(6,`i = j = k = 0. Només cal mirar el primer valor que queda de cada vector: el més petit dels dos és el més petit de tots.`);
+while(i<n&&j<m){cmp++;const A=i,Q=n+j;
+if(u[i]<=v[j]){const ci=i,ck=k;pos[A]=[2,k];i++;k++;mov++;P(9,`u[${ci}] = ${u[ci]} <= v[${j}] = ${v[j]}: res[${ck}] = ${u[ci]}. Avancem i i k.`,{[A]:'placed',[Q]:'cmp'})}
+else{const cj=j,ck=k;pos[Q]=[2,k];j++;k++;mov++;P(13,`u[${i}] = ${u[i]} > v[${cj}] = ${v[cj]}: res[${ck}] = ${v[cj]}. Avancem j i k.`,{[Q]:'placed',[A]:'cmp'})}}
+while(i<n){const ci=i,ck=k;pos[ci]=[2,k];i++;k++;mov++;P(19,`v ja s'ha acabat: copiem la resta de u. res[${ck}] = ${u[ci]}.`,{[ci]:'placed'})}
+while(j<m){const cj=j,ck=k;pos[n+cj]=[2,k];j++;k++;mov++;P(24,`u ja s'ha acabat: copiem la resta de v. res[${ck}] = ${v[cj]}.`,{[n+cj]:'placed'})}
+P(28,`Fet! ${n} + ${m} = ${C} valors, cadascun copiat un sol cop, amb ${cmp} comparacions: O(n + m).`,{});F.at(-1).done=1;return F}
+
+function genMS(a){const n=a.length,F=[],pos=a.map((_,c)=>[0,c]),s0=a.map((_,c)=>c),s1=Array(n).fill(null),stack=[],done={},srt=new Set();let cmp=0,mov=0,LR={},aux=null,cur=null;
+const H=()=>{const h=[];s0.forEach((s,c)=>{if(s===null)h.push([0,c])});if(aux)for(let c=aux[0];c<=aux[1];c++)if(s1[c]===null)h.push([1,c]);return h};
+const M=(ex,pl)=>{const m={};for(const id of srt)m[id]='sorted';if(cur)s0.forEach((s,c)=>{if(s!==null&&(c<cur[0]||c>cur[1]))m[s]='dim'});Object.assign(m,LR);if(pl)for(let c=pl[0];c<=pl[1];c++)m[s0[c]]='placed';return Object.assign(m,ex)};
+const P=(line,msg,ex={},ptr={},band=[],pl)=>F.push({P:pos.map(p=>p.slice()),M:M(ex,pl),H:H(),ptr,band,line,msg,cmp,mov,tree:{stack:stack.map(s=>s.join('-')),done:{...done}}});
+function fusio(e,md,d){aux=[e,d];LR={};for(let c=e;c<=d;c++)LR[s0[c]]=c<=md?'L':'R';let i=e,j=md+1,k=0;
+const bd=[[0,e,md,'esquerra','L'],[0,md+1,d,'dreta','R']];
+P(1,`fusio(v, ${e}, ${md}, ${d}): fusionem ${rng(e,md)} i ${rng(md+1,d)}, ja ordenats, dins d'aux. (Al codi és una còpia; aquí els baixem perquè es vegi.)`,{},{i,j,k:e},bd);
+while(i<=md&&j<=d){cmp++;const A=s0[i],Q=s0[j],ck=k;
+if(a[A]<=a[Q]){pos[A]=[1,e+k];s1[e+k]=A;s0[i]=null;i++;k++;mov++;P(7,`v[${i-1}] = ${a[A]} <= v[${j}] = ${a[Q]}: baixa el ${a[A]} a aux[${ck}].`,{[Q]:'cmp'},{i,j,k:e+k},bd)}
+else{pos[Q]=[1,e+k];s1[e+k]=Q;s0[j]=null;j++;k++;mov++;P(11,`v[${i}] = ${a[A]} > v[${j-1}] = ${a[Q]}: baixa el ${a[Q]} a aux[${ck}].`,{[A]:'cmp'},{i,j,k:e+k},bd)}}
+while(i<=md){const A=s0[i],ck=k;pos[A]=[1,e+k];s1[e+k]=A;s0[i]=null;i++;k++;mov++;P(17,`El tros dret s'ha acabat: aux[${ck}] = ${a[A]}.`,{},{i,j,k:e+k},bd)}
+while(j<=d){const Q=s0[j],ck=k;pos[Q]=[1,e+k];s1[e+k]=Q;s0[j]=null;j++;k++;mov++;P(22,`El tros esquerre s'ha acabat: aux[${ck}] = ${a[Q]}.`,{},{i,j,k:e+k},bd)}
+for(let c=e;c<=d;c++){const id=s1[c];s0[c]=id;s1[c]=null;pos[id]=[0,c];srt.add(id)}
+mov+=d-e+1;aux=null;LR={};done[`${e}-${d}`]=s0.slice(e,d+1).map(id=>a[id]).join(' ');
+P(27,`Tornem a copiar aux a ${rng(e,d)}: aquest tros ja està ordenat.`,{},{},[[0,e,d,'ordenat','sorted']],[e,d])}
+function ms(e,d){stack.push([e,d]);const prev=cur;cur=[e,d];
+if(e>=d){done[`${e}-${d}`]=String(a[s0[e]]);srt.add(s0[e]);P(31,`ordenacio_fusio(v, ${e}, ${d}): un tros d'un sol element ja està ordenat. Cas base: tornem.`,{},{},[[0,e,d,'1','sorted']]);stack.pop();cur=prev;return}
+const md=(e+d)>>1,bd=[[0,e,md,`${e}..${md}`,'L'],[0,md+1,d,`${md+1}..${d}`,'R']];
+P(32,`ordenacio_fusio(v, ${e}, ${d}): mig = (${e} + ${d}) / 2 = ${md}. Partim en ${rng(e,md)} i ${rng(md+1,d)}.`,{},{},bd);
+P(33,`Primer ordenem la meitat esquerra: ordenacio_fusio(v, ${e}, ${md}).`,{},{},bd);ms(e,md);
+P(34,`${rng(e,md)} ja està ordenat: confiem en la recursió. Ara la dreta: ordenacio_fusio(v, ${md+1}, ${d}).`,{},{},bd);ms(md+1,d);
+P(35,`Les dues meitats ja estan ordenades. Ara les fusionem: fusio(v, ${e}, ${md}, ${d}).`,{},{},bd);fusio(e,md,d);
+stack.pop();cur=prev}
+P(30,`Crida inicial: ordenacio_fusio(v, 0, ${n-1}). Mireu com es va omplint l'arbre de crides.`);ms(0,n-1);
+P(37,`Ordenat! ${cmp} comparacions i ${mov} còpies (anada a aux i tornada).`,{},{},[[0,0,n-1,'ordenat','sorted']],[0,n-1]);F.at(-1).done=1;return F}
+//END
+
+const ALG={
+ins:{name:'Inserció',def:'83 23 28 21 76 36',mv:'moviments',quad:1,gen:genIns,
+rows:[{label:'v',h:120,ptr:['i','j']},{label:'x: el valor que tenim a la mà',h:120}],
+idea:'Com ordenar cartes a la mà: agafes la següent i la fiques al seu lloc entre les que ja tens ordenades.',
+legend:[['sorted','ja ordenat'],['key','x, el que inserim'],['cmp','comparant amb x'],['hole','casella lliure'],['placed','x col·locat']],
+note:'Invariant: v[0..i-1] està ordenat. Si el vector ja ve ordenat, cada x es queda on és: n - 1 comparacions, O(n). Si ve al revés, cada x ha de travessar-ho tot: n(n - 1)/2, O(n²). Proveu Ordenat i Al revés.',
+code:['void ordenacio_insercio(vector<int>& v) {','    int n = v.size();','    for (int i = 1; i < n; ++i) {','        int x = v[i];','        int j = i;','        while (j > 0 and v[j - 1] > x) {','            v[j] = v[j - 1];','            --j;','        }','        v[j] = x;','    }','}']},
+sel:{name:'Selecció',def:'13 91 18 11 45',mv:'intercanvis',quad:1,gen:genSel,
+rows:[{label:'v',h:190,ptr:['i','j','pos_min']}],
+idea:'Busques el més petit de tot el que queda, el poses al davant, i tornes a començar amb la resta.',
+legend:[['sorted','definitiu'],['min','mínim fins ara (pos_min)'],['cmp','candidat que comparem'],['placed','acaba de quedar fix'],['swap','intercanviat']],
+note:'Invariant: v[0..i-1] està ordenat i conté els i valors més petits. Sempre fa n(n - 1)/2 comparacions, fins i tot si ja està ordenat; en canvi, només n - 1 intercanvis.',
+code:['void ordenacio_seleccio(vector<int>& v) {','    int n = v.size();','    for (int i = 0; i < n - 1; ++i) {','        int pos_min = i;','        for (int j = i + 1; j < n; ++j)','            if (v[j] < v[pos_min]) pos_min = j;','        swap(v[i], v[pos_min]);','    }','}']},
+bub:{name:'Bombolla',def:'5 1 4 2',mv:'intercanvis',quad:1,gen:genBub,
+rows:[{label:'v',h:190,ptr:['i','j']}],
+idea:'Comparant veïns des del final, el més petit puja com una bombolla fins al davant. Cada volta en fixa un.',
+legend:[['sorted','definitiu'],['cmp','veïns comparats'],['swap','veïns intercanviats'],['placed','ha arribat al davant']],
+note:'A la volta i, el més petit de v[i..n-1] puja fins a v[i]. Sempre n(n - 1)/2 comparacions i pot fer molts intercanvis: a la pràctica és més lenta que la inserció.',
+code:['void ordenacio_bombolla(vector<int>& v) {','    int n = v.size();','    for (int i = 0; i < n - 1; ++i)','        for (int j = n - 1; j > i; --j)','            if (v[j] < v[j - 1]) swap(v[j], v[j - 1]);','}']},
+two:{name:'Fusió de dos vectors',def:'12 34 38 54 63 93',def2:'11 15 17 23 28 31 39 42 45 63 76 81',mv:'còpies',gen:genTwo,
+rows:[{label:'u',h:80,ptr:['i']},{label:'v',h:80,ptr:['j']},{label:'res',h:80,ptr:['k']}],
+idea:'Dues cues ordenades: mires només qui va primer a cada cua i passes el més petit. Mai cal tornar enrere.',
+legend:[['cmp','el que perd la comparació'],['placed','el que passa a res'],['hole','casella ja buidada']],
+note:'Cada valor es copia una sola vegada: n + m passos, O(n + m). Quan un vector s\'acaba, la resta de l\'altre ja està ordenada i es copia tal qual. És la peça clau del mergesort.',
+code:['vector<int> fusiona_vectors(const vector<int>& u, const vector<int>& v) {','    int n = u.size();','    int m = v.size();','    vector<int> res(n + m);','    int i = 0;','    int j = 0;','    int k = 0;','    while (i < n and j < m) {','        if (u[i] <= v[j]) {','            res[k] = u[i];','            ++i;','        }','        else {','            res[k] = v[j];','            ++j;','        }','        ++k;','    }','    while (i < n) {','        res[k] = u[i];','        ++i;','        ++k;','    }','    while (j < m) {','        res[k] = v[j];','        ++j;','        ++k;','    }','    return res;','}']},
+ms:{name:'Mergesort',def:'43 27 98 26 45 36 86 35',mv:'còpies',gen:genMS,tree:1,
+rows:[{label:'v',h:120,ptr:['i','j']},{label:'aux',h:120,ptr:['k']}],
+idea:'Divideix i venç: parteix el vector per la meitat fins a trossos d\'un element, i després fusiona els trossos ordenats de baix a dalt.',
+legend:[['sorted','tros ja ordenat'],['L','meitat esquerra'],['R','meitat dreta'],['cmp','perd la comparació'],['placed','tros acabat de fusionar']],
+note:'Cada nivell de l\'arbre fa O(n) feina en total, i hi ha unes log₂ n capes: O(n log n) sempre, sigui com sigui l\'entrada. El preu és la memòria extra d\'aux, O(n).',
+code:['void fusio(vector<int>& v, int esq, int mig, int dre) {','    vector<int> aux(dre - esq + 1);','    int i = esq;','    int j = mig + 1;','    int k = 0;','    while (i <= mig and j <= dre) {','        if (v[i] <= v[j]) {','            aux[k] = v[i];','            ++i;','        }','        else {','            aux[k] = v[j];','            ++j;','        }','        ++k;','    }','    while (i <= mig) {','        aux[k] = v[i];','        ++i;','        ++k;','    }','    while (j <= dre) {','        aux[k] = v[j];','        ++j;','        ++k;','    }','    int s = aux.size();','    for (k = 0; k < s; ++k) v[esq + k] = aux[k];','}','','void ordenacio_fusio(vector<int>& v, int esq, int dre) {','    if (esq < dre) {','        int mig = (esq + dre) / 2;','        ordenacio_fusio(v, esq, mig);','        ordenacio_fusio(v, mig + 1, dre);','        fusio(v, esq, mig, dre);','    }','}']},
+race:{name:'Cursa',def:'43 27 98 26 45 36 86 35 21 66 21 78',race:1,code:[],
+idea:'El mateix vector, quatre algorismes. Cada pas és una comparació: qui acaba abans?',
+legend:[['sorted','part ordenada'],['cmp','comparant'],['placed','acabat']]}};
+
+const RACE=[['ins','Inserció'],['sel','Selecció'],['bub','Bombolla'],['ms','Mergesort']];
+function genRace(a){const al=RACE.map(([k,nm])=>({nm,F:ALG[k].gen(a),x:0}));al.forEach(r=>r.tot=r.F.at(-1).cmp);
+const T=Math.max(...al.map(r=>r.tot)),R=[];
+for(let t=0;t<=T;t++){for(const r of al)while(r.x+1<r.F.length&&r.F[r.x+1].cmp<=t)r.x++;
+const fin=al.filter(r=>r.tot<=t).map(r=>r.nm);
+R.push({race:1,t,T,rows:al.map(r=>({nm:r.nm,tot:r.tot,f:r.F[r.x]})),cmp:t,mov:0,line:-1,
+msg:t===T?'Resultat: '+[...al].sort((p,q)=>p.tot-q.tot).map(r=>`${r.nm} ${r.tot}`).join(', ')+' comparacions.':t===0?'Preparats… Premeu Reprodueix.':`Comparació ${t}.`+(fin.length?` Ja han acabat: ${fin.join(', ')}.`:'')})}
+R.at(-1).done=1;return R}
+
+let cur='ins',F=[],pos=0,timer=null,GEO,ELS=[],PTRS={},BANDS=[],LV=[];const inputs={};
+const parse=s=>{const t=s.trim().split(/[\s,;]+/).filter(Boolean).map(Number);return t.some(x=>!Number.isInteger(x)||x<-99||x>999)?'Només enters entre -99 i 999, separats per espais.':t};
+const rnd=n=>Array.from({length:n},()=>1+Math.floor(Math.random()*99));
+const L=(c,C,w=1)=>`left:calc(${c} * 100% / ${C} + 2px);width:calc(${w} * 100% / ${C} - 4px)`;
+
+function setup(){const A=ALG[cur],b=$('board'),C=F.C;let y=0;
+GEO=A.rows.map(r=>{const g={lab:y,band:y+19,bar:y+42,h:r.h,ix:y+42+r.h,pt:y+60+r.h,ptr:r.ptr||[]};y+=62+r.h+(r.ptr||[]).length*15+8;return g});
+b.style.height=y+'px';let s='';
+GEO.forEach((g,ri)=>{s+=`<div class="rl" style="top:${g.lab}px">${esc(A.rows[ri].label)}</div>`;for(let c=0;c<F.len[ri];c++)s+=`<div class="ix" style="top:${g.ix}px;${L(c,C)}">${c}</div>`});
+b.innerHTML=s+'<div id="holes"></div>';
+const lo=Math.min(0,...F.vals),hi=Math.max(...F.vals);
+ELS=F.vals.map(v=>{const e=document.createElement('div');e.className='el';e.t=hi===lo?1:(v-lo)/(hi-lo);e.innerHTML=`<span class="v">${v}</span><span class="b"></span>`;b.append(e);return e});
+PTRS={};GEO.forEach(g=>g.ptr.forEach((nm,li)=>{const e=document.createElement('div');e.className='pt';e.textContent='▲ '+nm;e.style.top=(g.pt+li*15)+'px';b.append(e);PTRS[nm]=e}));
+BANDS=[];
+if(A.tree){LV=[];(function r(e,d,k){(LV[k]=LV[k]||[]).push([e,d]);if(e<d){const m=(e+d)>>1;r(e,m,k+1);r(m+1,d,k+1)}})(0,C-1,0)}}
+
+function drawBoard(f){const C=F.C,b=$('board');
+f.P.forEach(([r,c],id)=>{const e=ELS[id],g=GEO[r],bh=8+(g.h-28)*e.t;e.style.cssText=`${L(c,C)};top:${g.bar+g.h-bh-20}px;height:${bh+20}px`;e.className='el'+(f.M[id]?' c-'+f.M[id]:'')});
+$('holes').innerHTML=f.H.map(([r,c])=>`<div class="hole" style="${L(c,C)};top:${GEO[r].bar+GEO[r].h-26}px"></div>`).join('');
+for(const nm in PTRS){const c=f.ptr[nm],e=PTRS[nm];if(c==null||c>=C)e.style.opacity=0;else{e.style.opacity=1;e.style.left=`calc(${c+.5} * 100% / ${C})`}}
+const bs=f.band.filter(x=>x[2]>=x[1]);
+while(BANDS.length<bs.length){const e=document.createElement('div');b.append(e);BANDS.push(e)}
+BANDS.forEach((e,k)=>{const x=bs[k];if(!x){e.style.display='none';return}e.className='bd c-'+x[4];e.textContent=x[3];e.title=x[3];e.style.cssText=`${L(x[1],C,x[2]-x[1]+1)};top:${GEO[x[0]].band}px`});
+$('tree').innerHTML=f.tree?'<div class="tl">Arbre de crides de ordenacio_fusio</div>'+LV.map(l=>`<div class="lvl" style="grid-template-columns:repeat(${C},minmax(0,1fr))">`+l.map(([e,d])=>{const k=e+'-'+d,ok=f.tree.done[k],st=f.tree.stack,cls=(ok!=null?' ok':'')+(st.at(-1)===k?' on':st.includes(k)?' stk':'');return `<div class="node${cls}" style="grid-column:${e+1}/${d+2}" title="${e}..${d}">${ok!=null?ok:e===d?e:e+'..'+d}</div>`}).join('')+'</div>').join(''):''}
+
+function drawRace(f){const C=F.C,lo=Math.min(0,...F.vals),hi=Math.max(...F.vals);
+$('race').innerHTML=f.rows.map(r=>{const g=r.f,cols=Array(C).fill(null);g.P.forEach(([rr,c],id)=>{if(rr===0)cols[c]=id});const fin=r.tot<=f.t,n=Math.min(f.t,r.tot);
+return `<div><div class="rh"><b>${r.nm}</b><span>${n} comparacions${fin?' · acabat ✓':''}</span></div><div class="mini" style="grid-template-columns:repeat(${C},minmax(0,1fr))">`+cols.map(id=>id===null?'<i class="mh"></i>':`<i class="${fin?'c-placed':g.M[id]&&g.M[id]!=='dim'?'c-'+g.M[id]:''}" style="height:${10+90*(hi===lo?1:(F.vals[id]-lo)/(hi-lo))}%"></i>`).join('')+`</div><div class="meter"><span style="width:${100*n/f.T}%"></span></div></div>`}).join('')}
+
+function draw(){const f=F[pos],A=ALG[cur];if(!f)return;
+$('scrub').value=pos;$('msg').textContent=f.msg;$('msg').className='msg'+(f.done?' done':'');$('chip').textContent=f.chip||'';
+$('board').hidden=!!f.race;$('race').hidden=!f.race;$('tree').hidden=!A.tree;
+f.race?drawRace(f):drawBoard(f);
+$('code').innerHTML=A.code.map((l,k)=>`<div class="${k===f.line?'on':''}">${hl(l)}</div>`).join('');
+const n=F.vals.length;
+$('stats').innerHTML=f.race?`<span>Comparació <b>${f.t}</b> / ${f.T}</span><span>n = <b>${n}</b></span><span>n(n - 1)/2 = <b>${n*(n-1)/2}</b></span><span>n·log₂ n ≈ <b>${Math.round(n*Math.log2(n))}</b></span>`:
+`<span>Pas <b>${pos+1}</b> / ${F.length}</span><span>Comparacions <b>${f.cmp}</b>${A.quad?` (màxim n(n - 1)/2 = ${n*(n-1)/2})`:''}</span><span>${A.mv[0].toUpperCase()+A.mv.slice(1)} <b>${f.mov}</b></span>`;
+$('prev').disabled=pos===0;$('next').disabled=pos===F.length-1}
+
+function build(){const A=ALG[cur],inp=inputs[cur];$('err').textContent='';let err='',G;
+if(cur==='two'){const u=parse(inp.a),v=parse(inp.b);if(typeof u==='string'||typeof v==='string')err=typeof u==='string'?u:v;else if(!u.length||!v.length||u.length+v.length>20)err='Cada vector necessita almenys 1 valor, i entre tots dos com a molt 20.';
+else{u.sort((x,y)=>x-y);v.sort((x,y)=>x-y);G=genTwo(u,v);G.vals=u.concat(v);G.C=u.length+v.length;G.len=[u.length,v.length,G.C]}}
+else{const a=parse(inp.a),mx=A.race?40:14;if(typeof a==='string')err=a;else if(a.length<2||a.length>mx)err=`Poseu entre 2 i ${mx} valors.`;
+else{G=A.race?genRace(a):A.gen(a);G.vals=a;G.C=a.length;G.len=A.rows?A.rows.map((_,k)=>k?0:a.length):[]}}
+if(err){$('err').textContent=err;return}
+F=G;pos=0;$('scrub').max=F.length-1;stop();if(!A.race)setup();
+if(A.race){const n=F.C;$('ntext').textContent=`Amb n = ${n}: selecció i bombolla sempre fan n(n - 1)/2 = ${n*(n-1)/2} comparacions; el mergesort, com a molt unes n·log₂ n ≈ ${Math.round(n*Math.log2(n))}. La inserció depèn de l'entrada: proveu Ordenat (guanya) i Al revés (empata amb les pitjors). Amb Aleatori de 40 valors la diferència es dispara.`}
+draw()}
+
+const SPD=[1600,1100,700,420,200];
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Reprodueix'}
+function play(){if(timer){stop();return}if(pos>=F.length-1)pos=0;$('play').textContent='Pausa';
+const ms=SPD[$('speed').value-1]/(ALG[cur].race?3:1);document.documentElement.style.setProperty('--dur',Math.min(380,ms*.75)+'ms');
+timer=setInterval(()=>{if(pos>=F.length-1){stop();return}pos++;draw()},ms)}
+const step=d=>{stop();document.documentElement.style.setProperty('--dur','380ms');const p=pos+d;if(p>=0&&p<F.length){pos=p;draw()}};
+$('speed').addEventListener('input',()=>{if(timer){stop();play()}});
+$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
+$('first').onclick=()=>{stop();pos=0;draw()};$('play').onclick=play;
+$('scrub').oninput=e=>{stop();pos=+e.target.value;draw()};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'&&e.target.type!=='range')return;if(e.key==='ArrowRight'){e.preventDefault();step(1)}else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}else if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();play()}});
+
+function panel(){const A=ALG[cur],inp=inputs[cur]||(inputs[cur]={a:A.def,b:A.def2||''}),two=cur==='two';
+$('idea').textContent=A.idea;$('ntitle').textContent=A.race?'Per què importa el cost':A.name;$('ntext').textContent=A.note||'';
+$('legend').innerHTML=A.legend.map(([c,t])=>`<span><i class="sw c-${c}"></i>${esc(t)}</span>`).join('');
+$('inp').innerHTML=`<label for="va">${two?'Vector u':'Vector v'}</label><input id="va" inputmode="numeric" autocomplete="off">`+(two?`<label for="vb">Vector v</label><input id="vb" inputmode="numeric" autocomplete="off">`:'')+
+`<div class="row"><button id="apply">Aplica</button><button id="rand">Aleatori</button>${two?'':'<button id="asc">Ordenat</button><button id="desc">Al revés</button>'}<button id="reset">Exemple</button></div><div class="err" id="err"></div>`+(two?'<div style="font-size:13px;color:var(--soft)">Si no ho estan, els dos vectors s\'ordenen abans de fusionar.</div>':'');
+$('va').value=inp.a;if(two)$('vb').value=inp.b;
+const save=()=>{inp.a=$('va').value;if(two)inp.b=$('vb').value};
+const set=(a,b)=>{$('va').value=a;if(two)$('vb').value=b;save();build()};
+$('apply').onclick=()=>{save();build()};
+for(const id of two?['va','vb']:['va'])$(id).addEventListener('keydown',e=>{if(e.key==='Enter'){save();build()}});
+const len=()=>{const a=parse($('va').value);return Array.isArray(a)&&a.length>=2?a.length:8};
+const srt=a=>a.sort((x,y)=>x-y).join(' ');
+$('rand').onclick=()=>two?set(srt(rnd(6)),srt(rnd(7))):set(rnd(A.race&&len()<20?40:len()).join(' '));
+if(!two){$('asc').onclick=()=>set(srt(rnd(len())));$('desc').onclick=()=>set(rnd(len()).sort((x,y)=>y-x).join(' '))}
+$('reset').onclick=()=>set(A.def,A.def2||'')}
+
+$('tabs').innerHTML=Object.entries(ALG).map(([k,A])=>`<button data-k="${k}" aria-pressed="${k===cur}">${A.name}</button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);panel();build()};
+panel();build();
+}
+</script>
+</body>
+</html>
