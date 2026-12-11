@@ -2619,5 +2619,49 @@
     "repeticiones" : 0,
     "respuesta" : "0",
     "tema" : "Circuits de CC: Kirchhoff, divisor de tensió, Req, pont de Wheatstone"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "82DB3AC9-D6F1-4565-9362-EFE6265DBE80",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-11",
+    "pregunta" : "R = **40 Ω**, I = **7 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-11T05:45:53Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.28 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "90966965-0774-4BBA-B9EE-38157E807E80",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-11",
+    "pregunta" : "**21 V** sobre **600 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-11T05:45:53Z",
+    "repeticiones" : 0,
+    "respuesta" : "**35 mA**; **0.735 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C57A0869-9F7A-4CBF-B621-1BA409ACAD21",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-11",
+    "pregunta" : "R = **190 Ω**, I = **8 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-11T05:45:53Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1.52 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "6936611C-CF7C-413C-8FB3-2D90583BB887",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-11",
+    "pregunta" : "R = **200 Ω**, I = **9 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-11T05:45:53Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1.8 V**",
+    "tema" : "Ohm"
   }
 ]
