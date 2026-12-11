@@ -486,5 +486,13 @@
     "notas" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527337",
     "tipo" : "tarea",
     "titulo" : "[IC] Prova prèvia Pràctica 5"
+  },
+  {
+    "fecha" : "2026-12-18T13:05:00Z",
+    "hecho" : false,
+    "id" : "C69DF4A3-AC2D-4A9B-8F79-244DBF34BFC4",
+    "notas" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527339",
+    "tipo" : "tarea",
+    "titulo" : "[IC] Informe previ Pràctica 6"
   }
 ]
