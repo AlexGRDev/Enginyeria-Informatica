@@ -2663,5 +2663,49 @@
     "repeticiones" : 0,
     "respuesta" : "**1.8 V**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "04D42835-9889-451B-94DF-A2DE65F9A240",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-12",
+    "pregunta" : "**6 V** sobre **1200 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-12T05:45:42Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 mA**; **0.03 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "068904FE-F984-42CE-A904-B813531746BF",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-12",
+    "pregunta" : "R = **80 Ω**, I = **5 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-12T05:45:42Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.4 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "7F779FE7-3B5A-4B75-839A-4D9630A105C7",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-12",
+    "pregunta" : "**30 V** sobre **600 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-12T05:45:42Z",
+    "repeticiones" : 0,
+    "respuesta" : "**50 mA**; **1.5 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "335DF3B9-E036-4E0F-A877-455BC00A193B",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-12",
+    "pregunta" : "**24 V** sobre **100 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-12T05:45:42Z",
+    "repeticiones" : 0,
+    "respuesta" : "**240 mA**; **5.76 W**",
+    "tema" : "Ohm"
   }
 ]
