@@ -2707,5 +2707,16 @@
     "repeticiones" : 0,
     "respuesta" : "**240 mA**; **5.76 W**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "26594A95-89EE-49AD-8D69-FCA37372D79A",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-13",
+    "pregunta" : "Divisor de tensión: Vin = **3 V**, R1 = **4 kΩ** (arriba), R2 = **2 kΩ** (abajo). ¿Vout?",
+    "proxima" : "2026-12-13T06:02:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1 V**",
+    "tema" : "Circuitos"
   }
 ]
