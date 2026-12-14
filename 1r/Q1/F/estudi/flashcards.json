@@ -2707,5 +2707,71 @@
     "repeticiones" : 0,
     "respuesta" : "**240 mA**; **5.76 W**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "26594A95-89EE-49AD-8D69-FCA37372D79A",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-13",
+    "pregunta" : "Divisor de tensión: Vin = **3 V**, R1 = **4 kΩ** (arriba), R2 = **2 kΩ** (abajo). ¿Vout?",
+    "proxima" : "2026-12-13T06:02:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "160077DF-619E-4667-A2AB-8D77E4F97228",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-14",
+    "pregunta" : "Resistencias en serie: **40 Ω**, **70 Ω** y **30 Ω**. ¿Total?",
+    "proxima" : "2026-12-14T05:46:23Z",
+    "repeticiones" : 0,
+    "respuesta" : "**140 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "CD3FDF4C-E0A4-4EA7-BDD4-A8217DF0A480",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-14",
+    "pregunta" : "**60 Ω** en paralelo con **20 Ω**. ¿Resistencia equivalente?",
+    "proxima" : "2026-12-14T05:46:23Z",
+    "repeticiones" : 0,
+    "respuesta" : "**15 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "535211C9-F608-487E-A2E7-505477C71078",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-14",
+    "pregunta" : "**27 V** sobre **1200 Ω**. ¿Corriente? ¿Potencia?",
+    "proxima" : "2026-12-14T05:46:23Z",
+    "repeticiones" : 0,
+    "respuesta" : "**22.5 mA**; **0.6075 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "6063602F-6BE4-4844-9474-C2DEC28F0A96",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-14",
+    "pregunta" : "R = **140 Ω**, I = **4 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-14T05:46:23Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.56 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "6C05C5F9-3D6B-4A2E-9F4C-9E6724C5B953",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-14",
+    "pregunta" : "R = **160 Ω**, I = **8 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-14T05:46:23Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1.28 V**",
+    "tema" : "Ohm"
   }
 ]
