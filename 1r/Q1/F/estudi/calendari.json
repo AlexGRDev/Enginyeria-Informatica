@@ -10,12 +10,138 @@
   },
   {
     "asignatura" : "F",
+    "fecha" : "2026-12-17T07:00:00Z",
+    "hecho" : false,
+    "id" : "6269391D-7D29-471E-8FD7-DFE69D7F331A",
+    "notas" : "ProblemesTema1 problemas 1 y 28. Nudos y mallas, Thévenin con fuentes anuladas.",
+    "tipo" : "estudio",
+    "titulo" : "F: circuitos de CC (Kirchhoff, Thévenin)"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-17T13:00:00Z",
+    "hecho" : false,
+    "id" : "392474DB-8841-4AF6-BDA8-7BE10FC0F035",
+    "notas" : "3 problemas de ProblemesTema1. Escribir siempre las unidades.",
+    "tipo" : "estudio",
+    "titulo" : "F: Ohm, campo y potencial"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-18T13:00:00Z",
+    "hecho" : false,
+    "id" : "DD212CFE-6605-493F-A29A-206B008C1BE9",
+    "notas" : "Resonancia: Z = R, P = Vef²\/R. Ojo: prácticas de IC (14:00) y F (16:00) este día.",
+    "tipo" : "estudio",
+    "titulo" : "F: corriente alterna, RLC serie"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-20T07:00:00Z",
+    "hecho" : false,
+    "id" : "6E63BCCC-0CBF-41DD-8F93-C607433ADBCF",
+    "notas" : "RL: I(t) = (ε\/R)(1 − e^(−t\/τ)), τ = L\/R.",
+    "tipo" : "estudio",
+    "titulo" : "F: 5 problemas ProblemesTema2, transitorios RL\/RC"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-21T13:00:00Z",
+    "hecho" : false,
+    "id" : "DB44245E-048B-4598-815D-85A9DDB2015A",
+    "notas" : "Después del examen de IC.",
+    "tipo" : "estudio",
+    "titulo" : "F: simulacro Tema 1"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-22T13:00:00Z",
+    "hecho" : false,
+    "id" : "C4EC64D1-CA0F-4335-AC38-E5B17411D376",
+    "notas" : "H = R\/(R + jωL), módulo, igualar y despejar.",
+    "tipo" : "estudio",
+    "titulo" : "F: simulacro Tema 2, filtros"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-22T18:30:00Z",
+    "hecho" : false,
+    "id" : "DC5D31AE-1A79-41F5-BA3B-54AB3C85AADB",
+    "notas" : "Hasta las 22:00. Cama pronto.",
+    "tipo" : "estudio",
+    "titulo" : "F: errores y fórmulas"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-23T06:00:00Z",
+    "hecho" : false,
+    "id" : "0CC36DEA-07FC-45DD-8160-24D9D0233711",
+    "notas" : "07:00-08:15. Examen a las 9:00.",
+    "tipo" : "estudio",
+    "titulo" : "F: solo fórmulas antes del examen"
+  },
+  {
+    "asignatura" : "F",
     "fecha" : "2026-12-23T08:00:00Z",
     "hecho" : false,
     "id" : "2CFE8929-E063-401E-A5FC-A5C7A3ED985B",
     "notas" : "",
     "tipo" : "examen",
     "titulo" : "Parcial 2 F"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-26T13:00:00Z",
+    "hecho" : false,
+    "id" : "C007B085-E4B3-4550-B832-7106D20D0470",
+    "notas" : "Tarde y noche. ProblemesTema1.",
+    "tipo" : "estudio",
+    "titulo" : "F primera mitad: Coulomb, campo, corriente, Ohm"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2026-12-27T13:00:00Z",
+    "hecho" : false,
+    "id" : "DE224CFA-9D6E-418A-96FD-B5DAF0E8D2AE",
+    "notas" : "Tarde y noche. ProblemesTema1.",
+    "tipo" : "estudio",
+    "titulo" : "F primera mitad: Coulomb, campo, corriente, Ohm"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2027-01-14T13:00:00Z",
+    "hecho" : false,
+    "id" : "BA3430E6-304D-456E-BF06-254496DA3E62",
+    "notas" : "Tema 1 y Tema 2.",
+    "tipo" : "estudio",
+    "titulo" : "F: tarde y noche tras el examen de FM"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2027-01-15T07:00:00Z",
+    "hecho" : false,
+    "id" : "736DAA16-D7B8-40A3-9A1F-8EDEF5858F25",
+    "notas" : "Todo el día.",
+    "tipo" : "estudio",
+    "titulo" : "F: Tema 1 y 2 mezclados, simulacro"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2027-01-16T07:00:00Z",
+    "hecho" : false,
+    "id" : "76C31F75-B3FB-45D6-B9E7-F22E41C8CE92",
+    "notas" : "Todo el día. Corrección de errores.",
+    "tipo" : "estudio",
+    "titulo" : "F: segundo simulacro Tema 1 y 2"
+  },
+  {
+    "asignatura" : "F",
+    "fecha" : "2027-01-17T07:00:00Z",
+    "hecho" : false,
+    "id" : "9B756808-8BF9-4EF7-81B4-9105CC882BD1",
+    "notas" : "Fórmulas y errores. Examen mañana a las 9:00.",
+    "tipo" : "estudio",
+    "titulo" : "F: solo repaso"
   },
   {
     "asignatura" : "F",
