@@ -4,37 +4,37 @@
   "notaObjetivo" : 9.5,
   "temas" : [
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)",
       "peso" : 0.12
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Puertas lógicas y análisis de combinacionales (tabla de verdad)",
       "peso" : 0.12
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Síntesis de combinacionales (suma de minterms, ROM)",
       "peso" : 0.15
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Modelo temporal (tiempos de propagación, caminos críticos)",
       "peso" : 0.1
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Bloques aritméticos combinacionales para naturales (sumadores, comparadores, multiplexores)",
       "peso" : 0.12
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Números enteros (complemento a 2, operaciones y bloques aritméticos)",
       "peso" : 0.14
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Circuitos secuenciales",
       "peso" : 0.13
     },
@@ -44,12 +44,12 @@
       "peso" : 0.1
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "SISA (ensamblador)",
       "peso" : 0.01
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Arquitectura del computador",
       "peso" : 0.005
     },
