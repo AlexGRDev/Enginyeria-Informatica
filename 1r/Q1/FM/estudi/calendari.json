@@ -21,12 +21,93 @@
   },
   {
     "asignatura" : "FM",
+    "fecha" : "2026-12-15T18:30:00Z",
+    "hecho" : false,
+    "id" : "A01FC0AA-B4CE-425C-BA82-67C5876F5D1E",
+    "notas" : "6 ejercicios. Separar el último sumando y marcar H.I. Especificar n > 1.",
+    "tipo" : "estudio",
+    "titulo" : "FM: inducción con plantilla H.I. (n-1) \/ T.I. (n)"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2026-12-16T18:30:00Z",
+    "hecho" : false,
+    "id" : "9B2ECBE8-2311-4857-A23B-509B87262855",
+    "notas" : "19:30-22:30. Revisar cada igualdad antes de pasar a la siguiente línea.",
+    "tipo" : "estudio",
+    "titulo" : "FM: sumatorios desplegando a mano, aritmética"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2026-12-19T18:30:00Z",
+    "hecho" : false,
+    "id" : "BDBFC3AC-5B31-4A62-BEEF-EFA8FEFB89F8",
+    "notas" : "3 demostraciones de irracionalidad de EXAMFM.pdf. Indicar siempre el método.",
+    "tipo" : "estudio",
+    "titulo" : "FM: demostraciones (contrarrecíproco, irracionalidad)"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2026-12-20T13:00:00Z",
+    "hecho" : false,
+    "id" : "5A31F20C-2C98-4325-BDEA-651F91AF7716",
+    "notas" : "EXAMFM.pdf en condiciones reales.",
+    "tipo" : "estudio",
+    "titulo" : "FM: simulacro cronometrado y corrección"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2026-12-21T18:30:00Z",
+    "hecho" : false,
+    "id" : "75EF421E-90A0-485A-BBB8-E540E360A9EF",
+    "notas" : "Repaso de H.I.\/T.I., sumatorios y aritmética.",
+    "tipo" : "estudio",
+    "titulo" : "FM: errores y fórmulas"
+  },
+  {
+    "asignatura" : "FM",
     "fecha" : "2026-12-22T08:00:00Z",
     "hecho" : false,
     "id" : "27DB5E41-DD3A-4018-88A9-59B52DB076C0",
     "notas" : "",
     "tipo" : "examen",
     "titulo" : "Parcial 2 FM"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2026-12-28T13:00:00Z",
+    "hecho" : false,
+    "id" : "1D56BD74-00E8-41BA-840F-D4787E36C815",
+    "notas" : "EXAMFM.pdf, exámenes 2021-2022.",
+    "tipo" : "estudio",
+    "titulo" : "FM primera mitad: lógica, demostraciones, conjuntos"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2027-01-11T18:30:00Z",
+    "hecho" : false,
+    "id" : "67009522-F676-4DC6-9106-A7D9B265D8A0",
+    "notas" : "Ligero. Cama pronto.",
+    "tipo" : "estudio",
+    "titulo" : "FM: repaso (noche)"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2027-01-12T13:00:00Z",
+    "hecho" : false,
+    "id" : "3FE923C7-4B20-4F03-9449-06B925182E76",
+    "notas" : "Lógica, demostraciones, conjuntos y relaciones.",
+    "tipo" : "estudio",
+    "titulo" : "FM: tarde y noche tras el examen de IC"
+  },
+  {
+    "asignatura" : "FM",
+    "fecha" : "2027-01-13T07:00:00Z",
+    "hecho" : false,
+    "id" : "D01DCEEC-4DAF-444D-A2F4-8BF1FDF5011A",
+    "notas" : "Todo el día.",
+    "tipo" : "estudio",
+    "titulo" : "FM: simulacro EXAMFM.pdf, H.I.\/T.I., sumatorios, aritmética"
   },
   {
     "asignatura" : "FM",
