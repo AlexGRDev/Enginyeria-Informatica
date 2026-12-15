@@ -4836,5 +4836,49 @@
     "repeticiones" : 0,
     "respuesta" : "y=3",
     "tema" : "Conjunts i Relacions"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "461FDB12-8D62-4673-B7FF-ACE42340049D",
+    "intervalo" : 0,
+    "origen" : "tutor",
+    "pregunta" : "Definición con cuantificadores de función inyectiva y de exhaustiva",
+    "proxima" : "2026-12-15T13:57:02Z",
+    "repeticiones" : 0,
+    "respuesta" : "Inyectiva: $\\forall x,x' \\in A\\,(f(x)=f(x') \\to x=x')$. Exhaustiva: $\\forall y \\in B\\,\\exists x \\in A\\; f(x)=y$.",
+    "tema" : "Funcions"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "D8624BC2-152D-4B0F-9D3E-CF48218D7EC0",
+    "intervalo" : 0,
+    "origen" : "tutor",
+    "pregunta" : "¿Cómo se demuestra que una función NO es inyectiva y que NO es exhaustiva?",
+    "proxima" : "2026-12-15T13:57:02Z",
+    "repeticiones" : 0,
+    "respuesta" : "No inyectiva: dar un par $x\\neq x'$ con $f(x)=f(x')$. No exhaustiva: dar un $y$ del codominio y demostrar que no tiene antiimagen.",
+    "tema" : "Funcions"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C91D0291-37BC-4417-9CB9-9A569F190FEC",
+    "intervalo" : 0,
+    "origen" : "tutor",
+    "pregunta" : "Dos condiciones para que una asignación $f: A \\to B$ sea función",
+    "proxima" : "2026-12-15T13:57:02Z",
+    "repeticiones" : 0,
+    "respuesta" : "Existencia: todo $a \\in A$ tiene imagen en $B$. Unicidad: esa imagen es única.",
+    "tema" : "Funcions"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "AAE70B1C-36BF-4E88-87D8-874ED015AD1A",
+    "intervalo" : 0,
+    "origen" : "tutor",
+    "pregunta" : "Demostrar inyectividad de una función a trozos por paridad: ¿qué casos hay?",
+    "proxima" : "2026-12-15T13:57:02Z",
+    "repeticiones" : 0,
+    "respuesta" : "4 casos: par-par, impar-impar y los dos mixtos. Los mixtos suelen ser imposibles por paridad y hay que justificarlo explícitamente.",
+    "tema" : "Funcions"
   }
 ]
