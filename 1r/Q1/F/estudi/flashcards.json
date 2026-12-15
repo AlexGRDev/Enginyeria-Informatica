@@ -2773,5 +2773,38 @@
     "repeticiones" : 0,
     "respuesta" : "**1.28 V**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "143730DC-9135-488B-9106-2562B4E1C6CA",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-15",
+    "pregunta" : "R = **90 Ω**, I = **2 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-15T05:46:08Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.18 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C4F38063-D93C-40C0-A447-C2CEB3397D6D",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-15",
+    "pregunta" : "R = **190 Ω**, I = **4 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-15T05:46:08Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.76 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "260B4273-86AE-4556-8ECD-13FD6F2B0BB4",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-15",
+    "pregunta" : "R = **190 Ω**, I = **6 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-15T05:46:08Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1.14 V**",
+    "tema" : "Ohm"
   }
 ]
