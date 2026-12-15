@@ -227,6 +227,17 @@
       "nombre" : "Práctica de laboratorio 5",
       "nota" : 0,
       "tipo" : "laboratorio"
+    },
+    {
+      "asignatura" : "F",
+      "componente" : "ExLab",
+      "detalle" : "",
+      "fecha" : "2026-12-15T17:17:06Z",
+      "formato" : "Papel",
+      "id" : "1BC1C242-5EC9-4A76-940A-6510AEF2CE25",
+      "nombre" : "Examen de laboratorio (presentación oral)",
+      "nota" : 0,
+      "tipo" : "laboratorio"
     }
   ],
   "codigos" : {
