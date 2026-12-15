@@ -175,6 +175,33 @@
   },
   {
     "asignatura" : "IC",
+    "fecha" : "2026-12-15T14:30:00Z",
+    "hecho" : false,
+    "id" : "ACA648FB-4B16-449E-B48E-340F065868C5",
+    "notas" : "15:30-18:00. La entrega del tema 13 vence el 16\/12 a las 23:59.",
+    "tipo" : "estudio",
+    "titulo" : "IC: entrega tema 13, pesos de bit, rango en base b"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-16T07:00:00Z",
+    "hecho" : false,
+    "id" : "A93034AB-E0C2-49C4-952E-14462BFFD39A",
+    "notas" : "08:00-12:30. Empezar con 20 min de errores top.",
+    "tipo" : "estudio",
+    "titulo" : "IC: tabla de verdad, suma de minterms, ROM"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-16T13:00:00Z",
+    "hecho" : false,
+    "id" : "353BC179-6A16-4ED5-94AA-B121B394DC90",
+    "notas" : "14:00-18:00. Enumerar todos los caminos, incluidos los internos del bloque.",
+    "tipo" : "estudio",
+    "titulo" : "IC: caminos críticos con bloques y cronogramas con glitch"
+  },
+  {
+    "asignatura" : "IC",
     "externo" : "atenea-ev-22865748",
     "fecha" : "2026-12-16T22:59:00Z",
     "hecho" : false,
@@ -183,6 +210,24 @@
     "tipo" : "entrega",
     "titulo" : "Entrega d'exercicis en paper tema 13 (segona)",
     "url" : "https:\/\/atenea.upc.edu\/mod\/assign\/view.php?id=5527441"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-17T18:30:00Z",
+    "hecho" : false,
+    "id" : "368F74B4-D07D-47C3-8AFC-F83FA654B461",
+    "notas" : "Palabra de control: seguir el código C estado a estado.",
+    "tipo" : "estudio",
+    "titulo" : "IC: secuenciales, UPG y SISA"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-18T07:00:00Z",
+    "hecho" : false,
+    "id" : "C2861BDF-9BD0-4412-B7F1-83ACEC6EBA35",
+    "notas" : "El informe previ P6 vence hoy a las 14:05.",
+    "tipo" : "estudio",
+    "titulo" : "IC: informe previ P6 y palabra de control UPG"
   },
   {
     "asignatura" : "IC",
@@ -197,6 +242,15 @@
   },
   {
     "asignatura" : "IC",
+    "fecha" : "2026-12-18T18:30:00Z",
+    "hecho" : false,
+    "id" : "FCD9A9E4-788F-45CE-8619-26311A341094",
+    "notas" : "El Qüestionari vence hoy a las 23:59. Después FM: igualdades de conjuntos y relaciones con EXAMFM.pdf.",
+    "tipo" : "estudio",
+    "titulo" : "IC: Qüestionari Informe Final P6 + FM conjuntos y relaciones"
+  },
+  {
+    "asignatura" : "IC",
     "externo" : "atenea-ev-23023703",
     "fecha" : "2026-12-18T22:59:00Z",
     "hecho" : false,
@@ -205,6 +259,33 @@
     "tipo" : "tarea",
     "titulo" : "Qüestionari Informe Final Pràctica 6",
     "url" : "https:\/\/atenea.upc.edu\/mod\/quiz\/view.php?id=5527340"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-19T07:00:00Z",
+    "hecho" : false,
+    "id" : "409F9521-9325-4F0D-86AC-8B4A8A6A8138",
+    "notas" : "Examen pasado en condiciones reales.",
+    "tipo" : "estudio",
+    "titulo" : "IC: simulacro completo cronometrado"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-19T13:00:00Z",
+    "hecho" : false,
+    "id" : "1432D490-5A47-4BEF-BF88-53A73F05F1C1",
+    "notas" : "Primero corregir el simulacro, luego problemas de ProblemesTema2 de F.",
+    "tipo" : "estudio",
+    "titulo" : "IC: corrección de errores + F ProblemesTema2"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-20T18:30:00Z",
+    "hecho" : false,
+    "id" : "D4A1C972-198A-4043-A0E9-AD23195F0FFD",
+    "notas" : "La entrega vence hoy a las 23:59. Cama pronto.",
+    "tipo" : "estudio",
+    "titulo" : "IC: entrega tema 14 y repaso de errores"
   },
   {
     "asignatura" : "IC",
@@ -225,6 +306,78 @@
     "notas" : "",
     "tipo" : "examen",
     "titulo" : "Parcial 2 IC"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-29T13:00:00Z",
+    "hecho" : false,
+    "id" : "6AC425E7-9055-4273-A90B-CEF964E83642",
+    "notas" : "Pesos de bit, rango en base b, minterms.",
+    "tipo" : "estudio",
+    "titulo" : "IC primera mitad: naturales, combinacionales, aritméticos, C2"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2026-12-30T13:00:00Z",
+    "hecho" : false,
+    "id" : "556ED9DC-7914-4281-9377-9029A3DC8C16",
+    "notas" : "Caminos críticos, cronogramas con glitch.",
+    "tipo" : "estudio",
+    "titulo" : "IC primera mitad: naturales, combinacionales, aritméticos, C2"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2027-01-08T18:30:00Z",
+    "hecho" : false,
+    "id" : "1216A3F0-7EF0-423C-BCB7-C82CB2007A8D",
+    "notas" : "Tarde libre.",
+    "tipo" : "estudio",
+    "titulo" : "IC: repaso tras el examen de PRO1"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2027-01-09T07:00:00Z",
+    "hecho" : false,
+    "id" : "B4A8F8BF-DBD6-49FA-803C-193A3579EF37",
+    "notas" : "Errores top y teoría.",
+    "tipo" : "estudio",
+    "titulo" : "IC: temario completo"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2027-01-09T13:00:00Z",
+    "hecho" : false,
+    "id" : "83877FF5-28D5-492B-B4E9-DFB883A00069",
+    "notas" : "Cronometrado.",
+    "tipo" : "estudio",
+    "titulo" : "IC: simulacro completo con corrección"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2027-01-10T07:00:00Z",
+    "hecho" : false,
+    "id" : "162B2C16-BAD1-4228-AE16-4766A0313AD2",
+    "notas" : "Errores top y teoría.",
+    "tipo" : "estudio",
+    "titulo" : "IC: temario completo"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2027-01-10T13:00:00Z",
+    "hecho" : false,
+    "id" : "5FFB671C-17B3-495C-92D9-567D21D7D76A",
+    "notas" : "Cronometrado.",
+    "tipo" : "estudio",
+    "titulo" : "IC: segundo simulacro con corrección"
+  },
+  {
+    "asignatura" : "IC",
+    "fecha" : "2027-01-11T07:00:00Z",
+    "hecho" : false,
+    "id" : "9BB97B8A-F29F-4122-81DB-C574663B008F",
+    "notas" : "Examen mañana a las 9:00.",
+    "tipo" : "estudio",
+    "titulo" : "IC: solo errores"
   },
   {
     "asignatura" : "IC",
