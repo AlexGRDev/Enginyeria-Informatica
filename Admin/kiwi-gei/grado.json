@@ -184,6 +184,27 @@
       "nombre" : "Parcial 1 (temas 1 y 2)",
       "nota" : 0,
       "tipo" : "examen"
+    },
+    {
+      "asignatura" : "FM",
+      "componente" : "T1",
+      "detalle" : "",
+      "fecha" : "2026-12-15T17:02:02Z",
+      "formato" : "Papel",
+      "id" : "F5201F36-E750-4F71-BA87-8CA988E30445",
+      "nombre" : "0",
+      "tipo" : "laboratorio"
+    },
+    {
+      "asignatura" : "FM",
+      "componente" : "T2",
+      "detalle" : "",
+      "fecha" : "2026-12-15T17:02:27Z",
+      "formato" : "Papel",
+      "id" : "BA83EE9F-12A9-4729-9A3E-0CC35CCAD9B6",
+      "nombre" : "Prueba de taller 2",
+      "nota" : 0,
+      "tipo" : "laboratorio"
     }
   ],
   "codigos" : {
