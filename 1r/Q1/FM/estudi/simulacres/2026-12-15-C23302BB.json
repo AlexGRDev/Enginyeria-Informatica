@@ -1,0 +1,84 @@
+{
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 1.2,
+        "tema" : "Inducció"
+      },
+      {
+        "nota" : 2,
+        "tema" : "Sumatoris"
+      }
+    ],
+    "notaTotal" : 1.5,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "En el paso inductivo sustituye $n=2$ en lugar de trabajar con $n$ genérico a partir de la H.I.",
+            "patron" : "comprueba casos concretos en vez de demostrar",
+            "refuerzo" : "El pas inductiu treballa amb n genèric: ∑_{k=1}^{n} = ∑_{k=1}^{n−1} + últim terme, i després aplica la H.I.",
+            "tema" : "Inducció"
+          },
+          {
+            "descripcion" : "No formula la H.I. (con $n-1$) ni la tesi (con $n$) y no indica $n>1$; escribe solo «$n\\geq 2$» y un caso concreto.",
+            "patron" : "H.I. y T.I. mal formuladas",
+            "refuerzo" : "Plantilla: H.I. = l'enunciat amb n−1 al lloc de n; T.I. = l'enunciat amb n; especifica sempre n > 1.",
+            "tema" : "Inducció"
+          },
+          {
+            "descripcion" : "No separa $(-1)^{n-1}n^2$ del sumatorio ni usa la H.I. en ningún punto.",
+            "patron" : "no separa el último sumando ni aplica la H.I.",
+            "refuerzo" : "Esquema fix: separa l'últim terme, aplica la H.I. (marca-ho amb H.I. sobre ≤), i redueix la desigualtat restant a una de certa.",
+            "tema" : "Inducció"
+          }
+        ],
+        "feedback" : "Pas base ($n=1$): planteas bien la igualdad y calculas el miembro izquierdo $(-1)^0\\cdot 1^2=1$. El derecho queda como $(-1)^0\\frac{2}{2}$ con una flecha, sin evaluarlo a $1$ ni concluir que coinciden. Te doy 1,5 de 2.\n\nPas inductiu (0 de 8): escribes «$n\\geq 2$» y a continuación sustituyes $n=2$ en la fórmula, con el sumatorio sin límite superior claro. Eso es comprobar un caso concreto, no demostrar, y además es lo que ya queda cubierto por la base y el siguiente caso. Fallos concretos:\n- No hay H.I. (debería ser $\\sum_{k=1}^{n-1}(-1)^{k-1}k^2=(-1)^{n-2}\\frac{(n-1)n}{2}$) ni tesi con $n$, y no indicas $n>1$.\n- No separas el último término $(-1)^{n-1}n^2$ ni usas la H.I., que es el núcleo de la prueba.\n- No hay álgebra: faltan $(-1)^{n-2}=-(-1)^{n-1}$, el factor común y la simplificación a $(-1)^{n-1}\\frac{n(n+1)}{2}$.\n- Lo que escribes en la pizarra ($\\sum=(-1)^{2+1}\\frac{2(2+1)}{2}$) ni siquiera es la fórmula correcta para $n=2$: el exponente debería ser $n-1=1$. Revisa esa transcripción.",
+        "id" : "P1",
+        "puntosObtenidos" : 1.5
+      }
+    ],
+    "resumen" : "Solo hay el paso base y un arranque del paso inductivo. El paso base está bien planteado, aunque no cierras el miembro derecho. El paso inductivo no se hace: sustituyes $n=2$ en vez de trabajar con $n$ genérico, no formulas H.I. ni tesi, no separas el último término y no hay álgebra. Es el patrón de siempre en Inducció. Antes del parcial, practica la plantilla completa: base con los dos miembros, H.I. con $n-1$, tesi con $n$, separar el último sumando, marcar la H.I. y simplificar."
+  },
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 15,
+    "preguntas" : [
+      {
+        "criterios" : "Total 10 punts.\n- Pas base correcte, amb els dos membres calculats per a $n=1$: 2 punts.\n- H.I. i tesi ben formulades (H.I. amb $n-1$, tesi amb $n$, indicant $n>1$): 2 punts.\n- Separar l'últim terme del sumatori i aplicar la H.I. de manera explícita: 3 punts.\n- Àlgebra correcta ($(-1)^{n-2}=-(-1)^{n-1}$, factor comú, simplificació fins a $(-1)^{n-1}\\frac{n(n+1)}{2}$): 3 punts.\nPenalitzar: comprovar només casos concrets en lloc de $n$ genèric, errors de signe o aritmètics, i no marcar on s'usa la H.I.",
+        "ejercicio" : 1,
+        "enunciado" : "Demostreu per inducció que es compleix, per a tot natural $n \\geq 1$:\n\n$$\\sum_{k=1}^{n} (-1)^{k-1} k^2 = (-1)^{n-1}\\,\\frac{n(n+1)}{2}.$$",
+        "fuente" : "EXAMFM.pdf, Examen final 21\/gener\/2021, Problema 1",
+        "id" : "P1",
+        "opciones" : [
+
+        ],
+        "pagina" : 4,
+        "pdf" : "material\/EXAMFM.pdf",
+        "puntos" : 10,
+        "solucionReferencia" : "Prova per inducció sobre $n \\geq 1$.\n\n**Pas base, $n=1$.** Cal veure que $\\sum_{k=1}^{1} (-1)^{k-1}k^2 = (-1)^{0}\\,\\frac{1\\cdot 2}{2}$. El membre esquerre val $(-1)^0 \\cdot 1^2 = 1$ i el dret val $1\\cdot\\frac{2}{2}=1$. Certa.\n\n**Pas inductiu.** Sigui $n > 1$.\n\n- Hipòtesi d'inducció (H.I.): $\\sum_{k=1}^{n-1} (-1)^{k-1}k^2 = (-1)^{n-2}\\,\\frac{(n-1)n}{2}$.\n- Tesi: $\\sum_{k=1}^{n} (-1)^{k-1}k^2 = (-1)^{n-1}\\,\\frac{n(n+1)}{2}$.\n\nDemostració de la tesi usant la H.I.:\n\n$$\\sum_{k=1}^{n} (-1)^{k-1}k^2 \\overset{\\text{sep. últim terme}}{=} \\sum_{k=1}^{n-1} (-1)^{k-1}k^2 + (-1)^{n-1}n^2 \\overset{\\text{H.I.}}{=} (-1)^{n-2}\\,\\frac{(n-1)n}{2} + (-1)^{n-1}n^2.$$\n\nCom que $(-1)^{n-2} = -(-1)^{n-1}$, traiem factor comú $(-1)^{n-1}$:\n\n$$= (-1)^{n-1}\\left(-\\frac{(n-1)n}{2} + n^2\\right) = (-1)^{n-1}\\,\\frac{-n^2 + n + 2n^2}{2} = (-1)^{n-1}\\,\\frac{n^2+n}{2} = (-1)^{n-1}\\,\\frac{n(n+1)}{2},$$\n\nque és la tesi. Per tant la fórmula val per a tot $n \\geq 1$.",
+        "tema" : "Sumatoris",
+        "tipo" : "desarrollo"
+      }
+    ],
+    "titulo" : "Ejercicio · Sumatoris"
+  },
+  "fecha" : "2026-12-15T06:59:19Z",
+  "fuentes" : [
+    "material\/EXAMFM.pdf"
+  ],
+  "id" : "C23302BB-4A91-4966-A26C-59D63353700C",
+  "minutos" : 11,
+  "modo" : "estilo",
+  "notaAntes" : 0.7840973161981033,
+  "notaDespues" : 0.7894013118940143,
+  "pizarras" : {
+    "P1" : [
+      "estudi\/simulacres\/2026-12-15-C23302BB\/P1-1.png"
+    ]
+  },
+  "respuestas" : {
+
+  }
+}
