@@ -4,7 +4,7 @@
   "notaObjetivo" : 9.5,
   "temas" : [
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)",
       "peso" : 0.12
     },
@@ -39,17 +39,17 @@
       "peso" : 0.13
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Procesadores de propósito específico (camino de datos y unidad de control)",
       "peso" : 0.1
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "SISA (ensamblador)",
       "peso" : 0.01
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Arquitectura del computador",
       "peso" : 0.005
     },
