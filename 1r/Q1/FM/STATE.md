@@ -3,7 +3,7 @@
 <!-- kiwi-gei:estat:inici -->
 ## Nota si el examen fuera hoy
 
-Generado por Kiwi GEI el 2026-12-04. Objetivo: **8,0**. Próximo examen: Parcial 2 FM, 2026-12-22 (en 18 días).
+Generado por Kiwi GEI el 2026-12-15. Objetivo: **8,0**. Próximo examen: Parcial 2 FM, 2026-12-22 (en 7 días).
 
 **Estimación: 1,3 / 10** (-6,7 respecto al objetivo). Cobertura del temario evaluada: 100 %. Pesimista (lo no evaluado cuenta 0): 1,3.
 
@@ -13,7 +13,7 @@ Generado por Kiwi GEI el 2026-12-04. Objetivo: **8,0**. Próximo examen: Parcial
 | Inducció | 25 % | 1,0 | 3 | 2026-10-27 (estilo) |
 | Conjunts i Relacions | 25 % | 0,5 | 3 | 2026-10-27 (estilo) |
 | Lògica | 15 % | 4,1 | 3 | 2026-10-27 (estilo) |
-| Sumatoris | 10 % | 1,4 | 3 | 2026-10-27 (estilo) |
+| Sumatoris | 10 % | 1,5 | 4 | 2026-12-15 (ejercicio) |
 | Funcions (fuera del examen) | 0 % | sin evaluar | 0 | - |
 | Divisibilitat (fuera del examen) | 0 % | sin evaluar | 0 | - |
 | Congruències (fuera del examen) | 0 % | sin evaluar | 0 | - |

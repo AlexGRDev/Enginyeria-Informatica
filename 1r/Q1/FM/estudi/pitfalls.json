@@ -17,7 +17,8 @@
     "ejemplos" : [
       "La H.I. no és cap proposició ('n+1') i la T.I. no correspon a l'enunciat per a n.",
       "H.I. y T.I. sobre un enunciado que no es el pedido, base en n=0 en vez de n=1, y la H.I. no es el enunciado con n−1 del problema.",
-      "La H.I. incluye el último sumando y cota 1\/(n-1); la T.I. tiene una cota inventada 1\/((n-1)(n+2))."
+      "La H.I. incluye el último sumando y cota 1\/(n-1); la T.I. tiene una cota inventada 1\/((n-1)(n+2)).",
+      "No formula la H.I. (con $n-1$) ni la tesi (con $n$) y no indica $n>1$; escribe solo «$n\\geq 2$» y un caso concreto."
     ],
     "id" : "9F8702B1-BAA9-4720-8B26-60DD4F5A6B49",
     "patron" : "H.I. y T.I. mal formuladas",
@@ -25,21 +26,23 @@
     "racha" : 0,
     "refuerzo" : "Plantilla: H.I. = l'enunciat amb n−1 al lloc de n; T.I. = l'enunciat amb n; especifica sempre n > 1.",
     "tema" : "Inducció",
-    "ultima" : "2026-10-27T14:33:15Z",
-    "veces" : 3
+    "ultima" : "2026-12-15T07:10:45Z",
+    "veces" : 4
   },
   {
     "descripcion" : "Al pas inductiu substitueix valors concrets (n=3, k=2) en lloc de raonar per a un n genèric.",
     "ejemplos" : [
-      "Al pas inductiu substitueix valors concrets (n=3, k=2) en lloc de raonar per a un n genèric."
+      "Al pas inductiu substitueix valors concrets (n=3, k=2) en lloc de raonar per a un n genèric.",
+      "En el paso inductivo sustituye $n=2$ en lugar de trabajar con $n$ genérico a partir de la H.I."
     ],
     "id" : "3F94F74C-FAA6-431B-BA75-CCD5578D0888",
     "patron" : "comprueba casos concretos en vez de demostrar",
     "primera" : "2026-10-25T17:46:45Z",
+    "racha" : 0,
     "refuerzo" : "El pas inductiu treballa amb n genèric: ∑_{k=1}^{n} = ∑_{k=1}^{n−1} + últim terme, i després aplica la H.I.",
     "tema" : "Inducció",
-    "ultima" : "2026-10-25T17:46:45Z",
-    "veces" : 1
+    "ultima" : "2026-12-15T07:10:45Z",
+    "veces" : 2
   },
   {
     "descripcion" : "Interpreta ∑_{k=1}^{n} 1\/k² com a potències del tipus 'k^(n+1)' i escriu 'Σ k = 1' com si fos un valor.",
@@ -146,14 +149,16 @@
   {
     "descripcion" : "No aparece ∑_{k=1}^{n} = ∑_{k=1}^{n-1} + 1\/(n²+n+1) ni el paso con H.I. ni la reducción a 1\/(n²+n+1) ≤ 1\/n-1\/(n+1).",
     "ejemplos" : [
-      "No aparece ∑_{k=1}^{n} = ∑_{k=1}^{n-1} + 1\/(n²+n+1) ni el paso con H.I. ni la reducción a 1\/(n²+n+1) ≤ 1\/n-1\/(n+1)."
+      "No aparece ∑_{k=1}^{n} = ∑_{k=1}^{n-1} + 1\/(n²+n+1) ni el paso con H.I. ni la reducción a 1\/(n²+n+1) ≤ 1\/n-1\/(n+1).",
+      "No separa $(-1)^{n-1}n^2$ del sumatorio ni usa la H.I. en ningún punto."
     ],
     "id" : "7481E259-E8F5-4129-AB25-28D877E0132F",
     "patron" : "no separa el último sumando ni aplica la H.I.",
     "primera" : "2026-10-27T14:33:15Z",
+    "racha" : 0,
     "refuerzo" : "Esquema fix: separa l'últim terme, aplica la H.I. (marca-ho amb H.I. sobre ≤), i redueix la desigualtat restant a una de certa.",
     "tema" : "Inducció",
-    "ultima" : "2026-10-27T14:33:15Z",
-    "veces" : 1
+    "ultima" : "2026-12-15T07:10:45Z",
+    "veces" : 2
   }
 ]
