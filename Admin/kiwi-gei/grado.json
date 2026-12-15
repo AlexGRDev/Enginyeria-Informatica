@@ -187,16 +187,6 @@
     },
     {
       "asignatura" : "FM",
-      "componente" : "T1",
-      "detalle" : "",
-      "fecha" : "2026-12-15T17:02:02Z",
-      "formato" : "Papel",
-      "id" : "F5201F36-E750-4F71-BA87-8CA988E30445",
-      "nombre" : "0",
-      "tipo" : "laboratorio"
-    },
-    {
-      "asignatura" : "FM",
       "componente" : "T2",
       "detalle" : "",
       "fecha" : "2026-12-15T17:02:27Z",
