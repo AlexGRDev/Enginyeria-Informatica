@@ -4,52 +4,52 @@
   "notaObjetivo" : 5.5,
   "temas" : [
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Càrrega elèctrica i llei de Coulomb",
       "peso" : 0.08
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Camp elèctric i potencial (E = -∇V)",
       "peso" : 0.1
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Corrent elèctric (I = dQ\/dt, I = n·q·v_d·A, J)",
       "peso" : 0.08
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Llei d'Ohm (V = IR, J = σE) i resistència",
       "peso" : 0.1
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Circuits de CC: Kirchhoff, divisor de tensió, Req, pont de Wheatstone",
       "peso" : 0.14
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Corrent Altern",
       "peso" : 0.15
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Electrònica i portes lògiques",
       "peso" : 0.15
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Ones",
       "peso" : 0.15
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Oscil·loscopi i polímetre (mesures Vpp, Vef, T, f)",
       "peso" : 0.03
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Simulació amb LTspice",
       "peso" : 0.02
     }
