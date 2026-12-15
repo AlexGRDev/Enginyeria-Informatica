@@ -205,6 +205,28 @@
       "nombre" : "Parcial 1 ",
       "nota" : 0,
       "tipo" : "examen"
+    },
+    {
+      "asignatura" : "F",
+      "componente" : "L4",
+      "detalle" : "",
+      "fecha" : "2026-12-15T17:16:30Z",
+      "formato" : "Papel",
+      "id" : "BF1A480D-4037-4F0E-8A83-740E6BE79896",
+      "nombre" : "Práctica de laboratorio 4",
+      "nota" : 0,
+      "tipo" : "laboratorio"
+    },
+    {
+      "asignatura" : "F",
+      "componente" : "L5",
+      "detalle" : "",
+      "fecha" : "2026-12-15T17:16:45Z",
+      "formato" : "Papel",
+      "id" : "513FF2BF-D1BE-40F8-A6CC-6C0A693CCB64",
+      "nombre" : "Práctica de laboratorio 5",
+      "nota" : 0,
+      "tipo" : "laboratorio"
     }
   ],
   "codigos" : {
