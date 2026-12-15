@@ -20,6 +20,150 @@
   },
   {
     "asignatura" : "PRO1",
+    "fecha" : "2026-12-23T18:30:00Z",
+    "hecho" : false,
+    "id" : "61CA04FE-BB8A-4950-A613-D1B78B75C826",
+    "notas" : "Después del Parcial 2 F. Jutge: funciones auxiliares, lectura de secuencia.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1 ligero"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2026-12-24T07:00:00Z",
+    "hecho" : false,
+    "id" : "4B4A6024-2F74-47F7-8294-22ED3FE66E07",
+    "notas" : "Recorrido de dígitos con %10 y \/10. @pre y @post antes de implementar.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: funciones auxiliares y tipos básicos"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2026-12-26T07:00:00Z",
+    "hecho" : false,
+    "id" : "7EB5CA38-2824-4829-99E2-B3132A0363E6",
+    "notas" : "Jutge: 3-4 problemas. Vector e índices, sin punteros.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: funciones auxiliares y tipos básicos"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2026-12-27T07:00:00Z",
+    "hecho" : false,
+    "id" : "84EEB7CC-C9F0-47D8-A643-1DAAD353099C",
+    "notas" : "Lectura de secuencia sin sentinela, mínimo en curso, elementos consecutivos.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: E\/S y secuencias"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2026-12-28T07:00:00Z",
+    "hecho" : false,
+    "id" : "CE0DBE0E-D558-4647-A510-FA07D8AFBBDB",
+    "notas" : "Jutge: recorrido de dígitos y funciones auxiliares.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: mañana de práctica"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2026-12-29T07:00:00Z",
+    "hecho" : false,
+    "id" : "00F047F8-799C-4D09-B636-EB709DC107C1",
+    "notas" : "Recursión sobre dígitos, caso base x==0 and y==0.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: mañana de práctica"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2026-12-30T07:00:00Z",
+    "hecho" : false,
+    "id" : "2000461B-625E-4DFC-ACFB-FAFB660E38A6",
+    "notas" : "A las 20:00 ya tienes la sesión de lldb.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: mañana de práctica"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2026-12-31T07:00:00Z",
+    "hecho" : false,
+    "id" : "27912D00-A453-4CED-BAF2-C121E3E8A263",
+    "notas" : "El resto del día libre.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: mañana de práctica"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-02T07:00:00Z",
+    "hecho" : false,
+    "id" : "8C5C6560-7DF3-431D-B22D-279C25DC88D0",
+    "notas" : "Todo el día. Jutge con especificación @pre\/@post.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1 a fondo: recursividad, std::string, cadenas C, punteros"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-03T07:00:00Z",
+    "hecho" : false,
+    "id" : "BFAD995E-C5EB-46E7-ACAD-C98E71890D97",
+    "notas" : "Todo el día.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1 a fondo: recursividad, std::string, cadenas C, punteros"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-04T07:00:00Z",
+    "hecho" : false,
+    "id" : "FCCDA0FE-1579-4AC0-81C1-C711E5065B82",
+    "notas" : "Examen pasado en condiciones reales.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: simulacro completo cronometrado"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-04T13:00:00Z",
+    "hecho" : false,
+    "id" : "E191718B-B04D-4DD9-9DAC-22342182A007",
+    "notas" : "Rehacer lo fallado con @pre\/@post.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: corrección del simulacro"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-05T07:00:00Z",
+    "hecho" : false,
+    "id" : "6D7A79D2-9828-41E5-9ED2-8FF5560C116F",
+    "notas" : "A las 20:00 sesión de lldb.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1 a fondo"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-06T07:00:00Z",
+    "hecho" : false,
+    "id" : "31D318F3-3A7A-4193-921D-6EC038C83233",
+    "notas" : "Segundo simulacro.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: simulacro completo cronometrado"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-06T13:00:00Z",
+    "hecho" : false,
+    "id" : "DA3D1EC2-A366-4EF3-8CFE-E4D502E008F6",
+    "notas" : "Rehacer lo fallado.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: corrección del simulacro"
+  },
+  {
+    "asignatura" : "PRO1",
+    "fecha" : "2027-01-07T07:00:00Z",
+    "hecho" : false,
+    "id" : "9018989C-A7DB-4A0B-92F4-307803830D1D",
+    "notas" : "Cama pronto. Examen mañana a las 9:00.",
+    "tipo" : "estudio",
+    "titulo" : "PRO1: repaso ligero de errores"
+  },
+  {
+    "asignatura" : "PRO1",
     "fecha" : "2027-01-08T08:00:00Z",
     "hecho" : false,
     "id" : "C37DABCC-CDA0-43E3-876E-157F1A131207",
