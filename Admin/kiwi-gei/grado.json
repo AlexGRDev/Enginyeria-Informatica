@@ -107,18 +107,6 @@
       "tipo" : "practica"
     },
     {
-      "asignatura" : "FM",
-      "componente" : "L",
-      "detalle" : "Notes_LAB1_-_51L1.pdf",
-      "fecha" : "2026-10-25T17:02:39Z",
-      "formato" : "Racó (PDF)",
-      "id" : "090FB722-2A65-4B57-8EB4-07D61DEB604E",
-      "nombre" : "Laboratorio \/ talleres 1",
-      "nota" : 0,
-      "origen" : "raco|https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/128190?format=json|0",
-      "tipo" : "laboratorio"
-    },
-    {
       "asignatura" : "F",
       "componente" : "L1",
       "detalle" : "",
@@ -198,13 +186,25 @@
     },
     {
       "asignatura" : "FM",
-      "componente" : "T2",
+      "componente" : "T1",
       "detalle" : "0",
       "fecha" : "2026-12-15T17:09:35Z",
       "formato" : "Papel",
       "id" : "5C4DBCB7-B7DD-453E-A3C1-14E1ADD9368D",
-      "nombre" : "Prueba de taller 2",
+      "nombre" : "Prueba de taller 1",
+      "nota" : 0,
       "tipo" : "laboratorio"
+    },
+    {
+      "asignatura" : "FM",
+      "componente" : "P1",
+      "detalle" : "",
+      "fecha" : "2026-12-15T17:10:39Z",
+      "formato" : "Papel",
+      "id" : "5268FF91-BB85-4713-8932-2BBC94387FF9",
+      "nombre" : "Primer parcial (fuera de horas de clase)",
+      "nota" : 0,
+      "tipo" : "examen"
     }
   ],
   "codigos" : {
@@ -429,6 +429,9 @@
   },
   "examenes" : {
     "F" : {
+      "parcial" : 0
+    },
+    "FM" : {
       "parcial" : 0
     },
     "IC" : {
