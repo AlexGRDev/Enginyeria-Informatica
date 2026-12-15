@@ -195,6 +195,16 @@
       "nombre" : "Prueba de taller 2",
       "nota" : 0,
       "tipo" : "laboratorio"
+    },
+    {
+      "asignatura" : "FM",
+      "componente" : "T2",
+      "detalle" : "0",
+      "fecha" : "2026-12-15T17:09:35Z",
+      "formato" : "Papel",
+      "id" : "5C4DBCB7-B7DD-453E-A3C1-14E1ADD9368D",
+      "nombre" : "Prueba de taller 2",
+      "tipo" : "laboratorio"
     }
   ],
   "codigos" : {
