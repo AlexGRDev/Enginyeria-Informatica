@@ -1,0 +1,42 @@
+{
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 10,
+    "preguntas" : [
+      {
+        "criterios" : "12 casillas vacías, cada una vale 10\/12 ≈ 0,83 puntos (equivale a -0,1 sobre 1,2 por cada valor incorrecto en el original). Cada fila (3 casillas) vale 2,5 puntos. Una casilla de Xs o Xu que sea coherente con un error anterior de la misma fila se penaliza igualmente, salvo que el razonamiento sea correcto y solo falle la aritmética.",
+        "ejercicio" : 1,
+        "enunciado" : "Cada fila de la tabla tiene 4 columnas con: el vector $X$ de 8 bits, $X$ expresado en hexadecimal, el valor en decimal $X_u$, que representa $X$ interpretado como un número natural codificado en binario, y el valor en decimal $X_s$, que representa $X$ interpretado como un número entero codificado en binario en Ca2. Completa todas las casillas vacías.\n\n| $X$ | $X$ (hexa) | $X_u$ | $X_s$ |\n|---|---|---|---|\n| | 0x5A | | |\n| | | | -29 |\n| 10100111 | | | |\n| | | 56 | |\n\n(En la última fila el dato es el valor decimal 56; para ese vector $X_u = X_s = 56$.)",
+        "fuente" : "21-22-Q1-EF-part1-enunciado.pdf, ejercicio 1",
+        "id" : "P1",
+        "opciones" : [
+
+        ],
+        "pagina" : 1,
+        "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/21-22-Q1-EF-part1-enunciado.pdf",
+        "puntos" : 10,
+        "solucionReferencia" : "Fila 1: 0x5A = 0101 1010, X = 01011010. Xu = 64+16+8+2 = 90. MSB = 0, así que Xs = 90.\n\nFila 2: Xs = -29 en Ca2 de 8 bits. Xu = 256 - 29 = 227. 227 = 128+64+32+2+1 = 11100011, hexa 0xE3. Comprobación: 11100011 como Ca2 = -128+64+32+2+1 = -29.\n\nFila 3: X = 10100111 = 1010 0111, hexa 0xA7. Xu = 128+32+4+2+1 = 167. MSB = 1, así que Xs = 167 - 256 = -89.\n\nFila 4: 56 = 32+16+8 = 00111000, hexa 0x38. MSB = 0, así que Xu = Xs = 56.\n\n| X | X (hexa) | Xu | Xs |\n|---|---|---|---|\n| 01011010 | 0x5A | 90 | 90 |\n| 11100011 | 0xE3 | 227 | -29 |\n| 10100111 | 0xA7 | 167 | -89 |\n| 00111000 | 0x38 | 56 | 56 |",
+        "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)",
+        "tipo" : "desarrollo"
+      }
+    ],
+    "titulo" : "Ejercicio · Representación de números naturales (base b, binario, hexadecimal, conversiones)"
+  },
+  "fecha" : "2026-12-16T15:40:10Z",
+  "fuentes" : [
+    "material\/atenea\/Enunciats i Solucions dels Exàmens\/21-22-Q1-EF-part1-enunciado.pdf"
+  ],
+  "id" : "81FE5ECD-0C01-4A30-B3AA-5C1870B543C7",
+  "minutos" : 18,
+  "modo" : "estilo",
+  "notaAntes" : 0.894243135394071,
+  "pizarras" : {
+    "P1" : [
+      "estudi\/simulacres\/2026-12-16-81FE5ECD\/P1-1.png"
+    ]
+  },
+  "respuestas" : {
+
+  }
+}
