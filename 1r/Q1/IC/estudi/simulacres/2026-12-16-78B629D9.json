@@ -1,0 +1,78 @@
+{
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 0,
+        "tema" : "Síntesis de combinacionales (suma de minterms, ROM)"
+      }
+    ],
+    "notaTotal" : 0,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "Ejercicio en blanco: no coloca las X en el mapa ni agrupa unos usando los indiferentes para obtener la suma de productos mínima.",
+            "patron" : "No sabe abordar la simplificación por mapa de Karnaugh con indiferentes",
+            "refuerzo" : "Montar el mapa con columnas en orden Gray (00, 01, 11, 10), poner 1, 0 y X según la tabla, y hacer los grupos de potencia de 2 más grandes posibles usando las X solo cuando amplían un grupo.",
+            "tema" : "Síntesis de combinacionales (suma de minterms, ROM)"
+          },
+          {
+            "descripcion" : "Ejercicio en blanco: no cuenta los minterms con las X tomadas como 0 ni las puertas AND y OR necesarias.",
+            "patron" : "No sabe abordar la suma de minterms",
+            "refuerzo" : "Un minterm por cada fila con salida 1 (X como 0): una AND de $n$ entradas por minterm y una OR con tantas entradas como minterms.",
+            "tema" : "Síntesis de combinacionales (suma de minterms, ROM)"
+          },
+          {
+            "descripcion" : "Ejercicio en blanco: no dimensiona la ROM (palabras y bits por palabra) a partir de entradas y salidas.",
+            "patron" : "No sabe abordar el contenido de una ROM",
+            "refuerzo" : "Palabras $= 2^{n}$ con $n$ entradas; bits por palabra = número de salidas. Aquí $2^3 = 8$ palabras de 1 bit.",
+            "tema" : "Síntesis de combinacionales (suma de minterms, ROM)"
+          }
+        ],
+        "feedback" : "Sin respuesta y sin imágenes de pizarra legibles en la entrega, por lo que no se puede puntuar ningún apartado. Lo que se esperaba: a) mapa con filas $x$ y columnas $yz$ en orden Gray (00, 01, 11, 10), con las X en $(0,01)$ y $(0,10)$. Se agrupan la fila $x=0$ completa, usando las X como 1, y las columnas $yz=01$ y $yz=11$, usando la X de $(0,01)$ como 1. Resultado: $w = \\overline{x} + z$. b) Con las X a 0 hay 4 minterms (000, 011, 101, 111): 4 AND de 3 entradas y 1 OR de 4 entradas. c) ROM de $2^3 = 8$ palabras de 1 bit.",
+        "id" : "P1",
+        "puntosObtenidos" : 0
+      }
+    ],
+    "resumen" : "Ejercicio en blanco: la respuesta llega vacía y no hay imágenes de pizarra adjuntas, así que no hay nada que puntuar. Nota 0 sobre 10. Hay que repasar el mapa de Karnaugh con indiferentes, el conteo de puertas de la suma de minterms y el dimensionado de una ROM."
+  },
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 15,
+    "preguntas" : [
+      {
+        "criterios" : "a) 6,7 puntos: mapa de Karnaugh correcto con las X bien colocadas (5,3 puntos; si las agrupaciones son correctas pero no mínimas, solo la mitad de esa parte) y expresión mínima $\\overline{x} + z$ (1,4 puntos, solo si el mapa está bien). b) 1,3 puntos: respuesta binaria, 4 AND de 3 entradas y 1 OR de 4 entradas. c) 2,0 puntos: respuesta binaria, 8 palabras de 1 bit.",
+        "ejercicio" : 4,
+        "enunciado" : "Dada la tabla de verdad correspondiente a una función que calcula $w$, responde a las siguientes preguntas.\n\nTabla de verdad (la X indica valor indiferente):\n\n| x | y | z | w |\n|---|---|---|---|\n| 0 | 0 | 0 | 1 |\n| 0 | 0 | 1 | X |\n| 0 | 1 | 0 | X |\n| 0 | 1 | 1 | 1 |\n| 1 | 0 | 0 | 0 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | 1 |\n\na) Dibujad el mapa de Karnaugh marcando claramente las agrupaciones de unos adecuadas para obtener la expresión mínima en suma de productos de la función $w$. Escribid la expresión mínima en suma de productos de $w$. (6,7 puntos)\n\nb) Si implementamos directamente la expresión (sin optimizar) en suma de minterms de la función $w$ considerando las X como 0, ¿cuántas puertas AND y OR y con cuántas entradas hacen falta? (1,3 puntos)\n\nc) Si implementamos la función $w$ con una ROM, ¿cuántas palabras y cuántos bits por palabra tiene la ROM? (2,0 puntos)",
+        "fuente" : "19-20-Q1-EF-parte1_Enunciado.pdf, ejercicio 4 (puntuación de la solución oficial: 0,5 + 0,1 + 0,15 = 0,75, reescalada a 10; el enunciado impreso indica 0,3\/0,1\/0,1)",
+        "id" : "P1",
+        "opciones" : [
+
+        ],
+        "pagina" : 2,
+        "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/19-20-Q1-EF-parte1_Enunciado.pdf",
+        "puntos" : 10,
+        "solucionReferencia" : "a) Mapa de Karnaugh (filas $x$, columnas $yz$ en orden Gray 00, 01, 11, 10):\n\n| $x \\backslash yz$ | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| 0 | 1 | X | 1 | X |\n| 1 | 0 | 1 | 1 | 0 |\n\nAgrupaciones: la fila $x=0$ entera (1, X, 1, X, usando las X como 1) da $\\overline{x}$. Las columnas $yz=01$ y $yz=11$ (cuatro casillas, las dos X de la fila 0 no importan aquí) dan $z$.\n\n$$w = \\overline{x} + z$$\n\nb) Con las X consideradas 0, los unos están en las filas 000, 011, 101 y 111, es decir 4 minterms. Hacen falta 4 puertas AND de 3 entradas y 1 puerta OR de 4 entradas (más inversores para las variables negadas).\n\nc) La ROM tiene una dirección por cada combinación de las 3 entradas: $2^3 = 8$ palabras, y una sola salida: 1 bit por palabra (8 palabras de 1 bit).",
+        "tema" : "Síntesis de combinacionales (suma de minterms, ROM)",
+        "tipo" : "desarrollo"
+      }
+    ],
+    "titulo" : "Ejercicio · Síntesis de combinacionales (suma de minterms, ROM)"
+  },
+  "fecha" : "2026-12-16T16:01:37Z",
+  "fuentes" : [
+    "material\/atenea\/Enunciats i Solucions dels Exàmens\/19-20-Q1-EF-parte1_Enunciado.pdf"
+  ],
+  "id" : "78B629D9-9C74-4196-B7AE-11DC22A27B9F",
+  "minutos" : 13,
+  "modo" : "estilo",
+  "notaAntes" : 0.30013857304937375,
+  "notaDespues" : 0.300138674055456,
+  "pizarras" : {
+
+  },
+  "respuestas" : {
+
+  }
+}

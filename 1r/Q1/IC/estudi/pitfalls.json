@@ -104,15 +104,17 @@
       "No escribe minterms, ni contenido de ROM, ni usa el decodificador.",
       "Sin conexiones del descodificador ni OR del estado siguiente.",
       "No escribe F como suma de minterms.",
-      "Sin minterms de p, sin conteo de puertas, sin tamaño de ROM ni síntesis con decodificador."
+      "Sin minterms de p, sin conteo de puertas, sin tamaño de ROM ni síntesis con decodificador.",
+      "Ejercicio en blanco: no cuenta los minterms con las X tomadas como 0 ni las puertas AND y OR necesarias."
     ],
     "id" : "FA83ED46-8155-4733-905B-A252E7AC8C39",
     "patron" : "No sabe abordar la suma de minterms",
     "primera" : "2026-10-25T20:31:53Z",
-    "refuerzo" : "Un minterm por cada fila con salida 1, y contar puertas a partir de ellos.",
+    "racha" : 0,
+    "refuerzo" : "Un minterm por cada fila con salida 1 (X como 0): una AND de $n$ entradas por minterm y una OR con tantas entradas como minterms.",
     "tema" : "Síntesis de combinacionales (suma de minterms, ROM)",
-    "ultima" : "2026-10-26T09:29:21Z",
-    "veces" : 5
+    "ultima" : "2026-12-16T16:15:42Z",
+    "veces" : 6
   },
   {
     "descripcion" : "Pregunta en blanco.",
@@ -120,15 +122,17 @@
       "Pregunta en blanco.",
       "No rellena la ROM a partir de la especificación en pseudocódigo.",
       "Sin contenido de ROM para el CLC de salidas (000->00, 001->00, 010->01, 011->10, 100->11, resto XX).",
-      "No rellena ninguna de las 16 palabras."
+      "No rellena ninguna de las 16 palabras.",
+      "Ejercicio en blanco: no dimensiona la ROM (palabras y bits por palabra) a partir de entradas y salidas."
     ],
     "id" : "7F1BBAAE-8B7C-4781-9A48-A7F391FA4BE5",
     "patron" : "No sabe abordar el contenido de una ROM",
     "primera" : "2026-10-25T20:31:53Z",
-    "refuerzo" : "Dirección = 4·Yu + Xu; recorrer los valores de Yu y marcar los Xu < Yu.",
+    "racha" : 0,
+    "refuerzo" : "Palabras $= 2^{n}$ con $n$ entradas; bits por palabra = número de salidas. Aquí $2^3 = 8$ palabras de 1 bit.",
     "tema" : "Síntesis de combinacionales (suma de minterms, ROM)",
-    "ultima" : "2026-10-26T09:29:21Z",
-    "veces" : 4
+    "ultima" : "2026-12-16T16:15:42Z",
+    "veces" : 5
   },
   {
     "descripcion" : "Pregunta en blanco.",
@@ -287,6 +291,19 @@
     "refuerzo" : "Mirar el MSB: si es 0, $X_s = X_u$; si es 1, $X_s = X_u - 256$. Para pasar de $X_s$ negativo a vector, sumar 256 y convertir. Comprobar con $-128 + $ resto de pesos.",
     "tema" : "Números enteros (complemento a 2, operaciones y bloques aritméticos)",
     "ultima" : "2026-12-16T15:59:31Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "Ejercicio en blanco: no coloca las X en el mapa ni agrupa unos usando los indiferentes para obtener la suma de productos mínima.",
+    "ejemplos" : [
+      "Ejercicio en blanco: no coloca las X en el mapa ni agrupa unos usando los indiferentes para obtener la suma de productos mínima."
+    ],
+    "id" : "4F8D9B0D-7D38-42AD-81A7-D92C5EF81542",
+    "patron" : "No sabe abordar la simplificación por mapa de Karnaugh con indiferentes",
+    "primera" : "2026-12-16T16:15:42Z",
+    "refuerzo" : "Montar el mapa con columnas en orden Gray (00, 01, 11, 10), poner 1, 0 y X según la tabla, y hacer los grupos de potencia de 2 más grandes posibles usando las X solo cuando amplían un grupo.",
+    "tema" : "Síntesis de combinacionales (suma de minterms, ROM)",
+    "ultima" : "2026-12-16T16:15:42Z",
     "veces" : 1
   }
 ]

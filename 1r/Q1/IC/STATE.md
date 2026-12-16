@@ -11,7 +11,7 @@ Generado por Kiwi GEI el 2026-12-16. Objetivo: **9,5**. Próximo examen: Parcial
 |---|---|---|---|---|
 | Representación de números naturales (base b, binario, hexadecimal, conversiones) | 12 % | 0,4 | 6 | 2026-12-16 (ejercicio) |
 | Puertas lógicas y análisis de combinacionales (tabla de verdad) (fuera del examen) | 12 % | 0,3 | 5 | 2026-11-10 (tutor) |
-| Síntesis de combinacionales (suma de minterms, ROM) (fuera del examen) | 15 % | 0,0 | 5 | 2026-11-10 (tutor) |
+| Síntesis de combinacionales (suma de minterms, ROM) (fuera del examen) | 15 % | 0,0 | 6 | 2026-12-16 (ejercicio) |
 | Modelo temporal (tiempos de propagación, caminos críticos) (fuera del examen) | 10 % | 0,0 | 5 | 2026-11-10 (tutor) |
 | Bloques aritméticos combinacionales para naturales (sumadores, comparadores, multiplexores) (fuera del examen) | 12 % | 0,0 | 1 | 2026-11-10 (tutor) |
 | Números enteros (complemento a 2, operaciones y bloques aritméticos) (fuera del examen) | 14 % | 0,0 | 1 | 2026-11-10 (tutor) |

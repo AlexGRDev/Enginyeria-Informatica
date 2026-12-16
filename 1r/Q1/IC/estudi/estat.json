@@ -135,7 +135,7 @@
       ]
     },
     "Representación de números naturales (base b, binario, hexadecimal, conversiones)" : {
-      "dominio" : 0.4415730780961033,
+      "dominio" : 0.4415731586701425,
       "evaluaciones" : [
         {
           "evidencia" : "Test diagnóstico IC: Parcial 1 (temas 2 y 3): 0,2",
@@ -176,7 +176,7 @@
       ]
     },
     "SISA (ensamblador)" : {
-      "dominio" : 0.2816075824156487,
+      "dominio" : 0.28160758241564876,
       "evaluaciones" : [
         {
           "evidencia" : "Primer ejercicio de SISA (ensamblador a pseudocódigo): semántica de CMPLT y de BNZ\/BZ mal entendida, bucle no detectado, instrucciones omitidas.",
@@ -223,6 +223,12 @@
           "evidencia" : "Nota oficial EP1 (T2-T7) publicada: 0 (Notes50-26-27-Q1.pdf, grupo 51). Nota global del parcial, sin desglose por tema.",
           "fecha" : "2026-11-10T08:00:53Z",
           "fuente" : "tutor",
+          "nota" : 0
+        },
+        {
+          "evidencia" : "Ejercicio · Síntesis de combinacionales (suma de minterms, ROM): 0,0",
+          "fecha" : "2026-12-16T16:15:42Z",
+          "fuente" : "ejercicio",
           "nota" : 0
         }
       ]
