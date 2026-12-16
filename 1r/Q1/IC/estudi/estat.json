@@ -135,7 +135,7 @@
       ]
     },
     "Representación de números naturales (base b, binario, hexadecimal, conversiones)" : {
-      "dominio" : 1.0356855889210679,
+      "dominio" : 0.4415730780961033,
       "evaluaciones" : [
         {
           "evidencia" : "Test diagnóstico IC: Parcial 1 (temas 2 y 3): 0,2",
@@ -166,11 +166,17 @@
           "fecha" : "2026-11-10T08:00:53Z",
           "fuente" : "tutor",
           "nota" : 0
+        },
+        {
+          "evidencia" : "Ejercicio · Representación de números naturales (base b, binario, hexadecimal, conversiones): 0,0",
+          "fecha" : "2026-12-16T15:59:31Z",
+          "fuente" : "ejercicio",
+          "nota" : 0
         }
       ]
     },
     "SISA (ensamblador)" : {
-      "dominio" : 0.28160758241564876,
+      "dominio" : 0.2816075824156487,
       "evaluaciones" : [
         {
           "evidencia" : "Primer ejercicio de SISA (ensamblador a pseudocódigo): semántica de CMPLT y de BNZ\/BZ mal entendida, bucle no detectado, instrucciones omitidas.",

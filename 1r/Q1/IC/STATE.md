@@ -3,13 +3,13 @@
 <!-- kiwi-gei:estat:inici -->
 ## Nota si el examen fuera hoy
 
-Generado por Kiwi GEI el 2026-12-15. Objetivo: **9,5**. Próximo examen: Parcial 2 IC, 2026-12-21 (en 6 días).
+Generado por Kiwi GEI el 2026-12-16. Objetivo: **9,5**. Próximo examen: Parcial 2 IC, 2026-12-21 (en 5 días).
 
-**Estimación: 1,0 / 10** (-8,5 respecto al objetivo). Cobertura del temario evaluada: 100 %. Pesimista (lo no evaluado cuenta 0): 1,0.
+**Estimación: 0,4 / 10** (-9,1 respecto al objetivo). Cobertura del temario evaluada: 100 %. Pesimista (lo no evaluado cuenta 0): 0,4.
 
 | Tema | Peso | Dominio | Evaluaciones | Última |
 |---|---|---|---|---|
-| Representación de números naturales (base b, binario, hexadecimal, conversiones) | 12 % | 1,0 | 5 | 2026-11-10 (tutor) |
+| Representación de números naturales (base b, binario, hexadecimal, conversiones) | 12 % | 0,4 | 6 | 2026-12-16 (ejercicio) |
 | Puertas lógicas y análisis de combinacionales (tabla de verdad) (fuera del examen) | 12 % | 0,3 | 5 | 2026-11-10 (tutor) |
 | Síntesis de combinacionales (suma de minterms, ROM) (fuera del examen) | 15 % | 0,0 | 5 | 2026-11-10 (tutor) |
 | Modelo temporal (tiempos de propagación, caminos críticos) (fuera del examen) | 10 % | 0,0 | 5 | 2026-11-10 (tutor) |

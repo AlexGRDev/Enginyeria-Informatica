@@ -1,4 +1,51 @@
 {
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 0.5,
+        "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)"
+      },
+      {
+        "nota" : 0,
+        "tema" : "Números enteros (complemento a 2, operaciones y bloques aritméticos)"
+      }
+    ],
+    "notaTotal" : 0,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "Fila 1 en blanco: no pasa 0x5A a 01011010. En la fila 2 el hexa 0xC2 no corresponde al vector escrito.",
+            "patron" : "No expande cada dígito hexadecimal a 4 bits al pasar hexadecimal a binario",
+            "refuerzo" : "Convertir cada dígito hexadecimal a su nibble (5=0101, A=1010, E=1110, 3=0011) y concatenar; el vector final debe tener 8 bits.",
+            "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)"
+          },
+          {
+            "descripcion" : "10100111 escrito como 0x8D en vez de 0xA7.",
+            "patron" : "No agrupa de 4 en 4 bits al pasar binario a hexadecimal",
+            "refuerzo" : "Separar en nibbles desde la derecha (1010 | 0111) y convertir cada uno (1010=A, 0111=7).",
+            "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)"
+          },
+          {
+            "descripcion" : "No calcula $X_u$ de 01011010 (90), 10100111 (167) ni obtiene el vector de 56. Tampoco construye un vector coherente con -29 (escribe 00010111).",
+            "patron" : "Pesos de bit mal asignados (empieza en 2 en vez de 1 o orden invertido)",
+            "refuerzo" : "Restar pesos 128, 64, 32, 16, 8, 4, 2, 1 desde el mayor que cabe y comprobar sumando.",
+            "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)"
+          },
+          {
+            "descripcion" : "No aplica $X_s = X_u$ si MSB = 0 y $X_s = X_u - 256$ si MSB = 1. Escribe $X_s$ = 229 para un vector que vale 56, y no obtiene $X_u = 227$ a partir de $X_s = -29$.",
+            "patron" : "No sabe abordar la interpretación en complemento a 2 de un vector de 8 bits ($X_s$)",
+            "refuerzo" : "Mirar el MSB: si es 0, $X_s = X_u$; si es 1, $X_s = X_u - 256$. Para pasar de $X_s$ negativo a vector, sumar 256 y convertir. Comprobar con $-128 + $ resto de pesos.",
+            "tema" : "Números enteros (complemento a 2, operaciones y bloques aritméticos)"
+          }
+        ],
+        "feedback" : "Fila 1 (0x5A): sin rellenar. Debía ser $X$ = 01011010, $X_u = 64+16+8+2 = 90$ y $X_s = 90$ (MSB = 0). Fila 2 ($X_s = -29$): pones $X$ = 00010111 (vale 23, no -29) y hexa 0xC2 (= 11000010, no coincide ni con tu propio vector); $X_u$ queda con '?'. Correcto: $X_u = 256-29 = 227$, $X$ = 11100011, hexa 0xE3. Fila 3 (10100111): pones 0x8D, pero 1010 0111 = 0xA7 (A=1010, 7=0111); $X_u$ y $X_s$ en blanco: $X_u = 128+32+4+2+1 = 167$ y $X_s = 167-256 = -89$. Fila 4 ($X_u = 56$): $X$ y hexa en blanco (56 = 00111000 = 0x38) y $X_s$ = 229, incorrecto: con MSB = 0, $X_s = X_u = 56$, y además 229 ni siquiera es coherente con ningún vector de 8 bits que valga 56. Resultado: 0 de 12 casillas correctas. No hay criterio que dé crédito parcial, porque ninguna casilla coincide con la solución.",
+        "id" : "P1",
+        "puntosObtenidos" : 0
+      }
+    ],
+    "resumen" : "0 sobre 10. De las 12 casillas, 6 están en blanco y 6 tienen un valor incorrecto. No hay ni una conversión hex↔binario ni binario→natural correcta. Las celdas rellenadas no son coherentes ni entre sí (el vector de la fila 2 no cuadra con su hexadecimal ni con el $X_s$ dado). Prioridad: dominar a mano la tríada binario↔hexadecimal↔$X_u$ con 8 bits y la regla $X_s = X_u - 256$ si el MSB es 1."
+  },
   "diagnostico" : false,
   "ejercicio" : true,
   "examen" : {
@@ -31,6 +78,7 @@
   "minutos" : 18,
   "modo" : "estilo",
   "notaAntes" : 0.894243135394071,
+  "notaDespues" : 0.3001307996410005,
   "pizarras" : {
     "P1" : [
       "estudi\/simulacres\/2026-12-16-81FE5ECD\/P1-1.png"

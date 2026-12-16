@@ -6,31 +6,34 @@
       "Tabla de pesos 2..256 y binario resultante incorrecto para el decimal dado.",
       "Usa 256 como peso del primer bit en vectores de 8 bits, con 9 pesos y alineación desplazada; en la fila 4 genera un vector de 9 bits.",
       "Xu = 180, 110 y vector de 201 con un bit mal (11011001 = 217).",
-      "No hay ninguna conversión entre bases 2, 10 y 16."
+      "No hay ninguna conversión entre bases 2, 10 y 16.",
+      "No calcula $X_u$ de 01011010 (90), 10100111 (167) ni obtiene el vector de 56. Tampoco construye un vector coherente con -29 (escribe 00010111)."
     ],
     "id" : "294C8402-8280-48E3-8D5B-0C304BD13C99",
     "patron" : "Pesos de bit mal asignados (empieza en 2 en vez de 1 o orden invertido)",
     "primera" : "2026-10-25T20:31:52Z",
     "racha" : 0,
-    "refuerzo" : "Restar pesos 256, 128, 64, ... desde el mayor que cabe y comprobar sumando.",
+    "refuerzo" : "Restar pesos 128, 64, 32, 16, 8, 4, 2, 1 desde el mayor que cabe y comprobar sumando.",
     "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)",
-    "ultima" : "2026-11-20T07:53:18Z",
-    "veces" : 5
+    "ultima" : "2026-12-16T15:59:31Z",
+    "veces" : 6
   },
   {
     "descripcion" : "El hexadecimal dado (952) no corresponde a ninguna agrupación de nibbles de 10101101.",
     "ejemplos" : [
       "El hexadecimal dado (952) no corresponde a ninguna agrupación de nibbles de 10101101.",
       "11001011 convertido a BB en vez de CB: el nibble 1100 se lee como B.",
-      "Fila 1: 10101100 convertido a 0x10B en lugar de AC."
+      "Fila 1: 10101100 convertido a 0x10B en lugar de AC.",
+      "10100111 escrito como 0x8D en vez de 0xA7."
     ],
     "id" : "5D58A881-9392-4A05-A292-5B59638EBE23",
     "patron" : "No agrupa de 4 en 4 bits al pasar binario a hexadecimal",
     "primera" : "2026-10-25T20:31:52Z",
-    "refuerzo" : "Separar en nibbles desde la derecha y convertir cada uno (1010=A, 1101=D, 1100=C).",
+    "racha" : 0,
+    "refuerzo" : "Separar en nibbles desde la derecha (1010 | 0111) y convertir cada uno (1010=A, 0111=7).",
     "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)",
-    "ultima" : "2026-10-26T09:29:21Z",
-    "veces" : 3
+    "ultima" : "2026-12-16T15:59:31Z",
+    "veces" : 4
   },
   {
     "descripcion" : "Apartado b en blanco.",
@@ -178,15 +181,17 @@
     "descripcion" : "6D da 1101110 (7 bits) y 9F da un vector de 9 bits en lugar de 01101101 y 10011111.",
     "ejemplos" : [
       "6D da 1101110 (7 bits) y 9F da un vector de 9 bits en lugar de 01101101 y 10011111.",
-      "Fila 2: 6D no se expandió a 0110 1101; el vector escrito es 01101110 y el hex 0D."
+      "Fila 2: 6D no se expandió a 0110 1101; el vector escrito es 01101110 y el hex 0D.",
+      "Fila 1 en blanco: no pasa 0x5A a 01011010. En la fila 2 el hexa 0xC2 no corresponde al vector escrito."
     ],
     "id" : "073BECEE-BE89-42A7-8226-B32E7F3A269C",
     "patron" : "No expande cada dígito hexadecimal a 4 bits al pasar hexadecimal a binario",
     "primera" : "2026-10-26T07:41:29Z",
-    "refuerzo" : "Convertir cada dígito hexadecimal a su nibble (6=0110, D=1101, 9=1001, F=1111) y concatenar; el vector final debe tener 8 bits.",
+    "racha" : 0,
+    "refuerzo" : "Convertir cada dígito hexadecimal a su nibble (5=0101, A=1010, E=1110, 3=0011) y concatenar; el vector final debe tener 8 bits.",
     "tema" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)",
-    "ultima" : "2026-10-26T09:29:21Z",
-    "veces" : 2
+    "ultima" : "2026-12-16T15:59:31Z",
+    "veces" : 3
   },
   {
     "descripcion" : "Sin arcos en el grafo de la XOR de los dos últimos bits.",
@@ -269,6 +274,19 @@
     "refuerzo" : "Evaluar el bloque para cada valor de F, calculando la operación seleccionada en hexadecimal (ADD, XOR, SHL, etc.).",
     "tema" : "Bloques aritméticos combinacionales para naturales (sumadores, comparadores, multiplexores)",
     "ultima" : "2026-11-20T07:53:18Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "No aplica $X_s = X_u$ si MSB = 0 y $X_s = X_u - 256$ si MSB = 1. Escribe $X_s$ = 229 para un vector que vale 56, y no obtiene $X_u = 227$ a partir de $X_s = -29$.",
+    "ejemplos" : [
+      "No aplica $X_s = X_u$ si MSB = 0 y $X_s = X_u - 256$ si MSB = 1. Escribe $X_s$ = 229 para un vector que vale 56, y no obtiene $X_u = 227$ a partir de $X_s = -29$."
+    ],
+    "id" : "6E24AAC2-01D6-450D-97A7-9F99C11475AC",
+    "patron" : "No sabe abordar la interpretación en complemento a 2 de un vector de 8 bits ($X_s$)",
+    "primera" : "2026-12-16T15:59:31Z",
+    "refuerzo" : "Mirar el MSB: si es 0, $X_s = X_u$; si es 1, $X_s = X_u - 256$. Para pasar de $X_s$ negativo a vector, sumar 256 y convertir. Comprobar con $-128 + $ resto de pesos.",
+    "tema" : "Números enteros (complemento a 2, operaciones y bloques aritméticos)",
+    "ultima" : "2026-12-16T15:59:31Z",
     "veces" : 1
   }
 ]
