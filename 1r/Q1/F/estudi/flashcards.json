@@ -2828,5 +2828,27 @@
     "repeticiones" : 0,
     "respuesta" : "**0.14 V**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "313AECB3-0A2A-46B8-828B-3555EEF80FFC",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-17",
+    "pregunta" : "Resistencias en serie: **80 Ω**, **90 Ω** y **70 Ω**. ¿Total?",
+    "proxima" : "2026-12-17T05:45:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**240 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "5C37CCE5-58E2-40CC-9CCE-599991EAFBD9",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-17",
+    "pregunta" : "R = **30 Ω**, I = **5 mA**. ¿Tensión en la resistencia?",
+    "proxima" : "2026-12-17T05:45:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.15 V**",
+    "tema" : "Ohm"
   }
 ]
