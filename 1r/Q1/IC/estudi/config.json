@@ -4,7 +4,7 @@
   "notaObjetivo" : 9.5,
   "temas" : [
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Representación de números naturales (base b, binario, hexadecimal, conversiones)",
       "peso" : 0.12
     },
