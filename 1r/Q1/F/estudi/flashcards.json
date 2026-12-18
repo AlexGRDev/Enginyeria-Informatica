@@ -2850,5 +2850,93 @@
     "repeticiones" : 0,
     "respuesta" : "**0.15 V**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "E4CCBB47-074F-49FC-B576-12120C67B97C",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "Series resistors: **80 Ω**, **60 Ω** and **80 Ω**. Total?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**220 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "6D5E0840-710B-45B7-8B65-16BA85F0463C",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "Peak to peak spans **4 divisions** at **5 V\/div**. Vpp and amplitude?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "Vpp = **20 V**; amplitud = **10 V**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "01C6D7A2-05DD-492D-A522-04537EAFF2DD",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "R = **170 Ω**, I = **5 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.85 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "FCD056DB-23FF-42B0-AB51-7A5FC7A81A1A",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "R = **150 Ω**, I = **3 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.45 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "18210108-DA0E-4E42-9BC0-7CB28E6B0C1D",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "Frequency **50 Hz**. Period?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**20 ms**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "7DDBE8E9-0F98-43A5-AAC9-16B89811B9C2",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "Voltage divider: Vin = **4 V**, R1 = **5 kΩ** (top), R2 = **15 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**3 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C77393CC-4FBC-45C5-B4C3-DF7EA6810DAA",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "**33 V** across **1,200 Ω**. Current? Power?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**27.5 mA**; **0.9075 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F16A0012-1D77-446A-B8CD-5185F00ADF65",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-18",
+    "pregunta" : "Voltage divider: Vin = **12 V**, R1 = **1 kΩ** (top), R2 = **2 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-18T05:46:15Z",
+    "repeticiones" : 0,
+    "respuesta" : "**8 V**",
+    "tema" : "Circuitos"
   }
 ]
