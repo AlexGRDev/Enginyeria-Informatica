@@ -241,7 +241,7 @@
       ]
     },
     "Funciones auxiliares" : {
-      "dominio" : 2.453190857248781,
+      "dominio" : 2.4531908572487806,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -312,7 +312,7 @@
       ]
     },
     "Punteros y aritmética de punteros" : {
-      "dominio" : 1.1660006003328962,
+      "dominio" : 1.1660006003328964,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -454,7 +454,7 @@
       ]
     },
     "Tipos básicos" : {
-      "dominio" : 3.1477279465599497,
+      "dominio" : 3.1514324632222923,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -687,6 +687,12 @@
         {
           "evidencia" : "tarjetas estudiadas",
           "fecha" : "2026-12-18T05:48:51Z",
+          "fuente" : "flashcards",
+          "nota" : 3.229585385313597
+        },
+        {
+          "evidencia" : "tarjetas estudiadas",
+          "fecha" : "2026-12-19T05:49:17Z",
           "fuente" : "flashcards",
           "nota" : 3.229585385313597
         }
