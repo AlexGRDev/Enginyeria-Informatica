@@ -2938,5 +2938,104 @@
     "repeticiones" : 0,
     "respuesta" : "**8 V**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "1DACAFE6-C9A8-4B0A-B190-9A1E9D2195AF",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "R = **80 Ω**, I = **7 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.56 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "4A76D616-EF09-43BD-B145-88BB612FEA4F",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "**60 Ω** in parallel with **20 Ω**. Equivalent resistance?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**15 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C2075001-B35D-4F14-92DC-332DFA4E5A3B",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "**12 V** across **300 Ω**. Current? Power?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**40 mA**; **0.48 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F826F742-C662-4D4D-89E6-7B7A4D40586E",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "Frequency **400 Hz**. Period?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**2.5 ms**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "AAAAB2D3-AAD7-45F0-8628-55F306ED0366",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "**12 V** across **200 Ω**. Current? Power?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**60 mA**; **0.72 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "A96825A0-560B-4EF7-A278-794B01DA0710",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "R = **70 Ω**, I = **2 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.14 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "06579D8C-0B6B-45E6-9BD2-1AA1F5BB8578",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "R = **130 Ω**, I = **4 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.52 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "45984F81-3C5F-4B64-B3B6-192D95F1921B",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "Frequency **200 Hz**. Period?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 ms**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "184CD6AE-A260-4AF3-9F50-B747D3BC7C66",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-19",
+    "pregunta" : "Voltage divider: Vin = **8 V**, R1 = **6 kΩ** (top), R2 = **2 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-19T05:46:03Z",
+    "repeticiones" : 0,
+    "respuesta" : "**2 V**",
+    "tema" : "Circuitos"
   }
 ]
