@@ -238,6 +238,17 @@
       "nombre" : "Examen de laboratorio (presentación oral)",
       "nota" : 0,
       "tipo" : "laboratorio"
+    },
+    {
+      "asignatura" : "FM",
+      "detalle" : "Notes_LAB1_-_51F.pdf",
+      "fecha" : "2026-12-20T17:43:20Z",
+      "formato" : "Racó (PDF)",
+      "id" : "5C72E6D7-858F-41AB-A71B-FC0412401E4D",
+      "nombre" : "Laboratori 1 Laboratori 2",
+      "nota" : 0,
+      "origen" : "raco|https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/131027?format=json|0",
+      "tipo" : "laboratorio"
     }
   ],
   "codigos" : {
@@ -763,7 +774,8 @@
     "https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/130236?format=json",
     "https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/130253?format=json",
     "https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/130333?format=json",
-    "https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/130494?format=json"
+    "https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/130494?format=json",
+    "https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/131027?format=json"
   ],
   "rutina" : {
     "comida" : "12:30",
