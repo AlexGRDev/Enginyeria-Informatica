@@ -81,7 +81,7 @@
   ],
   "temas" : {
     "Cadenas estilo C (char*)" : {
-      "dominio" : 2.0450230003534777,
+      "dominio" : 2.0450230003534773,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -158,7 +158,7 @@
       ]
     },
     "E\/S con std::cin\/std::cout" : {
-      "dominio" : 3.0841529449888268,
+      "dominio" : 3.084152944988827,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -241,7 +241,7 @@
       ]
     },
     "Funciones auxiliares" : {
-      "dominio" : 2.4531908572487806,
+      "dominio" : 2.453190857248781,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -312,7 +312,7 @@
       ]
     },
     "Punteros y aritmética de punteros" : {
-      "dominio" : 1.1660006003328964,
+      "dominio" : 1.1660006003328967,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -454,7 +454,7 @@
       ]
     },
     "Tipos básicos" : {
-      "dominio" : 3.1549786969418774,
+      "dominio" : 3.1582699684552398,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -701,11 +701,17 @@
           "fecha" : "2026-12-20T17:30:35Z",
           "fuente" : "flashcards",
           "nota" : 3.229585385313597
+        },
+        {
+          "evidencia" : "tarjetas estudiadas",
+          "fecha" : "2026-12-21T05:49:46Z",
+          "fuente" : "flashcards",
+          "nota" : 3.229585385313597
         }
       ]
     },
     "std::string" : {
-      "dominio" : 1.0076922211572126,
+      "dominio" : 1.0076922211572128,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
