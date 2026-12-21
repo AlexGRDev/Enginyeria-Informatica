@@ -1,0 +1,155 @@
+{
+  "actual" : "p1",
+  "guardado" : "2026-12-21T06:22:26Z",
+  "intento" : {
+    "diagnostico" : false,
+    "examen" : {
+      "duracionMinutos" : 150,
+      "preguntas" : [
+        {
+          "criterios" : "Apartado a (0,2 en total): 0,1 por cada etiqueta, binario (Loop 0,1; Res 0,1).\nApartado b (0,8 en total): 0,2 por cada dirección y 0,2 por cada contenido (cuatro casillas), binario cada una. Para BNZ se acepta 0x83FA o 0x8BFA.\nApartado c (0,5 en total): 0,2 la dirección y 0,3 el contenido, binario cada una.\nNo hay crédito parcial por el razonamiento: cuenta el resultado de cada casilla.",
+          "ejercicio" : 1,
+          "enunciado" : "Ejercicio 1 (1.5 puntos) El programa en ensamblador SISA que se muestra a continuación se ha traducido a lenguaje máquina situando la sección de datos (.data) a partir de la dirección 0xC000 y justo a continuación la sección de código (.text).\n\n```\n.data\n        N = 5\nV1:     .word 0x0100, 0x0302, 0x0504\n        .even\nRes:    .space 2\n\n.text\n        MOVI    R1, lo(N)\n        MOVHI   R1, hi(N)\n        MOVI    R2, lo(V1)\n        MOVHI   R2, hi(V1)\n        MOVI    R3, lo(Sub)\n        MOVHI   R3, hi(Sub)\n        MOVI    R4, 0\n        ADDI    R5, R2, 0\nloop:   JALR    R7, R3\n        LDB     R6,0(R2)\n        ADD     R4, R6, R0\n        ADDI    R2, R2, 1\n        ADDI    R1, R1, -1\n        BNZ     R1, loop\n        ST      6(R5), R4\n        …\nsub:    IN      R0, Key_status\n        BZ      R0, sub\n        IN      R0, Key_data\n        JALR    R7, R7\n.end\n```\n\nUna vez ensamblado y cargado el programa en la memoria y antes de comenzar su ejecución:\n\na. ¿A qué direcciones de memoria corresponden las etiquetas o direcciones simbólicas siguientes?\n   Loop = ______    Res = ______\n\nb. ¿Cuál es la dirección de memoria y su contenido donde han quedado almacenadas las siguientes instrucciones una vez cargado el programa?\n   Tabla (Instrucción | @memoria y contenido):\n   - MOVHI R1, hi(N)  →  Memw[0x ____ ] = 0x ____\n   - BNZ R1, loop     →  Memw[0x ____ ] = 0x ____\n\nc. Una vez ejecutado el programa en el SISC Von Neumann, asumiendo que el usuario teclea un “5” cada segundo hasta que finaliza el programa, ¿Cuál es la dirección de la memoria donde ha escrito la instrucción (ST 6(R5), R4) y cuál es su contenido?\n   Memw[0x ____ ] = 0x ____\n\n(ver listado de código también en el PDF original)",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 1",
+          "id" : "p1",
+          "opciones" : [
+
+          ],
+          "pagina" : 1,
+          "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-Enunciat.pdf",
+          "puntos" : 1.5,
+          "solucionReferencia" : "a. Loop = 0xC018; Res = 0xC006.\n\nb. MOVHI R1, hi(N): Memw[0xC00A] = 0x9300.\n   BNZ R1, loop: Memw[0xC022] = 0x83FA (también se acepta 0x8BFA si no han cambiado R5 por R1 en la codificación).\n\nc. Memw[0xC006] = 0x0009.",
+          "tema" : "SISA (ensamblador)",
+          "tipo" : "desarrollo"
+        },
+        {
+          "criterios" : "Valor total 0,5. Se resta 0,2 por cada casilla incorrecta (mínimo 0). Binario por casilla: cualquier bit erróneo deja esa casilla en error.",
+          "ejercicio" : 2,
+          "enunciado" : "Ejercicio 2 (0,5 puntos) Indica el contenido de la ROM_Q+ en hexadecimal usando las conexiones en el orden que están en el anexo. Utilizad el valor 0 para los bits que sean x (solo para este apartado).\n\nTabla:\n- ROM_Q+[0x00A] = 0x ____        ROM_Q+[0x02A] = 0x ____\n- ROM_Q+[0x22E] = 0x ____        ROM_Q+[0x035] = 0x ____\n\n(ver anexo y tabla en el PDF original)",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 2",
+          "id" : "p2",
+          "opciones" : [
+
+          ],
+          "pagina" : 1,
+          "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-Enunciat.pdf",
+          "puntos" : 0.5,
+          "solucionReferencia" : "ROM_Q+[0x00A] = 0x01\nROM_Q+[0x02A] = 0x05\nROM_Q+[0x22E] = 0x00\nROM_Q+[0x035] = 0x10",
+          "tema" : "Síntesis de combinacionales (suma de minterms, ROM)",
+          "tipo" : "desarrollo"
+        },
+        {
+          "criterios" : "Valor total 1. 0,25 por cada casilla, binaria (cualquier error en la casilla la deja en 0).",
+          "ejercicio" : 3,
+          "enunciado" : "Ejercicio 3 (1 punto) Completa la siguiente tabla ensamblando las instrucciones en ensamblador SISA o desensamblando las instrucciones en lenguaje máquina según sea necesario. Indica poniendo NA en la casilla aquellos casos en los que la instrucción no corresponda al lenguaje SISA.\n\nTabla (Lenguaje máquina SISA en hexadecimal | Lenguaje ensamblador SISA):\n- 0x0000 | ____\n- 0x8F11 | ____\n- ____ | SUBI R5, R5, 1\n- ____ | OUT 16, R3",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 3",
+          "id" : "p3",
+          "opciones" : [
+
+          ],
+          "pagina" : 2,
+          "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-Enunciat.pdf",
+          "puntos" : 1,
+          "solucionReferencia" : "0x0000 → AND R0, R0, R0\n0x8F11 → BNZ R7, 17 (también BNZ R7, 0x11)\nSUBI R5, R5, 1 → NA (no existe SUBI en SISA)\nOUT 16, R3 → 0xA710",
+          "tema" : "SISA (ensamblador)",
+          "tipo" : "desarrollo"
+        },
+        {
+          "criterios" : "Valor total 2. 0,5 por cada casilla, binaria (un solo bit erróneo, o un x no puesto a 0, deja la casilla en 0).",
+          "ejercicio" : 4,
+          "enunciado" : "Ejercicio 4 (2 puntos) Indica el contenido de la ROM_OUT en hexadecimal usando las conexiones en el orden que están en el anexo. Utilizad el valor 0 para los bits que sean x (solo para este apartado).\n\nTabla (Nodo \/ Estado (Mnemo Salida) | Instrucción en IR (en ensamblador) | Contenido ROM_OUT (en hexadecimal)):\n- F   | JALR R3, R5       | 0x ____\n- Addr | ST 0x10(R5), R3  | 0x ____\n- Out  | OUT 0, R7        | 0x ____\n- Bnz  | BNZ R2, 10       | 0x ____\n\n(ver anexo y tabla en el PDF original)",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 4",
+          "id" : "p4",
+          "opciones" : [
+
+          ],
+          "pagina" : 2,
+          "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-Enunciat.pdf",
+          "puntos" : 2,
+          "solucionReferencia" : "F (JALR R3, R5): 0xC260F0\nAddr (ST 0x10(R5), R3): 0x000030\nOut (OUT 0, R7): 0x080000\nBnz (BNZ R2, 10): 0x800220",
+          "tema" : "Procesadores de propósito específico (camino de datos y unidad de control)",
+          "tipo" : "desarrollo"
+        },
+        {
+          "criterios" : "Valor total 1. 0,25 por cada fila (casilla), binaria: cualquier cambio de estado erróneo, omitido o sobrante deja la fila en 0.",
+          "ejercicio" : 5,
+          "enunciado" : "Ejercicio 5 (1 punto) Indicad qué cambios se producen en el estado del computador SISC Von Neumann después de ejecutar cada una de las instrucciones de la tabla suponiendo que antes de ejecutarse cada una de ellas el PC vale 0x2228, el contenido de todos los registros es 0x1234, el byte contenido en todas las direcciones pares de la memoria es 0x22 y el de todas las impares es 0x11 y el contenido del port PRINT_STATUS es 1. Utilizad la notación Ri=0x… para un cambio en el registro “i”, MEMb[0x…]=0x... y\/o MEMw[0x…]=0x... para indicar cualquier cambio en la memoria y PORTIN[0x...]=0x... para los puertos de entrada y PORTOUT[0x...]=0x... para los de salida.\n\nTabla (Instrucción a ejecutar | Cambios en el estado del computador):\n- JALR R5, R5\n- ST 6(R5), R3\n- OUT PRINT_DATA, R3\n- BNZ R7, 0xFF",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 5",
+          "id" : "p5",
+          "opciones" : [
+
+          ],
+          "pagina" : 2,
+          "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-Enunciat.pdf",
+          "puntos" : 1,
+          "solucionReferencia" : "JALR R5, R5: PC=0x1234, R5=0x222A\nST 6(R5), R3: PC=0x222A, MEMw[0x123A]=0x1234\nOUT PRINT_DATA, R3: PC=0x222A, PORTOUT[PRINT_DATA]=0x1234, PORTIN[PRINT_STATUS]=0\nBNZ R7, 0xFF: PC=0x2228",
+          "tema" : "Arquitectura del computador",
+          "tipo" : "desarrollo"
+        },
+        {
+          "criterios" : "Valor total 1. Nota = 1 - 0,25·k, donde k es el número mínimo de filas y\/o columnas que cubren todas las casillas erróneas (con k = 4 o más, 0). En Addr, @B se acepta xxx o 011.",
+          "ejercicio" : 6,
+          "enunciado" : "Ejercicio 6 (1 punto) Completad las filas y columnas de la siguiente tabla que representa un subconjunto de la palabra de control del SISC Von Neumann. Indicad solo los valores necesarios para realizar las acciones correspondientes a cada estado. Para el resto de valores, ya sean desconocidos o no sean necesarios para ninguna acción del estado, poned x.\n\nTabla con columnas: Nodo \/ Estado | Instrucción en IR (en ensamblador) | @A | @B | @D | F | N (en hexadecimal) | ADDR-IO (en hexadecimal). Filas a completar:\n- F     | MOVHI R3, 0xFF\n- Addr  | LDB R3, -1(R0)\n- Movhi | MOVHI R3, 16\n- Bnz   | BNZ R7, 4\n\n(ver tabla en el PDF original)",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 6",
+          "id" : "p6",
+          "opciones" : [
+
+          ],
+          "pagina" : 3,
+          "pdf" : "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-Enunciat.pdf",
+          "puntos" : 1,
+          "solucionReferencia" : "Nodo | @A | @B | @D | F | N | ADDR-IO\nF (MOVHI R3, 0xFF): xxx | xxx | xxx | 100 | 0x0002 | 0xXX\nAddr (LDB R3, -1(R0)): xxx | xxx (o 011) | xxx | 100 | 0xFFFF | 0xXX\nMovhi (MOVHI R3, 16): xxx | xxx | 011 | 010 | 0x0010 | 0xXX\nBnz (BNZ R7, 4): xxx | xxx | xxx | 000 | 0xXXXX | 0xXX",
+          "tema" : "Procesadores de propósito específico (camino de datos y unidad de control)",
+          "tipo" : "desarrollo"
+        },
+        {
+          "criterios" : "Valor total 1. Apartado a (0,5): camino Decode 0,25 (binario: el camino solo puntúa si es correcto) y tiempo de ciclo 0,25 (solo si el camino es correcto). Apartado b (0,5): camino Ld 0,25 y tiempo de ciclo 0,25 (solo si el camino es correcto).",
+          "enunciado" : "Ejercicio 7 (1 punto) Especificad el camino crítico (indicando la suma ordenada de los tiempos de propagación de los bloques por los que pasa) y calculad el tiempo de ciclo mínimo para que el computador SISC Von Newmann pueda ejecutar correctamente los siguientes estados. No debéis añadir ningún porcentaje de seguridad al cálculo del tiempo de ciclo mínimo. Suponed que los tiempos de propagación de los bloques que forman el computador son los siguientes:\n\nTp(ROM_Q+) = 50 u.t.\nTp(ROM_OUT) = 60 u.t.\nTp(MUX-2-1) = 50 u.t.\nTp(MUX-4-1) = 100 u.t.\nTp(REG) = 150 u.t. \/\/ Tp de un registro.\nTp(REGFILE) = 250 u.t. \/\/ Tiempo de lectura\/escritura de un registro.\nTp(ALU-slow) = 650 u.t. \/\/ Tp de ALU para operaciones lentas: ADD, SUB, CMP*.\nTp(ALU-quick) = 350 u.t. \/\/ Tp de ALU para operaciones rápidas: todas menos las anteriores.\nTacc(64Kb MEMORY) = 1000 u.t. \/\/ Tiempo de acceso (lectura o escritura) a la memoria. Fijaros que este tiempo incluye toda la lógica empleada para construir-la a partir de dos bloques de 32Kb.\nTp(AND-2) = Tp(OR-2) = 20 u.t.\nTp(NOT) = 10 u.t.\n\nDesconocemos como se han implementado los bloques internamente (y podría ser diferente a como los hemos visto en clase). Recordad que un registro con señal de carga (Ld), REGwLd, está construido con un REG y un MUX-2-1 (no os facilitamos su esquema porque lo deberíais saber).\n\na. D (Decode) =\n\nb. Ld =\n\n(Los estados D (Decode) y Ld son estados del grafo de la UPG del SISC Von Neumann; ver el PDF original.)",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 7",
+          "id" : "p7",
+          "opciones" : [
+
+          ],
+          "puntos" : 1,
+          "solucionReferencia" : "a. D (Decode): Estat – ROM_OUT – MUX4-1 (N) – MUX2-1 (Ry\/N) – ALU-slow – R@\n   150 + 60 + 100 + 50 + 650 = 1010 u.t.\n\nb. Ld: Estat – ROM_OUT – MUX2-1 (@R@\/PC) – MEM – MUX4-1 (P\/I\/L\/A) – REGFILE\n   150 + 60 + 50 + 1000 + 100 + 250 = 1610 u.t.",
+          "tema" : "Modelo temporal (tiempos de propagación, caminos críticos)",
+          "tipo" : "desarrollo"
+        },
+        {
+          "criterios" : "Valor total 2.\nApartado a (0,5): 0,25 si el grafo de estados está modificado correctamente (cadena S1, S2, S3 tras Decode y vuelta a Fetch); 0,25 si el hardware añadido es correcto (multiplexor 0\/RY en la entrada de datos de escritura de memoria). Binario por parte.\nApartado b (0,75): 0,75 - 0,25·X, donde X es el número de estados incorrectos (binario por estado).\nApartado c (0,75): 0,75 - 0,25·k, donde k es el número mínimo de filas y\/o columnas que cubren todos los errores.",
+          "enunciado" : "Ejercicio 8 (2 puntos) Queremos empezar a adaptar nuestra arquitectura Von Newmann para que pueda trabajar con enteros de 32 bits. Para ello empezaremos añadiendo una instrucción que pone a cero 32 bits de memoria. La instrucción e la siguiente:\n\nSintaxis: SETZero-32 Ra        Codificación: 1011 aaa x xxxx xxxx\n\nSemántica: PC = PC+2; MEMw[Ra] = 0; MEMw[Ra+2] = 0\n\na. ¿Cómo modificaríais el hardware de la UPG y el grafo de estados para poder implementar esta nueva instrucción? Podéis modificar buses y añadir multiplexor(es), buses y señales de control, pero no podéis modificar ni los bloques ni el uso de las señales de control existentes. Describe las modificaciones con un dibujo de la parte relevante o mediante una explicación. Indicad también como cambiaria el grafo de estados.\n\nb. Indicad las acciones que se deberán ejecutar en cada uno de los estados de la nueva instrucción (Sin incluir Fetch y decode). La tabla adjunta tiene el número suficiente de filas, incluso es posible que no sean todas necesarias.\n   Tabla de dos columnas (Estado | Acciones) con 4 filas vacías.\n\nc. Indicad el contenido de las filas de la ROM_OUT que sea preciso modificar (sin incluir Fetch y decode). La tabla adjunta tiene el número suficiente de filas, incluso es posible que no sean todas necesarias. También hemos añadido un par de salidas nuevas por si las necesitas. De nuevo, puede que no las necesites todas.\n   Tabla con 4 filas vacías y columnas: @ROM | New1 | New2 | Bnz | Bz | WrMem | RdIn | WrOut | WrD | Ldir | Byte | R@\/Pc | Alu\/R@ | Pc\/Rx | Ry\/N | P\/I\/L\/A1 | P\/I\/L\/A0 | OP1 | OP0 | MxN1 | MxN0 | MxF | F2 | F1 | F0 | Mx@D1 | Mx@D0. (New1 y New2 son las salidas nuevas añadidas.)\n\n(ver tablas en el PDF original)",
+          "fuente" : "25-26-Q1-EP2-Enunciat.pdf, ejercicio 8",
+          "id" : "p8",
+          "opciones" : [
+
+          ],
+          "puntos" : 2,
+          "solucionReferencia" : "a. Hardware: añadir un multiplexor en la entrada WR-MEM (dato a escribir) que elija entre RY y la constante 0x0000 (0x0000 a la entrada 0 y RY a la entrada 1; podría ser al revés, y debe verse reflejado en la tabla del apartado c).\n   Grafo: F —(Xx)— D —(Bx)— S1 —(Bx\/Xx)— S2 —(Bx\/Xx)— S3 —(Xx)— F, es decir, el decode de la nueva instrucción lleva a la cadena S1, S2, S3 y de S3 vuelve a F. Además, la rama de decode que antes llevaba a Nop se sustituye por esta cadena (F —(Xx)— D —(Bx Cx-Fx)— Nop se cambia para el código de la nueva instrucción).\n\nb. S1: R@ = RX; RX = Ra\n   S2: MEMw[R@] = 0; R@ = RX + 2\n   S3: MEMw[R@] = 0\n   (cuarta fila no necesaria)\n\nc. Filas de la ROM_OUT a modificar (un valor por columna, empezando en New2 y terminando en Mx@D0; la columna New1 va en blanco en la hoja oficial; x = indiferente):\n   S1: New2=x | Bnz Bz WrMem RdIn WrOut WrD Ldir = 0 0 0 0 0 0 0 | Byte=x | R@\/Pc=x | Alu\/R@=x | Pc\/Rx=0 | Ry\/N=x | P\/I\/L\/A1,A0 = x x | OP1,OP0 = 1 0 | MxN1,MxN0 = x x | MxF=1 | F2 F1 F0 = 0 0 0 | Mx@D1,Mx@D0 = x x\n   S2: New2=0 | Bnz=0 Bz=0 WrMem=1 RdIn=0 WrOut=0 WrD=0 Ldir=0 | Byte=0 | R@\/Pc=1 | Alu\/R@=x | Pc\/Rx=0 | Ry\/N=0 | P\/I\/L\/A1,A0 = x x | OP1,OP0 = 0 0 | MxN1,MxN0 = 1 1 | MxF=1 | F2 F1 F0 = 1 0 0 | Mx@D1,Mx@D0 = x x\n   S3: New2=0 | Bnz=0 Bz=0 WrMem=1 RdIn=0 WrOut=0 WrD=0 Ldir=x | Byte=0 | R@\/Pc=1 | resto = x\n   Equivalente en bits (orden de columnas, desde New2):\n   S1: x 0 0 0 0 0 0 0 x x x 0 x x x 1 0 x x 1 0 0 0 x x\n   S2: 0 0 0 1 0 0 0 0 0 1 x 0 0 x x 0 0 1 1 1 1 0 0 x x\n   S3: 0 0 0 1 0 0 0 x 0 1 x x x x x x x x x x x x x x x",
+          "tema" : "Procesadores de propósito específico (camino de datos y unidad de control)",
+          "tipo" : "desarrollo"
+        }
+      ],
+      "titulo" : "Simulacro Parcial 2 IC: EP2 (22 diciembre 2025), IC-25-26-Q1 (temas 8-14)"
+    },
+    "fecha" : "2026-12-21T06:20:59Z",
+    "fuentes" : [
+      "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-Enunciat.pdf",
+      "material\/atenea\/Enunciats i Solucions dels Exàmens\/25-26-Q1-EP2-SOLUCIÓ.pdf"
+    ],
+    "id" : "68789A04-D5F8-4280-B63F-C7DD19F27F68",
+    "modo" : "real",
+    "respuestas" : {
+
+    }
+  },
+  "modoRespuesta" : {
+
+  },
+  "respuestas" : {
+
+  },
+  "transcurrido" : 87.43148994445801,
+  "trazos" : {
+
+  }
+}
