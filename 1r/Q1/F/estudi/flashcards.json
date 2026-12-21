@@ -3125,5 +3125,82 @@
     "repeticiones" : 0,
     "respuesta" : "**10 ms**",
     "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "00DBBF65-9A94-4C8D-B45E-6A7B1D42848D",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-21",
+    "pregunta" : "R = **40 Ω**, I = **5 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-21T05:47:06Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.2 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "66A278F4-C606-427B-9063-BDCE75A31E90",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-21",
+    "pregunta" : "Peak to peak spans **6 divisions** at **0.5 V\/div**. Vpp and amplitude?",
+    "proxima" : "2026-12-21T05:47:06Z",
+    "repeticiones" : 0,
+    "respuesta" : "Vpp = **3 V**; amplitud = **1.5 V**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "436BFC4C-63A7-4534-8034-418863927411",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-21",
+    "pregunta" : "Voltage divider: Vin = **4 V**, R1 = **10 kΩ** (top), R2 = **10 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-21T05:47:06Z",
+    "repeticiones" : 0,
+    "respuesta" : "**2 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "30066575-EBAF-49A5-9782-2053943E30C5",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-21",
+    "pregunta" : "**10 Ω** in parallel with **10 Ω**. Equivalent resistance?",
+    "proxima" : "2026-12-21T05:47:06Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F6F2CF91-A467-4856-B7B4-522F7731BE69",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-21",
+    "pregunta" : "Series resistors: **60 Ω**, **20 Ω** and **90 Ω**. Total?",
+    "proxima" : "2026-12-21T05:47:06Z",
+    "repeticiones" : 0,
+    "respuesta" : "**170 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "1F82E00B-B10E-4770-85D7-C1A38C3CDA65",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-21",
+    "pregunta" : "Voltage divider: Vin = **8 V**, R1 = **1 kΩ** (top), R2 = **3 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-21T05:47:06Z",
+    "repeticiones" : 0,
+    "respuesta" : "**6 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "41860EFE-80A2-4328-9432-00FB2A982817",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-21",
+    "pregunta" : "Voltage divider: Vin = **9 V**, R1 = **2 kΩ** (top), R2 = **4 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-21T05:47:06Z",
+    "repeticiones" : 0,
+    "respuesta" : "**6 V**",
+    "tema" : "Circuitos"
   }
 ]
