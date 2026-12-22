@@ -29,17 +29,17 @@
       "peso" : 0.1
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Funcions",
       "peso" : 0
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Divisibilitat",
       "peso" : 0
     },
     {
-      "enExamen" : false,
+      "enExamen" : true,
       "nombre" : "Congruències",
       "peso" : 0
     }
