@@ -3202,5 +3202,93 @@
     "repeticiones" : 0,
     "respuesta" : "**6 V**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "FE28F4DB-03B6-418F-9EA2-E769CF805D3D",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "Series resistors: **50 Ω**, **80 Ω** and **20 Ω**. Total?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "**150 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "AB70C6CA-CB3E-449B-A4F7-8C40C8CAB84F",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "Peak to peak spans **6 divisions** at **1 V\/div**. Vpp and amplitude?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "Vpp = **6 V**; amplitud = **3 V**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "1B6598F8-2F2B-4777-9243-738E02166CBB",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "Series resistors: **80 Ω**, **90 Ω** and **20 Ω**. Total?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "**190 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "3E51636E-5BB6-42CF-AE6D-C31B997517B4",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "**36 V** across **600 Ω**. Current? Power?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "**60 mA**; **2.16 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "67B8072F-2B94-4ABB-93B1-13C3118BB87A",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "Voltage divider: Vin = **9 V**, R1 = **10 kΩ** (top), R2 = **5 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "**3 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "231A4BE4-9A26-4765-86D5-0FD56C3D4835",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "Series resistors: **50 Ω**, **90 Ω** and **50 Ω**. Total?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "**190 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "2D79E971-689D-4782-98D7-24D5C270E111",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "**12 Ω** in parallel with **4 Ω**. Equivalent resistance?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "**3 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "0EED22A5-A37D-4EA7-9921-C834FB1D18B0",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-22",
+    "pregunta" : "**30 Ω** in parallel with **6 Ω**. Equivalent resistance?",
+    "proxima" : "2026-12-22T05:45:56Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 Ω**",
+    "tema" : "Circuitos"
   }
 ]
