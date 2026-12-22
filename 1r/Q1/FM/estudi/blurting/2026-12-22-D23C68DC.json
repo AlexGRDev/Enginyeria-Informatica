@@ -1,0 +1,79 @@
+{
+  "fecha" : "2026-12-22T08:16:04Z",
+  "id" : "D23C68DC-53DF-4DB3-A1D8-2F2B540B2B01",
+  "resultado" : {
+    "cobertura" : 0.3,
+    "conceptos" : [
+      {
+        "concepto" : "Definición de función",
+        "correccion" : "Una función $f: A \\to B$ no es un conjunto con operaciones ni algo inmutable. Es una asignación (regla) que a cada elemento de $A$ le hace corresponder un único elemento de $B$.",
+        "estado" : "erroneo",
+        "patron" : "confunde función con conjunto"
+      },
+      {
+        "concepto" : "Notación $f: A \\to B$ e imagen $b = f(a)$",
+        "correccion" : "Se escribe $f: A \\to B$ y, para $a \\in A$, su imagen es $b = f(a) \\in B$ (también $a \\mapsto b$).",
+        "estado" : "falta",
+        "patron" : "no recuerda la notación de función"
+      },
+      {
+        "concepto" : "Condición de existencia",
+        "correccion" : "Todo elemento de $A$ tiene imagen en $B$. Si algún $a \\in A$ se queda sin imagen, no es función.",
+        "estado" : "falta",
+        "patron" : "no conoce las condiciones de función"
+      },
+      {
+        "concepto" : "Condición de unicidad",
+        "correccion" : "La imagen de cada $a \\in A$ es un solo elemento de $B$. Si a un $a$ se le asignan dos valores, no es función.",
+        "estado" : "falta",
+        "patron" : "no conoce las condiciones de función"
+      },
+      {
+        "concepto" : "Decidir qué condición falla cuando una regla no es función",
+        "correccion" : "Ante una regla que no es función hay que decir cuál de las dos condiciones falla (sin imagen, o más de una imagen).",
+        "estado" : "falta",
+        "patron" : "no justifica por qué una regla no es función"
+      },
+      {
+        "concepto" : "Función como relación dinámica entre conjuntos distintos",
+        "correccion" : "Las funciones relacionan elementos de conjuntos diferentes (números, personas, etc.). No es una visión estática dentro de un único conjunto como en las relaciones de equivalencia.",
+        "estado" : "falta",
+        "patron" : "no distingue función de relación en un conjunto"
+      },
+      {
+        "concepto" : "Función como programa o algoritmo (entrada y salida)",
+        "correccion" : "Una función puede darse como algoritmo que recibe un input y devuelve un output, sin fórmula explícita.",
+        "estado" : "falta",
+        "patron" : "cree que función exige fórmula"
+      },
+      {
+        "concepto" : "Propiedades posteriores (inyectiva, exhaustiva) que dependen de existencia y unicidad",
+        "correccion" : "Más adelante se estudian propiedades como inyectividad y exhaustividad. Solo tienen sentido si la asignación cumple existencia y unicidad.",
+        "estado" : "falta",
+        "patron" : "no conoce las propiedades de funciones"
+      },
+      {
+        "concepto" : "Clase de equivalencia $[a]$ y conjunto cociente $A\/R$",
+        "correccion" : "$[a] = \\{x \\in A : x\\,R\\,a\\}$ y $A\/R$ es el conjunto de todas las clases.",
+        "estado" : "falta",
+        "patron" : "no sabe abordar Conjunts i Relacions"
+      },
+      {
+        "concepto" : "Propiedades de las clases ($a \\in [a]$, $aRb \\Rightarrow [a]=[b]$, disjuntas si no relacionados)",
+        "correccion" : "Por reflexividad $a \\in [a]$. Si $a\\,R\\,b$ entonces $[a]=[b]$. Si no están relacionados, $[a] \\cap [b] = \\emptyset$. No hay solapamientos parciales.",
+        "estado" : "falta",
+        "patron" : "no sabe abordar Conjunts i Relacions"
+      },
+      {
+        "concepto" : "Partición y $A\/R$ como partición de $A$",
+        "correccion" : "Una partición tiene subconjuntos no vacíos, disjuntos dos a dos, con unión $A$. Las clases cumplen las tres. La unión es $A$ por doble inclusión con $x$ genérico.",
+        "estado" : "falta",
+        "patron" : "no sabe abordar Conjunts i Relacions"
+      }
+    ],
+    "resumen" : "Tu blurting es una sola frase y su idea central es errónea. Una función no es un conjunto que permite operaciones ni algo inmutable. Es una asignación que lleva cada elemento de $A$ a un único elemento de $B$. Te faltan la notación $f: A \\to B$, las dos condiciones (existencia y unicidad), cómo reconocer qué falla cuando algo no es función, y todo el bloque de clases de equivalencia, conjunto cociente y particiones."
+  },
+  "segundos" : 51,
+  "tema" : "Funcions",
+  "texto" : "las funcions son un cunjund que permetn fer operaciones  son imutables"
+}
