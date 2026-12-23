@@ -3290,5 +3290,60 @@
     "repeticiones" : 0,
     "respuesta" : "**5 Ω**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "98A8C23C-5DF8-4BF7-97E7-E2EC3034F6A9",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-23",
+    "pregunta" : "**9 V** across **600 Ω**. Current? Power?",
+    "proxima" : "2026-12-23T05:47:27Z",
+    "repeticiones" : 0,
+    "respuesta" : "**15 mA**; **0.135 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "E9B495E4-DE44-4BF8-B024-8FDDD76CA2FF",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-23",
+    "pregunta" : "Series resistors: **40 Ω**, **70 Ω** and **90 Ω**. Total?",
+    "proxima" : "2026-12-23T05:47:27Z",
+    "repeticiones" : 0,
+    "respuesta" : "**200 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "4D4C1AF7-ACDB-4FDC-A089-37FA33F562CE",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-23",
+    "pregunta" : "R = **140 Ω**, I = **3 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-23T05:47:27Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.42 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "7F025069-D97B-4B6F-B107-EF99AFE2E45D",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-23",
+    "pregunta" : "**20 Ω** in parallel with **5 Ω**. Equivalent resistance?",
+    "proxima" : "2026-12-23T05:47:27Z",
+    "repeticiones" : 0,
+    "respuesta" : "**4 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "85D31206-BF60-49AE-A4A5-F6631F2AE898",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-23",
+    "pregunta" : "Series resistors: **50 Ω**, **40 Ω** and **10 Ω**. Total?",
+    "proxima" : "2026-12-23T05:47:27Z",
+    "repeticiones" : 0,
+    "respuesta" : "**100 Ω**",
+    "tema" : "Circuitos"
   }
 ]
