@@ -9,32 +9,32 @@
       "peso" : 0.15
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Punteros y aritmética de punteros",
       "peso" : 0.2
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Cadenas estilo C (char*)",
       "peso" : 0.2
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Funciones auxiliares",
       "peso" : 0.15
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "Recursividad",
       "peso" : 0.12
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "std::string",
       "peso" : 0.1
     },
     {
-      "enExamen" : true,
+      "enExamen" : false,
       "nombre" : "E\/S con std::cin\/std::cout",
       "peso" : 0.08
     }
