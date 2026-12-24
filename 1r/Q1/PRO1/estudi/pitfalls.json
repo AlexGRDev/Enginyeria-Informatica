@@ -230,16 +230,17 @@
     "descripcion" : "while (std::cin.get(c)) carácter a carácter hasta EOF, sin estructura por caso.",
     "ejemplos" : [
       "while (std::cin.get(c)) carácter a carácter hasta EOF, sin estructura por caso.",
-      "Usa while (std::cin >> h >> m >> s) cuando el enunciado da una única hora."
+      "Usa while (std::cin >> h >> m >> s) cuando el enunciado da una única hora.",
+      "Uso de `while (cin >> ...)` para leer un único caso cuyo número de datos es fijo y conocido."
     ],
     "id" : "22E2E27D-4584-4D7D-A6E8-5A88798DB6DA",
     "patron" : "Esquemas de lectura no recomendados",
     "primera" : "2026-10-28T11:11:03Z",
     "racha" : 0,
-    "refuerzo" : "Leer una sola vez cin >> h >> m >> s y resolver el caso sin bucle.",
+    "refuerzo" : "Leer una sola vez cin >> a1 >> b1 >> a2 >> b2 y resolver el caso sin bucle.",
     "tema" : "E\/S con std::cin\/std::cout",
-    "ultima" : "2026-10-29T08:51:22Z",
-    "veces" : 2
+    "ultima" : "2026-12-24T13:09:33Z",
+    "veces" : 3
   },
   {
     "descripcion" : "Se reordenan los tres números dentro del bucle de salida, una vez por letra.",
