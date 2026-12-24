@@ -3345,5 +3345,71 @@
     "repeticiones" : 0,
     "respuesta" : "**100 Ω**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C31F9F1B-A9C6-49BC-A38D-11D508766E5A",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-24",
+    "pregunta" : "Series resistors: **20 Ω**, **60 Ω** and **10 Ω**. Total?",
+    "proxima" : "2026-12-24T09:14:24Z",
+    "repeticiones" : 0,
+    "respuesta" : "**90 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "DAE154AD-E59C-4D63-AB09-764F1E2E90A0",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-24",
+    "pregunta" : "Voltage divider: Vin = **2 V**, R1 = **5 kΩ** (top), R2 = **5 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-24T09:14:24Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "83042E1E-7AF7-4C58-B348-69611E5B2DC2",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-24",
+    "pregunta" : "**36 V** across **100 Ω**. Current? Power?",
+    "proxima" : "2026-12-24T09:14:24Z",
+    "repeticiones" : 0,
+    "respuesta" : "**360 mA**; **12.96 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "D0E47AFD-93CE-4FAF-9621-0265F0A3B551",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-24",
+    "pregunta" : "**21 V** across **100 Ω**. Current? Power?",
+    "proxima" : "2026-12-24T09:14:24Z",
+    "repeticiones" : 0,
+    "respuesta" : "**210 mA**; **4.41 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "6E2058AB-561E-4FA1-B50D-EA3F5FA876AF",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-24",
+    "pregunta" : "**21 V** across **200 Ω**. Current? Power?",
+    "proxima" : "2026-12-24T09:14:24Z",
+    "repeticiones" : 0,
+    "respuesta" : "**105 mA**; **2.205 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "2DC5EFA7-90AB-4D0E-97D6-F6C7C1B5B5B8",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-24",
+    "pregunta" : "Series resistors: **90 Ω**, **70 Ω** and **10 Ω**. Total?",
+    "proxima" : "2026-12-24T09:14:24Z",
+    "repeticiones" : 0,
+    "respuesta" : "**170 Ω**",
+    "tema" : "Circuitos"
   }
 ]
