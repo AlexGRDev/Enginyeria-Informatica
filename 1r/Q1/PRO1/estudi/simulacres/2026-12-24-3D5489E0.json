@@ -1,0 +1,77 @@
+{
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 6.5,
+        "tema" : "E\/S con std::cin\/std::cout"
+      },
+      {
+        "nota" : 5,
+        "tema" : "Tipos básicos"
+      }
+    ],
+    "notaTotal" : 9.5,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "Uso de `while (cin >> ...)` para leer un único caso cuyo número de datos es fijo y conocido.",
+            "patron" : "Esquemas de lectura no recomendados",
+            "refuerzo" : "Leer una sola vez cin >> a1 >> b1 >> a2 >> b2 y resolver el caso sin bucle.",
+            "tema" : "E\/S con std::cin\/std::cout"
+          }
+        ],
+        "feedback" : "Las comparaciones son correctas. Primero compruebas la igualdad, así que '=' no se confunde con '1' ni con '2'. Después usas `<=` para la inclusión, lo que cubre los extremos compartidos, y '?' queda como caso por defecto. Los cuatro samples dan OK. Penalización: el enunciado da exactamente cuatro enteros, un solo caso, y tú usas `while (std::cin >> a1 >> b1 >> a2 >> b2)`. Basta una lectura única `std::cin >> a1 >> b1 >> a2 >> b2;` seguida del `if`. Con una entrada de un caso la salida es la misma, pero el esquema no es el recomendado.",
+        "funcional" : 10,
+        "id" : "P1",
+        "penalizaciones" : [
+          {
+            "categoria" : "menor",
+            "concepto" : "Esquemas de lectura no recomendados",
+            "detalle" : "while (std::cin >> a1 >> b1 >> a2 >> b2) { ... } cuando el enunciado define un único caso de cuatro enteros.",
+            "puntos" : 0.5
+          }
+        ],
+        "puntosObtenidos" : 9.5
+      }
+    ],
+    "resumen" : "La lógica es correcta y cubre todos los casos, incluidos los intervalos iguales y los que comparten extremo. El único fallo es el esquema de lectura: el enunciado da un único caso y el código lo lee en bucle."
+  },
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 20,
+    "preguntas" : [
+      {
+        "criterios" : "Guía de corrección de PRO1: nota del profesor (funcional menos deficiencias); el veredicto del Jutge es informativo.",
+        "enunciado" : "### P56559 · Intervals (2)\n\n# Intervals (2)\n\nFeu un programa que, donats dos intervals, indiqui si un es troba dins\nde l'altre.\n\n## Entrada\n\nL'entrada consisteix en quatre enters $a_1$, $b_1$, $a_2$, $b_2$ que\nrepresenten els intervals $[a_1,b_1]$ i $[a_2,b_2]$. Assumiu\n$a_1\\le b_1$ i $a_2\\le b_2$.\n\n## Sortida\n\nCal escriure '`=`' si els intervals són iguals, '`1`' si el primer es\ntroba dins del segon (però no són iguals), '`2`' si el segon es troba\ndins del primer (però no són iguals), o bé '`?`' altrament.\n\n## Informació del problema\n\nAutoria: Salvador Roura\n\nGeneració: 2026-01-25T11:48:25.232Z\n\n© *Jutge.org*, 2006--2026.\\\n<https:\/\/jutge.org>\n",
+        "fuente" : "Tipos básicos · no resuelto",
+        "id" : "P1",
+        "jutge" : "P56559_ca",
+        "puntos" : 10,
+        "solucionReferencia" : "",
+        "tema" : "E\/S con std::cin\/std::cout",
+        "tipo" : "codigo"
+      }
+    ],
+    "titulo" : "Ejercicio · E\/S con std::cin\/std::cout · P56559"
+  },
+  "fecha" : "2026-12-24T12:57:57Z",
+  "fuentes" : [
+    "P56559"
+  ],
+  "id" : "3D5489E0-1686-48B6-943E-DC2A2A293F09",
+  "minutos" : 11,
+  "modo" : "jutge",
+  "notaAntes" : 2.6496888577354767,
+  "notaDespues" : 2.830625673941838,
+  "pizarras" : {
+
+  },
+  "respuestas" : {
+    "P1" : "#include <iostream>\n\nint\tmain()\n{\n\tint\ta1, b1, a2, b2;\n\n\twhile (std::cin >> a1 >> b1 >> a2 >> b2)\n\t{\n\t\tif (a1 == a2 && b1 == b2)\n\t\t\tstd::cout << \"=\\n\";\n\t\telse if (a2 <= a1 && b1 <= b2)\n\t\t\tstd::cout << \"1\\n\";\n\t\telse if (a1 <= a2 && b2 <= b1)\n\t\t\tstd::cout << \"2\\n\";\n\t\telse\n\t\t\tstd::cout << \"?\\n\";\n\t}\n}"
+  },
+  "veredictos" : {
+
+  }
+}
