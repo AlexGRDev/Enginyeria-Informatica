@@ -3411,5 +3411,27 @@
     "repeticiones" : 0,
     "respuesta" : "**170 Ω**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F997B843-CDB5-42CB-A1F7-313345D3D396",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-25",
+    "pregunta" : "Period **0.5 ms**. Frequency?",
+    "proxima" : "2026-12-25T05:51:46Z",
+    "repeticiones" : 0,
+    "respuesta" : "**2000 Hz**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "CD724684-B3E1-4DB7-8D2A-3DE5F3F791FA",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-25",
+    "pregunta" : "Frequency **250 Hz**. Period?",
+    "proxima" : "2026-12-25T05:51:46Z",
+    "repeticiones" : 0,
+    "respuesta" : "**4 ms**",
+    "tema" : "Oscilograma"
   }
 ]
