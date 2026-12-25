@@ -1,6 +1,6 @@
 {
   "actual" : "P1",
-  "guardado" : "2026-12-24T13:10:46Z",
+  "guardado" : "2026-12-24T13:11:33Z",
   "intento" : {
     "diagnostico" : false,
     "ejercicio" : true,
@@ -9,23 +9,23 @@
       "preguntas" : [
         {
           "criterios" : "Guía de corrección de PRO1: nota del profesor (funcional menos deficiencias); el veredicto del Jutge es informativo.",
-          "enunciado" : "### P97156 · Nombres en un interval\n\n# Nombres en un interval\n\nFeu un programa que llegeixi dos nombres $a$ i $b$, i que escrigui tots\nels nombres entre $a$ i $b$.\n\n## Entrada\n\nL'entrada consisteix en dos naturals $a$ i $b$.\n\n## Sortida\n\nEscriviu una línia amb $a,a+1,\\dots,b-1,b$. Separeu els nombres amb\ncomes.\n\n## Informació del problema\n\nAutoria: Jordi Petit\n\nGeneració: 2026-01-25T12:13:57.270Z\n\n© *Jutge.org*, 2006--2026.\\\n<https:\/\/jutge.org>\n",
+          "enunciado" : "### X65880 · Lletra o numero?\n\n# Lletra o numero?\n\nFeu un programa que llegeixi un caràcter alfabètic i digui si és una\nlletra (mjúacula o minúscula) o un nombre .\n\n## Entrada\n\nL'entrada consisteix en un caràcter alfabétic (mai serà un signe de\npuntuació).\n\n## Sortida\n\nCal escriure una línia indicant el tipus de caràcter. Seguiu el format\ndels exemples.\n\n## Informació del problema\n\nAutoria: Maria Serna\n\nGeneració: 2026-01-25T17:34:20.589Z\n\n© *Jutge.org*, 2006--2026.\\\n<https:\/\/jutge.org>\n",
           "fuente" : "Tipos básicos · no resuelto",
           "id" : "P1",
-          "jutge" : "P97156_ca",
+          "jutge" : "X65880_ca",
           "puntos" : 10,
           "solucionReferencia" : "",
-          "tema" : "E\/S con std::cin\/std::cout",
+          "tema" : "Tipos básicos",
           "tipo" : "codigo"
         }
       ],
-      "titulo" : "Ejercicio · E\/S con std::cin\/std::cout · P97156"
+      "titulo" : "Ejercicio · Tipos básicos · X65880"
     },
-    "fecha" : "2026-12-24T13:10:41Z",
+    "fecha" : "2026-12-24T13:11:27Z",
     "fuentes" : [
-      "P97156"
+      "X65880"
     ],
-    "id" : "4B29B5C9-1ED6-4BE1-8D8B-2679BB4CD1B2",
+    "id" : "0FB23035-51C0-45FF-8116-7EF1D1E388B8",
     "modo" : "jutge",
     "respuestas" : {
 
@@ -35,9 +35,9 @@
 
   },
   "respuestas" : {
-    "P1" : "\/* ************************************************************************** *\/\n\/*                                                                            *\/\n\/*                                                        :::      ::::::::   *\/\n\/*   P97156.cpp                                         :+:      :+:    :+:   *\/\n\/*                                                    +:+ +:+         +:+     *\/\n\/*   By: agarcia2 <agarcia2@student.42barcelona.co  +#+  +:+       +#+        *\/\n\/*                                                +#+#+#+#+#+   +#+           *\/\n\/*   Created: 2026\/12\/24 14:10:41 by agarcia2          #+#    #+#             *\/\n\/*   Updated: 2026\/12\/24 14:10:41 by agarcia2         ###   ########.fr       *\/\n\/*                                                                            *\/\n\/* ************************************************************************** *\/\n\n#include <iostream>\n\nint\tmain(void)\n{\n\treturn (0);\n}\n"
+    "P1" : "\/* ************************************************************************** *\/\n\/*                                                                            *\/\n\/*                                                        :::      ::::::::   *\/\n\/*   X65880.cpp                                         :+:      :+:    :+:   *\/\n\/*                                                    +:+ +:+         +:+     *\/\n\/*   By: agarcia2 <agarcia2@student.42barcelona.co  +#+  +:+       +#+        *\/\n\/*                                                +#+#+#+#+#+   +#+           *\/\n\/*   Created: 2026\/12\/24 14:11:27 by agarcia2          #+#    #+#             *\/\n\/*   Updated: 2026\/12\/24 14:11:27 by agarcia2         ###   ########.fr       *\/\n\/*                                                                            *\/\n\/* ************************************************************************** *\/\n\n#include <iostream>\n\nint\tmain(void)\n{\n\treturn (0);\n}\n"
   },
-  "transcurrido" : 5.140231966972351,
+  "transcurrido" : 5.32082998752594,
   "trazos" : {
 
   }
