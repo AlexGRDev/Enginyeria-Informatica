@@ -1,0 +1,77 @@
+{
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 6.5,
+        "tema" : "E\/S con std::cin\/std::cout"
+      },
+      {
+        "nota" : 3.5,
+        "tema" : "Tipos básicos"
+      }
+    ],
+    "notaTotal" : 9.5,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "Uso de `while (std::cin >> n)` cuando el enunciado da un único dato de entrada.",
+            "patron" : "Esquemas de lectura no recomendados",
+            "refuerzo" : "Leer una sola vez `std::cin >> n` y resolver el caso sin bucle de lectura.",
+            "tema" : "E\/S con std::cin\/std::cout"
+          }
+        ],
+        "feedback" : "La lógica es correcta: el `for` de 0 a n inclusive escribe todos los naturales en orden, un número por línea, y el Jutge da AC. El fallo es de estilo: la entrada es un único natural n, así que no hace falta un bucle de lectura. `while (std::cin >> n)` es un esquema no recomendado y solo funciona porque la entrada tiene un dato. Basta con `int n; std::cin >> n;` y el `for`. Se pierde 0,5 por ese esquema de lectura.",
+        "funcional" : 10,
+        "id" : "P1",
+        "penalizaciones" : [
+          {
+            "categoria" : "menor",
+            "concepto" : "Esquemas de lectura no recomendados",
+            "detalle" : "`while (std::cin >> n) { for (...) }`: la entrada es un único natural, no hace falta bucle de lectura.",
+            "puntos" : 0.5
+          }
+        ],
+        "puntosObtenidos" : 9.5
+      }
+    ],
+    "resumen" : "Solución correcta (AC). El único fallo es el `while (std::cin >> n)` envolviendo un problema con una sola entrada, un esquema de lectura no recomendado."
+  },
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 20,
+    "preguntas" : [
+      {
+        "criterios" : "Guía de corrección de PRO1: nota del profesor (funcional menos deficiencias); el veredicto del Jutge es informativo.",
+        "enunciado" : "### P37500 · Primers nombres\n\n# Primers nombres\n\nFeu un programa que llegeixi un nombre $n$, i que escrigui tots els\nnombres entre 0 i $n$.\n\n## Entrada\n\nL'entrada consisteix en un natural $n$.\n\n## Sortida\n\nEscriviu en ordre tots els naturals entre 0 i $n$.\n\n## Informació del problema\n\nAutoria: Jordi Petit\n\nGeneració: 2026-01-25T10:34:13.733Z\n\n© *Jutge.org*, 2006--2026.\\\n<https:\/\/jutge.org>\n",
+        "fuente" : "Tipos básicos · no resuelto",
+        "id" : "P1",
+        "jutge" : "P37500_ca",
+        "puntos" : 10,
+        "solucionReferencia" : "",
+        "tema" : "E\/S con std::cin\/std::cout",
+        "tipo" : "codigo"
+      }
+    ],
+    "titulo" : "Ejercicio · E\/S con std::cin\/std::cout · P37500"
+  },
+  "fecha" : "2026-12-25T08:21:45Z",
+  "fuentes" : [
+    "P37500"
+  ],
+  "id" : "5324119C-36C8-4EBC-979B-2FE0FF079E80",
+  "minutos" : 4,
+  "modo" : "jutge",
+  "notaAntes" : 2.830058025513565,
+  "notaDespues" : 2.9183847869352126,
+  "pizarras" : {
+
+  },
+  "respuestas" : {
+    "P1" : "#include <iostream>\n\nint\tmain()\n{\n\tint\tn;\n\n\twhile (std::cin >> n)\n\t{\n\t\tfor (int i = 0; i <= n; i++)\n\t\t\tstd::cout << i<< '\\n';\n\t}\n}"
+  },
+  "veredictos" : {
+    "P1" : "AC"
+  }
+}
