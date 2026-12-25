@@ -3,7 +3,7 @@
 <!-- kiwi-gei:pitfalls:inici -->
 ## Mistake counter (Kiwi GEI)
 
-Generated on 2026-12-24. Sorted by number of times: the top is what needs the most reinforcing.
+Generated on 2026-12-25. Sorted by number of times: the top is what needs the most reinforcing.
 
 | Pattern | Topic | Times | Last time | How to reinforce |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Generated on 2026-12-24. Sorted by number of times: the top is what needs the mo
 | No sabe abordar E/S con std::cin/std::cout | E/S con std::cin/std::cout | 16 | 2026-11-19 | Practicar el esquema de lectura de secuencia sin sentinela y mantener el mínimo en curso. |
 | No documentar las funciones con especificación pre/post | Funciones auxiliares | 10 | 2026-11-19 | Escribir @pre y @post sobre cada función antes de implementarla. |
 | No sabe abordar Recursividad | Recursividad | 5 | 2026-11-19 | Practicar recursión sobre dígitos con caso base x==0 and y==0 y paso x/10, y/10. |
-| Esquemas de lectura no recomendados | E/S con std::cin/std::cout | 3 | 2026-12-24 | Leer una sola vez cin >> a1 >> b1 >> a2 >> b2 y resolver el caso sin bucle. |
+| Esquemas de lectura no recomendados | E/S con std::cin/std::cout | 4 | 2026-12-25 | Leer una sola vez `std::cin >> n` y resolver el caso sin bucle de lectura. |
 | Uso incorrecto de punteros sobre variables escalares | Punteros y aritmética de punteros | 3 | 2026-10-28 | Usar variables enteras/char o vector con índices; reservar memoria dinámica solo cuando el enunciado lo pida. |
 | Código redundante o innecesariamente complicado | Funciones auxiliares | 2 | 2026-10-29 | Devolver directamente con return en cada rama y usar variable separada para el resultado. |
 | Código redundante o innecesariamente complicado | Tipos básicos | 2 | 2026-10-29 | Encadenar con else if cuando las condiciones son excluyentes y no evaluar condiciones de más. |
