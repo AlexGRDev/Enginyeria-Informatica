@@ -6267,5 +6267,16 @@
     "repeticiones" : 0,
     "respuesta" : "Reads a b that is not there",
     "tema" : "E\/S con std::cin\/std::cout"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "A0842614-0658-4EC0-9905-68838E797913",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-25",
+    "pregunta" : "Find the bug. The goal is to print 10:\n```\nint n = 4, s;\nfor (int i = 1; i <= n; ++i)\n    s += i;\ncout << s;\n```",
+    "proxima" : "2026-12-25T08:12:36Z",
+    "repeticiones" : 0,
+    "respuesta" : "Line 1: `s` is never initialized, so `s += i` starts from garbage. Fix: `int n = 4, s = 0;`.",
+    "tema" : "Tipos básicos"
   }
 ]
