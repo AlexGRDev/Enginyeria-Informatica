@@ -1,0 +1,73 @@
+{
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 6,
+        "tema" : "Tipos básicos"
+      }
+    ],
+    "notaTotal" : 9.5,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "`if (!mod)` con ramas idénticas que escriben lo mismo.",
+            "patron" : "Código redundante o innecesariamente complicado",
+            "refuerzo" : "Antes de añadir un condicional, comprobar que las ramas hacen cosas distintas. Si no, escribir directamente la salida.",
+            "tema" : "Tipos básicos"
+          }
+        ],
+        "feedback" : "La lógica es correcta: `a \/ b` y `a % b` con naturales y `b > 0` dan exactamente `d` y `r` con `0 <= r < b`. Lee los dos datos y escribe `d` y `r` separados por un espacio y con salto de línea, como pide el enunciado. El bloque `if (!mod) ... else ...` tiene las dos ramas idénticas, así que la condición no cambia nada. Es código redundante y se puede quitar dejando solo el `std::cout`. Las variables `div` y `mod` son aceptables por legibilidad. El `main` no necesita especificación pre\/post.",
+        "funcional" : 10,
+        "id" : "P1",
+        "penalizaciones" : [
+          {
+            "categoria" : "menor",
+            "concepto" : "Código redundante o innecesariamente complicado",
+            "detalle" : "`if (!mod) std::cout << div << \" \" << mod << '\\n'; else std::cout << div << \" \" << mod << '\\n';` Las dos ramas son idénticas y bastaba un único `std::cout`.",
+            "puntos" : 0.5
+          }
+        ],
+        "puntosObtenidos" : 9.5
+      }
+    ],
+    "resumen" : "Funcionalmente correcto (AC). El único fallo es un `if\/else` con dos ramas idénticas, que no aporta nada. Penalización: 0,5."
+  },
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 20,
+    "preguntas" : [
+      {
+        "criterios" : "Guía de corrección de PRO1: nota del profesor (funcional menos deficiencias); el veredicto del Jutge es informativo.",
+        "enunciado" : "### P48107 · Divisió entera i residu de dos naturals\n\n# Divisió entera i residu de dos naturals\n\nFeu un programa que llegeixi dos naturals $a$ i $b$, amb $b > 0$, i que\nescrigui la divisió entera $d$ i el residu $r$ de $a$ entre $b$.\n\nRecordeu que, per definició, $d$ i $r$ han de ser els únics enters tals\nque $0 \\le r < b$ i $d \\cdot b + r = a$.\n\n## Entrada\n\nL'entrada conté $a$ i $b$, amb $b > 0$.\n\n## Sortida\n\nEscriviu una línia amb la divisió entera i el residu de $a$ dividit per\n$b$, separats amb un espai.\n\n## Observació\n\nMalgrat que les condicions sobre l'entrada d'aquest exercici impedeixen\ndivisions per zero, proveu què li passa al vostre programa en aquest\ncas.\n\n## Informació del problema\n\nAutoria: Jordi Petit\n\nGeneració: 2026-01-25T11:25:45.984Z\n\n© *Jutge.org*, 2006--2026.\\\n<https:\/\/jutge.org>\n",
+        "fuente" : "Tipos básicos · no resuelto",
+        "id" : "P1",
+        "jutge" : "P48107_ca",
+        "puntos" : 10,
+        "solucionReferencia" : "",
+        "tema" : "Tipos básicos",
+        "tipo" : "codigo"
+      }
+    ],
+    "titulo" : "Ejercicio · Tipos básicos · P48107"
+  },
+  "fecha" : "2026-12-25T08:27:48Z",
+  "fuentes" : [
+    "P48107"
+  ],
+  "id" : "91AF4AC1-D210-46E1-9B77-1E289ADDD6C1",
+  "minutos" : 11,
+  "modo" : "jutge",
+  "notaAntes" : 2.918373605294278,
+  "notaDespues" : 2.9925861559598324,
+  "pizarras" : {
+
+  },
+  "respuestas" : {
+    "P1" : "\/* ************************************************************************** *\/\n\/*                                                                            *\/\n\/*                                                        :::      ::::::::   *\/\n\/*   P48107.cpp                                         :+:      :+:    :+:   *\/\n\/*                                                    +:+ +:+         +:+     *\/\n\/*   By: agarcia2 <agarcia2@student.42barcelona.co  +#+  +:+       +#+        *\/\n\/*                                                +#+#+#+#+#+   +#+           *\/\n\/*   Created: 2026\/12\/25 09:27:48 by agarcia2          #+#    #+#             *\/\n\/*   Updated: 2026\/12\/25 09:27:48 by agarcia2         ###   ########.fr       *\/\n\/*                                                                            *\/\n\/* ************************************************************************** *\/\n\n#include <iostream>\n\nint\tmain()\n{\n\tint\ta;\n\tint\tb;\n\tint\tdiv;\n\tint\tmod;\n\n\tstd::cin >> a >> b;\n\tdiv = a \/ b;\n\tmod = a % b;\n\tif (!mod)\n\t\tstd::cout << div << \" \" << mod << '\\n';\n\telse\n\t\tstd::cout << div << \" \" << mod << '\\n';\n}"
+  },
+  "veredictos" : {
+    "P1" : "AC"
+  }
+}

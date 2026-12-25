@@ -1,0 +1,14 @@
+{
+  "examenes" : [
+    {
+      "duracionMinutos" : 0,
+      "ejercicios" : 3,
+      "fuente" : "material\/raco\/PRO1_notes_parcial_DNI_revisades.pdf",
+      "orden" : 0,
+      "temas" : [
+
+      ]
+    }
+  ],
+  "fecha" : "2026-12-25T08:43:16Z"
+}
