@@ -1,0 +1,101 @@
+{
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 6.5,
+        "tema" : "E\/S con std::cin\/std::cout"
+      },
+      {
+        "nota" : 3,
+        "tema" : "Funciones auxiliares"
+      },
+      {
+        "nota" : 4,
+        "tema" : "Tipos básicos"
+      },
+      {
+        "nota" : 4,
+        "tema" : "Cadenas estilo C (char*)"
+      },
+      {
+        "nota" : 3,
+        "tema" : "Punteros y aritmética de punteros"
+      }
+    ],
+    "notaTotal" : 7.5,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "Reimplements strlen with pointers to count digits, instead of counting digits of an int with a while loop using n\/10.",
+            "patron" : "Código redundante o innecesariamente complicado",
+            "refuerzo" : "Practise the digit-counting loop with %10 and \/10 on an int, in a small function with a clear pre\/post.",
+            "tema" : "Funciones auxiliares"
+          },
+          {
+            "descripcion" : "len is declared at the top of main and assigned later, instead of being initialised where it is computed.",
+            "patron" : "Variables declaradas en un ámbito más amplio del necesario",
+            "refuerzo" : "Declare each variable at the point of first use, initialised.",
+            "tema" : "Tipos básicos"
+          }
+        ],
+        "feedback" : "Functionally correct on the public cases and AC. The output format \"El nombre de digits de n es k.\" is right. Weaknesses: (1) You treat n as text in a fixed char[256] buffer, with no guarantee about its size or format (for example, leading zeros would be counted as digits). The intended approach reads an int and counts digits with n\/10 in a while loop, so n=0 gives 1. (2) char arrays, const char* and size_t pointer arithmetic are not the course style (indices, int, vector), and rewriting strlen is unnecessary for this problem. (3) The pre\/post is present but vague: the @pre only restates the parameter type, and the @post is hard to follow (\"differents between start - end\"). It should state that str ends in '\\0' and that the result is the number of characters before it. (4) len is declared before it is needed and then used once, so it could be declared at its initialisation or removed.",
+        "funcional" : 9,
+        "id" : "P1",
+        "penalizaciones" : [
+          {
+            "categoria" : "otros",
+            "concepto" : "Construcciones o funciones no explicadas en clase",
+            "detalle" : "char nbr[256]; std::cin >> nbr; ft_strlen(const char *str) with pointer arithmetic (pStr - str) and size_t: C strings and pointers instead of an int and %10, \/10, outside the course style.",
+            "puntos" : 1
+          },
+          {
+            "categoria" : "menor",
+            "concepto" : "Variables declaradas en un ámbito más amplio del necesario",
+            "detalle" : "size_t len; declared at the top of main and assigned later (len = ft_strlen(nbr);), when it could be initialised at use or removed.",
+            "puntos" : 0.5
+          }
+        ],
+        "puntosObtenidos" : 7.5
+      }
+    ],
+    "resumen" : "The program passes the Jutge (AC) and prints the expected sentence. It solves the problem by reading the number as a C string and measuring its length with a hand-written pointer strlen. It works, but it avoids the numeric approach the course expects (extracting digits with %10 and \/10 on an int). Deductions come from the C-string and pointer style, which is outside the course style, and from a wider-than-needed variable declaration."
+  },
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 20,
+    "preguntas" : [
+      {
+        "criterios" : "Guía de corrección de PRO1: nota del profesor (funcional menos deficiencias); el veredicto del Jutge es informativo.",
+        "enunciado" : "### P55622 · Nombre de dígits (1)\n\n# Nombre de dígits (1)\n\nFeu un programa que llegeixi un nombre i que n'escrigui el nombre de\ndígits.\n\n## Entrada\n\nL'entrada consisteix en un natural $n$.\n\n## Sortida\n\nCal escriure el nombre de dígits de $n$.\n\n## Informació del problema\n\nAutoria: Salvador Roura\n\nGeneració: 2026-01-25T11:19:53.363Z\n\n© *Jutge.org*, 2006--2026.\\\n<https:\/\/jutge.org>\n",
+        "fuente" : "Funciones auxiliares · no resuelto",
+        "id" : "P1",
+        "jutge" : "P55622_ca",
+        "puntos" : 10,
+        "solucionReferencia" : "",
+        "tema" : "E\/S con std::cin\/std::cout",
+        "tipo" : "codigo"
+      }
+    ],
+    "titulo" : "Ejercicio · E\/S con std::cin\/std::cout · P55622"
+  },
+  "fecha" : "2026-12-26T17:13:57Z",
+  "fuentes" : [
+    "P55622"
+  ],
+  "id" : "4E9824AF-5EBA-4570-9343-5A224E8DBFA4",
+  "minutos" : 16,
+  "modo" : "jutge",
+  "notaAntes" : 2.9883960955115585,
+  "notaDespues" : 3.00667667316743,
+  "pizarras" : {
+
+  },
+  "respuestas" : {
+    "P1" : "\/* ************************************************************************** *\/\n\/*                                                                            *\/\n\/*                                                        :::      ::::::::   *\/\n\/*   P55622.cpp                                         :+:      :+:    :+:   *\/\n\/*                                                    +:+ +:+         +:+     *\/\n\/*   By: agarcia2 <agarcia2@student.42barcelona.co  +#+  +:+       +#+        *\/\n\/*                                                +#+#+#+#+#+   +#+           *\/\n\/*   Created: 2026\/12\/26 18:13:57 by agarcia2          #+#    #+#             *\/\n\/*   Updated: 2026\/12\/26 18:13:57 by agarcia2         ###   ########.fr       *\/\n\/*                                                                            *\/\n\/* ************************************************************************** *\/\n\n\n#include <iostream>\n\n\/\/@pre: the strlen recibes an const char *str\n\/\/@post: the function retruns the diferents between start - end\nsize_t\tft_strlen(const char *str)\n{\n\tconst char\t*pStr;\n\n\tpStr = str;\n\twhile (*pStr)\n\t\tpStr++;\n\treturn (pStr - str);\n}\n\n\nint\tmain(void)\n{\n\tchar\tnbr[256];\n\tsize_t\tlen;\n\tstd::cin >> nbr;\n\tlen = ft_strlen(nbr);\n\tstd::cout << \"El nombre de digits de \" << nbr << \" es \" << len << \".\" << \"\\n\";\n\n}"
+  },
+  "veredictos" : {
+    "P1" : "AC"
+  }
+}
