@@ -3433,5 +3433,38 @@
     "repeticiones" : 0,
     "respuesta" : "**4 ms**",
     "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "BC196257-8A08-459F-B980-F3F69278BEDE",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-26",
+    "pregunta" : "Peak to peak spans **3 divisions** at **2 V\/div**. Vpp and amplitude?",
+    "proxima" : "2026-12-26T05:47:01Z",
+    "repeticiones" : 0,
+    "respuesta" : "Vpp = **6 V**; amplitud = **3 V**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "8E517BCC-710B-4407-A5C4-38CD76A22A89",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-26",
+    "pregunta" : "R = **130 Ω**, I = **5 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-26T05:47:01Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.65 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "73065467-8160-43BE-BBB7-C9E9CDBF7AA2",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-26",
+    "pregunta" : "Series resistors: **10 Ω**, **80 Ω** and **10 Ω**. Total?",
+    "proxima" : "2026-12-26T05:47:01Z",
+    "repeticiones" : 0,
+    "respuesta" : "**100 Ω**",
+    "tema" : "Circuitos"
   }
 ]
