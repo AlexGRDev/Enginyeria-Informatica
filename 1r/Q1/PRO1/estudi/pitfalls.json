@@ -216,16 +216,17 @@
     "descripcion" : "Parser genérico con estado static para un formato fijo de 5 caracteres.",
     "ejemplos" : [
       "Parser genérico con estado static para un formato fijo de 5 caracteres.",
-      "Cálculos como c - '+' + 62 y parche final if (c == 47) que provoca un bug."
+      "Cálculos como c - '+' + 62 y parche final if (c == 47) que provoca un bug.",
+      "Reimplements strlen with pointers to count digits, instead of counting digits of an int with a while loop using n\/10."
     ],
     "id" : "42D01F56-D815-441E-B0DE-8DB98654B113",
     "patron" : "Código redundante o innecesariamente complicado",
     "primera" : "2026-10-28T11:11:03Z",
     "racha" : 0,
-    "refuerzo" : "Devolver directamente con return en cada rama y usar variable separada para el resultado.",
+    "refuerzo" : "Practise the digit-counting loop with %10 and \/10 on an int, in a small function with a clear pre\/post.",
     "tema" : "Funciones auxiliares",
-    "ultima" : "2026-10-29T11:38:27Z",
-    "veces" : 2
+    "ultima" : "2026-12-26T17:30:48Z",
+    "veces" : 3
   },
   {
     "descripcion" : "while (std::cin.get(c)) carácter a carácter hasta EOF, sin estructura por caso.",
@@ -273,14 +274,16 @@
   {
     "descripcion" : "Declara curr, i y demás variables en el ámbito de main en lugar de dentro del bucle.",
     "ejemplos" : [
-      "Declara curr, i y demás variables en el ámbito de main en lugar de dentro del bucle."
+      "Declara curr, i y demás variables en el ámbito de main en lugar de dentro del bucle.",
+      "len is declared at the top of main and assigned later, instead of being initialised where it is computed."
     ],
     "id" : "BC021EA6-D786-4CE5-9E11-934C8B2D3D98",
     "patron" : "Variables declaradas en un ámbito más amplio del necesario",
     "primera" : "2026-11-19T09:11:53Z",
-    "refuerzo" : "Declarar la variable de lectura dentro del cuerpo del bucle.",
+    "racha" : 0,
+    "refuerzo" : "Declare each variable at the point of first use, initialised.",
     "tema" : "Tipos básicos",
-    "ultima" : "2026-11-19T09:11:53Z",
-    "veces" : 1
+    "ultima" : "2026-12-26T17:30:48Z",
+    "veces" : 2
   }
 ]
