@@ -6458,5 +6458,16 @@
     "repeticiones" : 0,
     "respuesta" : "00:00:00",
     "tema" : "Tipos básicos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "4D6528C1-9FCD-4B6B-8C2E-61ACAE4B360A",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-27",
+    "pregunta" : "The code should print how many even numbers there are in 0..4 (expected output: 3). Find the bug.\n```cpp\nint cnt;\nfor (int i = 0; i < 5; ++i) {\n    if (i % 2 == 0) ++cnt;\n}\ncout << cnt << endl;\n```",
+    "proxima" : "2026-12-27T07:13:09Z",
+    "repeticiones" : 0,
+    "respuesta" : "Line 1: `cnt` is uninitialised, so the result is undefined. Fix: `int cnt = 0;`.",
+    "tema" : "Tipos básicos"
   }
 ]
