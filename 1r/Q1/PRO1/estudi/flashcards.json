@@ -6469,5 +6469,16 @@
     "repeticiones" : 0,
     "respuesta" : "Line 1: `cnt` is uninitialised, so the result is undefined. Fix: `int cnt = 0;`.",
     "tema" : "Tipos básicos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "731FAADE-7E05-4014-A154-BDD5609965CE",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-28",
+    "pregunta" : "It should print 1+2+3+4 = 10. Find the bug:\n```cpp\nint n = 4;\nint sum;\nfor (int i = 1; i <= n; ++i)\n    sum += i;\ncout << sum << endl;\n```",
+    "proxima" : "2026-12-28T05:47:29Z",
+    "repeticiones" : 0,
+    "respuesta" : "Line 2: `sum` is uninitialised, so the result is garbage. Fix: `int sum = 0;`.",
+    "tema" : "Tipos básicos"
   }
 ]
