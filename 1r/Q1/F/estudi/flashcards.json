@@ -3510,5 +3510,27 @@
     "repeticiones" : 0,
     "respuesta" : "**20 mA**; **0.24 W**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "185131F9-5000-4689-A7B2-BEEF8C310F90",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-28",
+    "pregunta" : "R = **90 Ω**, I = **7 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-28T05:45:14Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.63 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "B8CCDE6E-3F4D-4531-B4F7-58063D13BA4C",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-28",
+    "pregunta" : "Series resistors: **60 Ω**, **60 Ω** and **50 Ω**. Total?",
+    "proxima" : "2026-12-28T05:45:14Z",
+    "repeticiones" : 0,
+    "respuesta" : "**170 Ω**",
+    "tema" : "Circuitos"
   }
 ]
