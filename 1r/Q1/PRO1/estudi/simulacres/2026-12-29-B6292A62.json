@@ -1,0 +1,101 @@
+{
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 8,
+        "tema" : "Iterations 1"
+      },
+      {
+        "nota" : 6,
+        "tema" : "Functions"
+      }
+    ],
+    "notaTotal" : 8,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "`double rectangle(double &higth, double &withd)` and `circle(double &higth)` take scalar doubles by non-const reference with no need.",
+            "patron" : "Paso de parámetros por valor o referencia inadecuado",
+            "refuerzo" : "Pass small scalar types (int, double, char) by value. Use `&` only for output parameters and `const &` for large structures.",
+            "tema" : "Functions"
+          },
+          {
+            "descripcion" : "`higth` and `withd` are misspelled, and `higth` is used for the circle's radius.",
+            "patron" : "Nombres de variables que dificultan la lectura",
+            "refuerzo" : "Name each variable after what it contains (`llargada`, `amplada`, `radi`) and reread the names before submitting.",
+            "tema" : "Iterations 1"
+          },
+          {
+            "descripcion" : "`name`, `higth`, `withd` and `result` are declared in `main` outside the loop, but they are only used inside each iteration.",
+            "patron" : "Variables declaradas en un ámbito más amplio del necesario",
+            "refuerzo" : "Declare each variable in the innermost block where it is used, inside the `while`\/`for` body.",
+            "tema" : "Iterations 1"
+          }
+        ],
+        "feedback" : "Functionally it is complete: the n-case read, the word comparison, the area formulas and the fixed 6-decimal output are all correct, and the Jutge gives AC. Deductions: (1) the `double` parameters of `rectangle` and `circle` are passed by non-const reference with no reason, so they should be passed by value (-1). (2) The names `higth` and `withd` are misspelled, and `higth` also holds the circle's radius, which misleads the reader (-0.5). (3) `name`, `higth`, `withd` and `result` are declared in `main` outside the loop, although they are only used inside each iteration (-0.5). The pre\/post comments exist, but they contain typos and don't describe the real parameters (the circle takes a radius, not a height). `result` stays uninitialized if the word is neither \"rectangle\" nor \"cercle\", but the statement guarantees valid input, so it isn't penalized.",
+        "funcional" : 10,
+        "id" : "P1",
+        "penalizaciones" : [
+          {
+            "categoria" : "mayor",
+            "concepto" : "Paso de parámetros por valor o referencia inadecuado",
+            "detalle" : "double rectangle(double &higth, double &withd) y double circle(double &higth): doubles por referencia no constante sin necesidad.",
+            "puntos" : 1
+          },
+          {
+            "categoria" : "menor",
+            "concepto" : "Nombres de variables que dificultan la lectura",
+            "detalle" : "`higth`, `withd` mal escritos y `higth` reutilizado para el radio del círculo.",
+            "puntos" : 0.5
+          },
+          {
+            "categoria" : "menor",
+            "concepto" : "Variables declaradas en un ámbito más amplio del necesario",
+            "detalle" : "std::string name; double higth; double withd; double result; declaradas fuera del bucle en main.",
+            "puntos" : 0.5
+          }
+        ],
+        "puntosObtenidos" : 8
+      }
+    ],
+    "resumen" : "The solution is functionally correct: it reads n, loops over the cases, distinguishes \"rectangle\" from \"cercle\", and prints 6 fixed decimals. The deductions are style only: unnecessary non-const references for doubles, misleading and misspelled variable names, and variables declared in a wider scope than needed."
+  },
+  "diagnostico" : false,
+  "ejercicio" : true,
+  "examen" : {
+    "duracionMinutos" : 20,
+    "preguntas" : [
+      {
+        "criterios" : "Guía de corrección de PRO1: nota del profesor (funcional menos deficiencias); el veredicto del Jutge es informativo.",
+        "enunciado" : "### P39057 · Càlcul d'àrees\n\n# Càlcul d'àrees\n\nFeu un programa que llegeixi diverses descripcions de rectangles i de\ncercles, i que per a cadascuna n'escrigui l'àrea corresponent.\n\n## Entrada\n\nL'entrada comença amb un nombre $n$, seguit de $n$ descripcions. Si és\nd'un rectangle, es té la paraula \"`rectangle`\" seguida de dos reals\nestrictament positius que n'indiquen la llargada i l'amplada. Si és d'un\ncercle, es té la paraula \"`cercle`\" seguida d'un real estrictament\npositiu que n'indica el radi.\n\n## Sortida\n\nPer a cada descripció, escriviu-ne l'àrea amb 6 decimals.\n\n## Informació del problema\n\nAutoria: Salvador Roura\n\nGeneració: 2026-01-25T10:39:26.844Z\n\n© *Jutge.org*, 2006--2026.\\\n<https:\/\/jutge.org>\n",
+        "fuente" : "Iterations 1 · no resuelto",
+        "id" : "P1",
+        "jutge" : "P39057_ca",
+        "puntos" : 10,
+        "solucionReferencia" : "",
+        "tema" : "Iterations 1",
+        "tipo" : "codigo"
+      }
+    ],
+    "titulo" : "Ejercicio · Iterations 1 · P39057"
+  },
+  "fecha" : "2026-12-29T11:29:53Z",
+  "fuentes" : [
+    "P39057"
+  ],
+  "id" : "B6292A62-1F11-4BC4-AEE1-0179664AE38A",
+  "minutos" : 37,
+  "modo" : "jutge",
+  "notaAntes" : 2.3433723492066663,
+  "notaDespues" : 2.5261165491460287,
+  "pizarras" : {
+
+  },
+  "respuestas" : {
+    "P1" : "#include <iostream>\n#include <iomanip>\n#include <string>\n\n#define MI_PI 3.14159265358979323846\n\n\/\/@pre: reciibe &altura e &ancho\n\/\/@post: ha de retornar el aurea clculada\ndouble rectangle(double &higth, double &withd)\n{\n    return (higth * withd);\n}\n\n\/\/@pre: reciibe &altura\n\/\/@post: ha de retornar el aurea clculada\ndouble circle(double &higth)\n{\n    return (MI_PI * higth * higth);\n}\n\nint main()\n{\n    int nbr;\n    std::string name;\n    double higth;\n    double withd;\n    double result;\n\n    std::cout << std::fixed << std::setprecision(6);\n    std::cin >> nbr;\n    while (nbr--)\n    {\n        std::cin >> name;\n        if (name == \"rectangle\")\n        {\n            std::cin >> higth >> withd;\n            result = rectangle(higth, withd);\n        }\n        else if (name == \"cercle\")\n        {\n            std::cin >> higth;\n            result = circle(higth);\n        }\n        std::cout << result << '\\n';\n    }\n    return 0;\n}"
+  },
+  "veredictos" : {
+    "P1" : "AC"
+  }
+}
