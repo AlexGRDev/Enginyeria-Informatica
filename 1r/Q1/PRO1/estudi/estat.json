@@ -81,7 +81,7 @@
   ],
   "temas" : {
     "Cadenas estilo C (char*)" : {
-      "dominio" : 2.0450230003534773,
+      "dominio" : 2.0450230003534764,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -158,7 +158,7 @@
       ]
     },
     "E\/S con std::cin\/std::cout" : {
-      "dominio" : 6.678461382185053,
+      "dominio" : 6.678461382185055,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -472,7 +472,7 @@
       ]
     },
     "Tipos básicos" : {
-      "dominio" : 3.616309960578566,
+      "dominio" : 3.6016165472292623,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -771,6 +771,12 @@
         {
           "evidencia" : "tarjetas estudiadas",
           "fecha" : "2026-12-27T23:35:41Z",
+          "fuente" : "flashcards",
+          "nota" : 3.229585385313597
+        },
+        {
+          "evidencia" : "tarjetas estudiadas",
+          "fecha" : "2026-12-29T05:47:21Z",
           "fuente" : "flashcards",
           "nota" : 3.229585385313597
         }
