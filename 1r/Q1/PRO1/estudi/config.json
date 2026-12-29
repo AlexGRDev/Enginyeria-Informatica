@@ -5,38 +5,63 @@
   "temas" : [
     {
       "enExamen" : true,
-      "nombre" : "Tipos básicos",
-      "peso" : 0.15
+      "nombre" : "First contact",
+      "peso" : 0.6
     },
     {
       "enExamen" : true,
-      "nombre" : "Punteros y aritmética de punteros",
-      "peso" : 0.2
+      "nombre" : "Introduction",
+      "peso" : 7.2
     },
     {
       "enExamen" : true,
-      "nombre" : "Cadenas estilo C (char*)",
-      "peso" : 0.2
+      "nombre" : "Iterations 1",
+      "peso" : 9.7
     },
     {
       "enExamen" : true,
-      "nombre" : "Funciones auxiliares",
-      "peso" : 0.15
+      "nombre" : "Iterations 2",
+      "peso" : 10
     },
     {
       "enExamen" : true,
-      "nombre" : "Recursividad",
-      "peso" : 0.12
+      "nombre" : "Functions",
+      "peso" : 9.4
     },
     {
       "enExamen" : true,
-      "nombre" : "std::string",
-      "peso" : 0.1
+      "nombre" : "Sequence basics",
+      "peso" : 5.6
     },
     {
       "enExamen" : true,
-      "nombre" : "E\/S con std::cin\/std::cout",
-      "peso" : 0.08
+      "nombre" : "Sequence extension",
+      "peso" : 7.2
+    },
+    {
+      "enExamen" : true,
+      "nombre" : "Recursion",
+      "peso" : 6.6
+    },
+    {
+      "enExamen" : true,
+      "nombre" : "Vectors",
+      "peso" : 8.8
+    },
+    {
+      "enExamen" : true,
+      "nombre" : "Multidimensional Vectors",
+      "peso" : 5.3
+    },
+    {
+      "enExamen" : true,
+      "nombre" : "Data structures (Tuples)",
+      "peso" : 6.9
+    },
+    {
+      "enExamen" : true,
+      "nombre" : "Fundamental Algorithms & Advanced Exercises",
+      "peso" : 6.6
     }
   ]
 }
