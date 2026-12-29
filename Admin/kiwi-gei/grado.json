@@ -249,6 +249,17 @@
       "nota" : 0,
       "origen" : "raco|https:\/\/api.fib.upc.edu\/v2\/jo\/avisos\/adjunt\/131027?format=json|0",
       "tipo" : "laboratorio"
+    },
+    {
+      "asignatura" : "IC",
+      "componente" : "EP2",
+      "detalle" : "",
+      "fecha" : "2026-12-29T11:23:38Z",
+      "formato" : "Papel",
+      "id" : "ECF22E98-C7F6-42A5-89CB-E76AB7BE56FA",
+      "nombre" : "Examen parcial 2 (NP2, temas 8-14)",
+      "nota" : 0,
+      "tipo" : "examen"
     }
   ],
   "codigos" : {
