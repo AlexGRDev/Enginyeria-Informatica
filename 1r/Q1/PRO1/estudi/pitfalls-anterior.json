@@ -1,0 +1,289 @@
+[
+  {
+    "descripcion" : "Entrega main vacío, sin lectura ni salida.",
+    "ejemplos" : [
+      "No sabe leer racionales con separador '\/' en una secuencia sin sentinela.",
+      "Falta cin >> c al final del bucle; se usa s++ en vez de leer, y la racha no se calcula.",
+      "El main no lee la entrada con cin; hardcodea los datos y lee fuera del array.",
+      "Ejercicio en blanco: no sabe abordar la lectura con centinela y contador de racha.",
+      "Ejercicio en blanco.",
+      "No suma un segundo ni propaga el acarreo entre segundos, minutos y horas. Tampoco formatea la salida con dos dígitos ni con salto de línea.",
+      "No recorre una secuencia sin sentinela leyendo hasta fin de entrada.",
+      "Pregunta en blanco."
+    ],
+    "id" : "9B332E4F-C8B2-439A-B5F0-B3A78367A0B8",
+    "patron" : "No sabe abordar E\/S con std::cin\/std::cout",
+    "primera" : "2026-10-25T20:40:13Z",
+    "racha" : 0,
+    "refuerzo" : "Practicar el esquema de lectura de secuencia sin sentinela y mantener el mínimo en curso.",
+    "tema" : "E\/S con std::cin\/std::cout",
+    "ultima" : "2026-11-19T09:11:53Z",
+    "veces" : 16
+  },
+  {
+    "descripcion" : "Sin intento de manipular dígitos de un entero con +,-,*,\/,%.",
+    "ejemplos" : [
+      "Ejercicio en blanco: no construye el valor del byte ni escribe char(valor).",
+      "Pregunta en blanco: conversión binario a decimal solo con aritmética de int.",
+      "Ejercicio en blanco.",
+      "Ejercicio de generación de números bicolor sin respuesta.",
+      "Ejercicio de capicúa con dígitos en blanco.",
+      "Extrae un único dígito con %10 y \/10 en vez de recorrer todos los dígitos con un bucle; solo cubre números de dos cifras.",
+      "No compara racionales con producto cruzado.",
+      "Ejercicio en blanco."
+    ],
+    "id" : "940E6304-9E04-488D-A50E-9FF07DEBAB17",
+    "patron" : "No sabe abordar Tipos básicos",
+    "primera" : "2026-10-25T20:40:13Z",
+    "racha" : 1,
+    "refuerzo" : "Practicar esquemas de recorrido de secuencias con comparación de elementos consecutivos.",
+    "superadas" : 1,
+    "tema" : "Tipos básicos",
+    "ultima" : "2026-10-29T11:38:27Z",
+    "veces" : 17
+  },
+  {
+    "descripcion" : "Falta ';', identificador mal escrito, comillas tipográficas y condición sin cerrar.",
+    "ejemplos" : [
+      "Falta ';', identificador mal escrito, comillas tipográficas y condición sin cerrar."
+    ],
+    "id" : "EBF1EB1F-8D20-4D54-A6D2-9035ECB36EAF",
+    "patron" : "Código que no compila por descuido de sintaxis",
+    "primera" : "2026-10-25T20:40:13Z",
+    "refuerzo" : "Compilar antes de entregar y escribir comillas rectas.",
+    "tema" : "Tipos básicos",
+    "ultima" : "2026-10-25T20:40:13Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "No implementa la función pedida.",
+    "ejemplos" : [
+      "canvis no extrae dígitos; el bucle no modifica n y no termina.",
+      "No extrae dígitos con %10 y \/10 ni compara dígitos consecutivos; usa punteros sin sentido sobre n.",
+      "Pregunta en blanco: recorrido de dígitos contando cambios entre dígitos consecutivos.",
+      "No extrae una función `valor(char)` que traduzca cada carta a su valor numérico antes de comparar.",
+      "No recorre los dígitos con `%10` y `\/10` comparando el primero, el último y los intermedios.",
+      "Función is_sandwich sin escribir.",
+      "Ejercicio en blanco.",
+      "Pregunta en blanco."
+    ],
+    "id" : "FC1EE0B2-27F1-446F-9AB2-9E5D554AF4FD",
+    "patron" : "No sabe abordar Funciones auxiliares",
+    "primera" : "2026-10-25T20:40:13Z",
+    "racha" : 0,
+    "refuerzo" : "Recorrido de dígitos con %10 y \/10, aquí en base 256, separando en funciones.",
+    "tema" : "Funciones auxiliares",
+    "ultima" : "2026-11-19T09:11:53Z",
+    "veces" : 18
+  },
+  {
+    "descripcion" : "ft_draw_a no tiene @pre\/@post.",
+    "ejemplos" : [
+      "La función auxiliar no lleva @pre ni @post.",
+      "La función no tiene @pre\/@post propios; el comentario es del main y no coincide con el problema.",
+      "La @pre\/@post contiene el ejemplo de entrada y salida, no el contrato de la función.",
+      "La función pujades no lleva @pre ni @post.",
+      "No hay función ni especificación.",
+      "ft_ABC sin @pre ni @post.",
+      "No hay @pre\/@post sobre la función.",
+      "La función rev_hexa no tiene especificación @pre\/@post."
+    ],
+    "id" : "50F48229-0E9F-4EB8-B8BF-AA5E260EE795",
+    "patron" : "No documentar las funciones con especificación pre\/post",
+    "primera" : "2026-10-26T17:41:32Z",
+    "racha" : 0,
+    "refuerzo" : "Escribir @pre y @post sobre cada función antes de implementarla.",
+    "tema" : "Funciones auxiliares",
+    "ultima" : "2026-11-19T08:50:35Z",
+    "veces" : 10
+  },
+  {
+    "descripcion" : "Bucles de impresión de espacios y 'A' repetidos dentro de una sola función.",
+    "ejemplos" : [
+      "Bucles de impresión de espacios y 'A' repetidos dentro de una sola función."
+    ],
+    "id" : "FAF51989-5182-47D8-9264-403403C3E2D1",
+    "patron" : "No aplicar diseño descendente",
+    "primera" : "2026-10-26T17:41:32Z",
+    "refuerzo" : "Extraer una acción escriu(n, c) que escriba n veces un carácter.",
+    "tema" : "Funciones auxiliares",
+    "ultima" : "2026-10-26T17:41:32Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "Array con los dígitos 9..0 en lugar de calcularlos con aritmética.",
+    "ejemplos" : [
+      "Array con los dígitos 9..0 en lugar de calcularlos con aritmética."
+    ],
+    "id" : "CDBA296E-D0A6-45EB-AA8B-B693C129EF69",
+    "patron" : "Guardar una secuencia en un vector cuando no hace falta",
+    "primera" : "2026-10-26T17:41:32Z",
+    "refuerzo" : "Calcular el dígito con 9 - (cont % 10) y llevar un solo contador.",
+    "tema" : "Tipos básicos",
+    "ultima" : "2026-10-26T17:41:32Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "Función poker_hand sin implementar.",
+    "ejemplos" : [
+      "Función poker_hand sin implementar."
+    ],
+    "id" : "CE3862D0-0795-4FAB-908D-8EA36EC31D52",
+    "patron" : "No sabe abordar std::string",
+    "primera" : "2026-10-26T17:41:32Z",
+    "refuerzo" : "Comparar c1, c2, c3 entre sí y devolver el string según los casos.",
+    "tema" : "std::string",
+    "ultima" : "2026-10-26T17:41:32Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "Usa std::string cuando el enunciado exige solo int con operaciones aritméticas.",
+    "ejemplos" : [
+      "Usa std::string cuando el enunciado exige solo int con operaciones aritméticas."
+    ],
+    "id" : "43BC58F3-0336-4EAC-99BC-95DD7ECE4223",
+    "patron" : "Incumplir restricción explícita del enunciado",
+    "primera" : "2026-10-26T20:37:15Z",
+    "refuerzo" : "Releer la sección Observació antes de elegir la representación; extraer dígitos con %10 y \/10.",
+    "tema" : "Tipos básicos",
+    "ultima" : "2026-10-26T20:37:15Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "No escribe la función recursiva de diferencia de dígitos.",
+    "ejemplos" : [
+      "No escribe la función recursiva de diferencia de dígitos.",
+      "Pregunta en blanco.",
+      "Ejercicio en blanco: no plantea caso base ni paso recursivo sobre dígitos.",
+      "Pregunta en blanco: recursión sobre dígitos de dos números.",
+      "Pregunta en blanco."
+    ],
+    "id" : "4E7AC40B-6660-47FA-9721-2892B1D212D9",
+    "patron" : "No sabe abordar Recursividad",
+    "primera" : "2026-10-26T20:37:15Z",
+    "racha" : 0,
+    "refuerzo" : "Practicar recursión sobre dígitos con caso base x==0 and y==0 y paso x\/10, y\/10.",
+    "tema" : "Recursividad",
+    "ultima" : "2026-11-19T09:11:53Z",
+    "veces" : 5
+  },
+  {
+    "descripcion" : "Usa ft_strchr(\"a\", c) != NULL para comparar con un único carácter, en lugar de c == 'a'.",
+    "ejemplos" : [
+      "Usa ft_strchr(\"a\", c) != NULL para comparar con un único carácter, en lugar de c == 'a'."
+    ],
+    "id" : "AAAE4C57-0AD5-4342-877A-B226139FC091",
+    "patron" : "Código redundante o innecesariamente complicado",
+    "primera" : "2026-10-27T10:19:56Z",
+    "refuerzo" : "Comparar caracteres sueltos directamente con == y no crear helpers para condiciones triviales.",
+    "tema" : "Cadenas estilo C (char*)",
+    "ultima" : "2026-10-27T10:19:56Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "`if (c1 > c2) return true; return false;` en vez de `return c1 > c2;`.",
+    "ejemplos" : [
+      "`if (c1 > c2) return true; return false;` en vez de `return c1 > c2;`.",
+      "Tres `if` independientes para casos mutuamente excluyentes en vez de una cadena `if \/ else if`.",
+      "`if (!mod)` con ramas idénticas que escriben lo mismo."
+    ],
+    "id" : "4F54407A-15EF-45A7-949F-6ABAAD9FD2D8",
+    "patron" : "Código redundante o innecesariamente complicado",
+    "primera" : "2026-10-28T08:32:09Z",
+    "racha" : 0,
+    "refuerzo" : "Antes de añadir un condicional, comprobar que las ramas hacen cosas distintas. Si no, escribir directamente la salida.",
+    "tema" : "Tipos básicos",
+    "ultima" : "2026-12-25T08:39:33Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "Aritmética de punteros sobre `&esquerra`, fuera de cualquier array (comportamiento indefinido).",
+    "ejemplos" : [
+      "Aritmética de punteros sobre `&esquerra`, fuera de cualquier array (comportamiento indefinido).",
+      "Se crean punteros a los parámetros char solo para desreferenciarlos, sin ningún motivo.",
+      "malloc y doble puntero para 3 enteros y 3 chars, en vez de variables simples o vector, contra el estilo del curso."
+    ],
+    "id" : "68E2FE23-962D-4531-BD00-9110C3EFB75C",
+    "patron" : "Uso incorrecto de punteros sobre variables escalares",
+    "primera" : "2026-10-28T08:32:09Z",
+    "racha" : 0,
+    "refuerzo" : "Usar variables enteras\/char o vector con índices; reservar memoria dinámica solo cuando el enunciado lo pida.",
+    "tema" : "Punteros y aritmética de punteros",
+    "ultima" : "2026-10-28T19:43:44Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "Parser genérico con estado static para un formato fijo de 5 caracteres.",
+    "ejemplos" : [
+      "Parser genérico con estado static para un formato fijo de 5 caracteres.",
+      "Cálculos como c - '+' + 62 y parche final if (c == 47) que provoca un bug.",
+      "Reimplements strlen with pointers to count digits, instead of counting digits of an int with a while loop using n\/10."
+    ],
+    "id" : "42D01F56-D815-441E-B0DE-8DB98654B113",
+    "patron" : "Código redundante o innecesariamente complicado",
+    "primera" : "2026-10-28T11:11:03Z",
+    "racha" : 0,
+    "refuerzo" : "Practise the digit-counting loop with %10 and \/10 on an int, in a small function with a clear pre\/post.",
+    "tema" : "Funciones auxiliares",
+    "ultima" : "2026-12-26T17:30:48Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "while (std::cin.get(c)) carácter a carácter hasta EOF, sin estructura por caso.",
+    "ejemplos" : [
+      "while (std::cin.get(c)) carácter a carácter hasta EOF, sin estructura por caso.",
+      "Usa while (std::cin >> h >> m >> s) cuando el enunciado da una única hora.",
+      "Uso de `while (cin >> ...)` para leer un único caso cuyo número de datos es fijo y conocido.",
+      "Uso de `while (std::cin >> n)` cuando el enunciado da un único dato de entrada."
+    ],
+    "id" : "22E2E27D-4584-4D7D-A6E8-5A88798DB6DA",
+    "patron" : "Esquemas de lectura no recomendados",
+    "primera" : "2026-10-28T11:11:03Z",
+    "racha" : 0,
+    "refuerzo" : "Leer una sola vez `std::cin >> n` y resolver el caso sin bucle de lectura.",
+    "tema" : "E\/S con std::cin\/std::cout",
+    "ultima" : "2026-12-25T08:26:03Z",
+    "veces" : 4
+  },
+  {
+    "descripcion" : "Se reordenan los tres números dentro del bucle de salida, una vez por letra.",
+    "ejemplos" : [
+      "Se reordenan los tres números dentro del bucle de salida, una vez por letra."
+    ],
+    "id" : "2182732D-3C47-4290-8593-DF2714FF8A36",
+    "patron" : "Código redundante o innecesariamente complicado",
+    "primera" : "2026-10-28T19:43:44Z",
+    "refuerzo" : "Ordenar una sola vez antes del bucle de escritura, o separar ordenar y escribir en funciones distintas.",
+    "tema" : "E\/S con std::cin\/std::cout",
+    "ultima" : "2026-10-28T19:43:44Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "Usa while con contador en lugar de for cuando la iteración depende de un contador conocido.",
+    "ejemplos" : [
+      "Usa while con contador en lugar de for cuando la iteración depende de un contador conocido."
+    ],
+    "id" : "F6ED692E-A4BF-446D-B8D6-8095A5E63D81",
+    "patron" : "for en lugar de while cuando la iteración depende de una condición",
+    "primera" : "2026-11-19T09:11:53Z",
+    "refuerzo" : "Usar for (int i = 1; i < n; ++i) para recorrer n elementos conocidos.",
+    "tema" : "Tipos básicos",
+    "ultima" : "2026-11-19T09:11:53Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "Declara curr, i y demás variables en el ámbito de main en lugar de dentro del bucle.",
+    "ejemplos" : [
+      "Declara curr, i y demás variables en el ámbito de main en lugar de dentro del bucle.",
+      "len is declared at the top of main and assigned later, instead of being initialised where it is computed."
+    ],
+    "id" : "BC021EA6-D786-4CE5-9E11-934C8B2D3D98",
+    "patron" : "Variables declaradas en un ámbito más amplio del necesario",
+    "primera" : "2026-11-19T09:11:53Z",
+    "racha" : 0,
+    "refuerzo" : "Declare each variable at the point of first use, initialised.",
+    "tema" : "Tipos básicos",
+    "ultima" : "2026-12-26T17:30:48Z",
+    "veces" : 2
+  }
+]
