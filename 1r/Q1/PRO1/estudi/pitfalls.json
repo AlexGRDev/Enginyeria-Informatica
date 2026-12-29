@@ -1,153 +1,216 @@
 [
   {
-    "descripcion" : "It calls `getline` once and processes a single line. The input is a sequence of strings that may span several lines, so the words on the remaining lines are never counted. The accepted code loops `while (std::cin.getline(...))` and accumulates a total.",
+    "descripcion" : "It calls getline once, so words on later lines are never counted. The input is a sequence of strings that can span several lines.",
     "ejemplos" : [
       "P79817: 1 failed attempt (WA x1)",
-      "X28296: 1 failed attempt (WA x1)",
       "X46364: 1 failed attempt (WA x1)",
       "X50286: 6 failed attempts (WA x6)"
     ],
-    "id" : "A35F1463-899E-4D92-BE68-107F546C2976",
+    "id" : "CC296084-87AD-4F28-AE3C-7A9B2EA71834",
     "jutge" : {
       "P79817" : 1,
-      "X28296" : 1,
       "X46364" : 1,
       "X50286" : 6
     },
     "patron" : "Reads only the first line of input",
     "primera" : "2026-10-07T15:51:20Z",
     "racha" : 0,
-    "refuerzo" : "Read in a loop until EOF, add each line's count to a running total, and print the total once after the loop.",
+    "refuerzo" : "Loop `while (std::cin.getline(...))` and accumulate the total across lines before printing once.",
     "tema" : "Iterations 1",
     "ultima" : "2026-12-09T16:01:33Z",
-    "veces" : 9
-  },
-  {
-    "descripcion" : "The odd-size message is not exactly the required one. One version adds a space before the newline (`is odd \\n`) and the other hardcodes `5` instead of printing `n`.",
-    "ejemplos" : [
-      "P34279: 1 failed attempt (WA x1)",
-      "P60816: 1 failed attempt (PE x1)",
-      "P89265: 1 failed attempt (WA x1)",
-      "V43542: 2 failed attempts (CE x2)",
-      "X46364: 1 failed attempt (WA x1)",
-      "Y40576: 2 failed attempts (WA x2)"
-    ],
-    "id" : "1D45FE82-085A-4F05-BE5F-9D69AAE3B98C",
-    "jutge" : {
-      "P34279" : 1,
-      "P60816" : 1,
-      "P89265" : 1,
-      "V43542" : 2,
-      "X46364" : 1,
-      "Y40576" : 2
-    },
-    "patron" : "Error message text differs from the required output",
-    "primera" : "2026-09-14T06:54:46Z",
-    "racha" : 0,
-    "refuerzo" : "Copy the message literally from the statement and print the variable `n` in it, with no extra spaces before the line break.",
-    "tema" : "Iterations 2",
-    "ultima" : "2026-11-19T08:24:55Z",
     "veces" : 8
   },
   {
-    "descripcion" : "The array that holds the input is too short: `char[6]` for a number with no stated limit, and 34 or 256 bytes for lines of words. Longer inputs overflow the array or make `getline` fail, so the result is wrong. The accepted code uses 256 and 1024.",
-    "ejemplos" : [
-      "P55622: 1 failed attempt (WA x1)",
-      "V43042: 2 failed attempts (WA x2)",
-      "X50286: 5 failed attempts (WA x5)"
-    ],
-    "id" : "FE2CFDCD-CDA1-4951-A7D7-3100B3FAABED",
-    "jutge" : {
-      "P55622" : 1,
-      "V43042" : 2,
-      "X50286" : 5
-    },
-    "patron" : "Input buffer too small for possible inputs",
-    "primera" : "2026-10-06T15:44:55Z",
-    "racha" : 0,
-    "refuerzo" : "When the statement gives no maximum length, use a generously sized buffer (e.g. 256 or 1024) or read with `std::string`.",
-    "tema" : "Iterations 1",
-    "ultima" : "2026-10-11T10:22:23Z",
-    "veces" : 8
-  },
-  {
-    "descripcion" : "It counts every place where the target appears inside the text, even in the middle of a longer word. It does not check that the match starts at the beginning of a word or ends at a space or at the end of the string. The accepted code checks both boundaries.",
+    "descripcion" : "The search string passed to the counting function is \"hello\" instead of \"hola\", so the program never counts the word the statement asks for.",
     "ejemplos" : [
       "X50286: 7 failed attempts (WA x7)"
     ],
-    "id" : "1B4DC774-4E71-4586-991D-60DAF16FC1FA",
+    "id" : "0E90AE90-FFFB-4345-B690-F109BCB19A7B",
     "jutge" : {
       "X50286" : 7
     },
-    "patron" : "Counts substrings instead of whole words",
+    "patron" : "Searches for a wrong literal instead of the required word",
     "primera" : "2026-10-07T15:51:20Z",
-    "refuerzo" : "After a match, check that the character before it is a space or the start of the line, and that the character after it is a space or the end of the string.",
+    "refuerzo" : "Copy the target literal from the statement and run it on the sample input before submitting.",
     "tema" : "Iterations 1",
     "ultima" : "2026-10-07T16:16:17Z",
     "veces" : 7
   },
   {
-    "descripcion" : "The conditions and operations do not follow the statement. In the time problem it divides h, m and s (`h \/= 24`, `m \/= 60`) instead of adding one second. In Nine game it tests `sum % 9 == 0 || sum % 9 == 1` instead of sum >= 9 and the smallest valid sum, so it never compares the two players.",
+    "descripcion" : "A match is accepted wherever the pattern appears, even inside a longer word or after other letters. The correct code also requires a space or end of line after the match and a space or line start before it.",
+    "ejemplos" : [
+      "X50286: 7 failed attempts (WA x7)"
+    ],
+    "id" : "40B26FA4-6C02-4025-A049-EBBC343B1D05",
+    "jutge" : {
+      "X50286" : 7
+    },
+    "patron" : "Counts substrings instead of whole words",
+    "primera" : "2026-10-07T15:51:20Z",
+    "refuerzo" : "Check the characters before and after each match, and test with inputs like \"holaa\" and \"xhola\".",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-10-07T16:16:17Z",
+    "veces" : 7
+  },
+  {
+    "descripcion" : "The char array is far too small for the possible input (6 chars for a number, 34 for a whole line of words). Longer inputs overflow it or get truncated, so the result is wrong.",
+    "ejemplos" : [
+      "P55622: 1 failed attempt (WA x1)",
+      "V43042: 2 failed attempts (WA x2)",
+      "X50286: 2 failed attempts (WA x2)"
+    ],
+    "id" : "7E48C6FF-92A7-4D84-8674-4EAC81619AA7",
+    "jutge" : {
+      "P55622" : 1,
+      "V43042" : 2,
+      "X50286" : 2
+    },
+    "patron" : "Input buffer too small for possible inputs",
+    "primera" : "2026-10-06T15:44:55Z",
+    "racha" : 0,
+    "refuerzo" : "Size buffers for the largest plausible input, such as 256 or 1024, and test with a long input.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-10-11T10:22:23Z",
+    "veces" : 5
+  },
+  {
+    "descripcion" : "It applies made-up arithmetic that is not in the statement. In the time problem it divides h, m and s by constants instead of adding one second with carry. In the game problem it tests `sum % 9` instead of checking sum >= 9 and picking the smaller valid sum.",
     "ejemplos" : [
       "P34279: 1 failed attempt (WA x1)",
-      "P51126: 1 failed attempt (WA x1)",
       "V43542: 2 failed attempts (CE x2)",
       "X63477: 1 failed attempt (WA x1)"
     ],
-    "id" : "57999E19-CA43-47AE-B09C-0FEC4F10C330",
+    "id" : "83F7CEF4-3781-488A-86C9-4B295B5839F2",
     "jutge" : {
       "P34279" : 1,
-      "P51126" : 1,
       "V43542" : 2,
       "X63477" : 1
     },
     "patron" : "Invents a condition that ignores the statement's rule",
-    "primera" : "2026-09-14T06:05:35Z",
+    "primera" : "2026-10-11T08:00:16Z",
     "racha" : 0,
-    "refuerzo" : "Write the rule in plain words first (e.g. a sum is valid if >= 9 and the smaller valid sum wins), then turn each part into a condition and check it against a sample.",
+    "refuerzo" : "Write the rule from the statement as comparisons (for example, valid means sum >= 9, smallest valid wins, otherwise 0). Check it against the examples and edge cases before coding.",
     "tema" : "Introduction",
     "ultima" : "2026-10-29T18:02:38Z",
-    "veces" : 5
+    "veces" : 4
   },
   {
-    "descripcion" : "In S001 the lowercase range is `c >= 'a' && c < 'Z'`, which is never true, and the 63 case uses '-' instead of '\/'. In S003 the 63 branch also tests '-' instead of '\/'.",
+    "descripcion" : "For odd n, which is a valid input with a defined output, it does `return (1)`. The non-zero exit code can make the judge treat the run as failed.",
+    "ejemplos" : [
+      "P51126: 1 failed attempt (WA x1)",
+      "Y40576: 2 failed attempts (WA x2)"
+    ],
+    "id" : "5DADF842-C314-482A-A8FA-20C57448AAD8",
+    "jutge" : {
+      "P51126" : 1,
+      "Y40576" : 2
+    },
+    "patron" : "Returns a failure exit code on a valid input",
+    "primera" : "2026-09-14T06:16:33Z",
+    "racha" : 0,
+    "refuerzo" : "End `main` with `return 0` (or no return) even when printing the odd-n message.",
+    "tema" : "Iterations 2",
+    "ultima" : "2026-10-29T18:39:46Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "The string \"Terio of Aces!\" has a typo and doesn't match the expected \"Trio of Aces!\". The result would be wrong even with the right logic.",
+    "ejemplos" : [
+      "V43542: 2 failed attempts (CE x2)",
+      "Y40576: 1 failed attempt (WA x1)"
+    ],
+    "id" : "90D92231-D386-4EA5-8031-6BB7E96C0015",
+    "jutge" : {
+      "V43542" : 2,
+      "Y40576" : 1
+    },
+    "patron" : "Error message text differs from the required output",
+    "primera" : "2026-10-11T08:00:16Z",
+    "racha" : 0,
+    "refuerzo" : "Copy each required output string exactly and compare it with the expected text before sending.",
+    "tema" : "Functions",
+    "ultima" : "2026-10-29T18:32:01Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "Only two integers are read, one per interval, but the input has four (a1, b1, a2, b2). The endpoints used afterwards are uninitialized.",
+    "ejemplos" : [
+      "P51126: 1 failed attempt (WA x1)",
+      "P70955: 1 failed attempt (WA x1)",
+      "X28296: 1 failed attempt (WA x1)"
+    ],
+    "id" : "699B90C8-86A5-45CC-8954-822BB08D12CB",
+    "jutge" : {
+      "P51126" : 1,
+      "P70955" : 1,
+      "X28296" : 1
+    },
+    "patron" : "Reads fewer values than the input provides",
+    "primera" : "2026-09-14T06:05:35Z",
+    "racha" : 0,
+    "refuerzo" : "Count the values in the input section and read them all, `cin >> a1 >> b1 >> a2 >> b2`.",
+    "tema" : "Introduction",
+    "ultima" : "2026-10-29T11:05:08Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "S001 bounds lowercase letters with `c < 'Z'`, which is never true for them, so the lowercase branch is dead. Both attempts use `'-'` where the digit 63 is the character `'\/'`.",
     "ejemplos" : [
       "Z32581: 3 failed attempts (WA x3)"
     ],
-    "id" : "3BB63492-09D1-4DC5-9345-E9B5EC414A13",
+    "id" : "37D84DC2-45D9-45E1-8492-C77075AC2534",
     "jutge" : {
       "Z32581" : 3
     },
     "patron" : "Wrong bounds or symbols in character conditions",
     "primera" : "2026-10-29T10:25:22Z",
-    "refuerzo" : "Write each range with the matching letters ('a'..'z', 'A'..'Z', '0'..'9') and use the exact symbols '+' and '\/' from the statement.",
+    "refuerzo" : "Write each range as `c >= 'a' && c <= 'z'` and check the exact special symbols from the statement ('+' and '\/').",
     "tema" : "Functions",
     "ultima" : "2026-10-29T10:52:24Z",
     "veces" : 3
   },
   {
-    "descripcion" : "It takes only `nbr % 10` and `nbr \/ 10` once and prints them together, so the quotient is not reversed. It is correct only for two-digit numbers. In the second attempt the loop reads new numbers and never reduces `nbr`.",
+    "descripcion" : "S003 prints nothing when the intersection is empty, so the case where the intervals are disjoint gets no '?'. S004 lacks the final else, so intervals that overlap without containing each other also print nothing.",
+    "ejemplos" : [
+      "P50327: 1 failed attempt (WA x1)",
+      "P56559: 2 failed attempts (WA x2)"
+    ],
+    "id" : "2D3849BF-A9A2-4A50-B781-B69B6FCDF23E",
+    "jutge" : {
+      "P50327" : 1,
+      "P56559" : 2
+    },
+    "patron" : "Some case prints nothing in the output",
+    "primera" : "2026-09-14T06:39:44Z",
+    "racha" : 0,
+    "refuerzo" : "Cover every output option with a final `else` and check that each case, including disjoint and partially overlapping intervals, prints exactly one symbol.",
+    "tema" : "Introduction",
+    "ultima" : "2026-10-29T09:30:23Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "It uses a single `% 10` and `\/ 10` and prints the two pieces. That only works for two-digit numbers, because the remaining quotient is never reversed digit by digit. Trailing zeros of the input also get lost.",
     "ejemplos" : [
       "P50327: 3 failed attempts (WA x3)"
     ],
-    "id" : "EF58EDC1-440B-480D-BD3A-88E86F5E3C60",
+    "id" : "E01EE852-0E59-4B09-9767-BA18D1DAB94D",
     "jutge" : {
       "P50327" : 3
     },
     "patron" : "Reverses digits without looping over every digit",
     "primera" : "2026-10-29T09:18:49Z",
-    "refuerzo" : "Use a loop that prints `nbr % 10` and then sets `nbr \/= 10` until `nbr` is 0, or read the number as a string and print it from the last character. Test with 1200 and 5.",
+    "refuerzo" : "Process one digit per iteration, updating the number each time, or read the number as text and print it from the end. Test with 1200 and 5.",
     "tema" : "Iterations 1",
     "ultima" : "2026-10-29T09:30:23Z",
     "veces" : 3
   },
   {
-    "descripcion" : "It uses `M_PI` without including `<cmath>`, so the compiler reports an undeclared identifier. The accepted code only adds that include.",
+    "descripcion" : "It uses `M_PI` without including `<cmath>`, so it fails to compile with an undeclared identifier error.",
     "ejemplos" : [
       "P39057: 2 failed attempts (CE x2)",
       "P66529: 1 failed attempt (CE x1)"
     ],
-    "id" : "BE677AAF-AA78-46B0-B61E-0205DB586B62",
+    "id" : "B406A150-BEEC-4590-8D0F-3C23533A0BC0",
     "jutge" : {
       "P39057" : 2,
       "P66529" : 1
@@ -155,207 +218,173 @@
     "patron" : "Uses a library symbol without including its header",
     "primera" : "2026-09-13T09:57:07Z",
     "racha" : 0,
-    "refuerzo" : "When you use a math constant or function, add `#include <cmath>` and check that it compiles before sending.",
+    "refuerzo" : "Add `#include <cmath>` whenever you use math constants or functions, and compile before sending.",
     "tema" : "Iterations 1",
     "ultima" : "2026-10-08T06:32:35Z",
     "veces" : 3
   },
   {
-    "descripcion" : "In ft_strchr it does ptrs++ on the pointer-to-pointer instead of advancing the string pointer. It reads memory outside the string, so the results are undefined (a long run in S001, wrong output in S002).",
+    "descripcion" : "In ft_strchr, `ptrs++` moves the pointer to the pointer instead of the string pointer. The loop reads memory outside the string and returns the start of the string instead of the match, so the result is wrong or the run fails.",
     "ejemplos" : [
       "P42042: 2 failed attempts (EE x1, WA x1)",
       "X50286: 1 failed attempt (WA x1)"
     ],
-    "id" : "B2021EBF-FE00-4545-9F0D-2C180EF397B4",
+    "id" : "AF6E0B7F-79ED-40DB-AD4E-83B3CC869807",
     "jutge" : {
       "P42042" : 2,
       "X50286" : 1
     },
     "patron" : "Advances the wrong pointer when scanning a string",
     "primera" : "2026-09-11T12:26:11Z",
-    "refuerzo" : "Advance the character pointer itself, with (*ptrs)++ or s++, and check by hand that the loop ends at '\\0' on a short string.",
+    "refuerzo" : "Advance the string pointer itself, `(*ptrs)++` or `s++`, and return the current position.",
     "tema" : "Introduction",
     "ultima" : "2026-10-07T15:55:12Z",
     "veces" : 3
   },
   {
-    "descripcion" : "Keeps logic or output from a previous problem. X71570 computes the average instead of the difference. P56559 S001 prints the intersection, and S002 still prints \"[]\" for disjoint intervals instead of \"?\".",
+    "descripcion" : "The code keeps the logic or output of a previous problem. X71570 computes the average instead of the difference. P56559 prints the intersection interval, or \"[]\" for an empty one, instead of =, 1, 2 or ?.",
     "ejemplos" : [
       "P56559: 2 failed attempts (WA x2)",
       "X71570: 1 failed attempt (WA x1)"
     ],
-    "id" : "F4227D40-DBDF-47FB-A62E-18B35EFE10B6",
+    "id" : "0F6D50DB-6B72-4CB5-B58E-074CF474611A",
     "jutge" : {
       "P56559" : 2,
       "X71570" : 1
     },
     "patron" : "Reuses code from another problem without adapting it",
     "primera" : "2026-09-11T07:58:08Z",
-    "refuerzo" : "Before sending, reread the statement's Output section and check that every printed value and literal matches what this problem asks for.",
+    "refuerzo" : "Before reusing a solution, reread the statement's output section and check that each printed value and text matches this problem's required output.",
     "tema" : "Introduction",
     "ultima" : "2026-09-14T06:38:49Z",
     "veces" : 3
   },
   {
-    "descripcion" : "Allocates sizeof(int) for the result, or for each interval in S001, but then writes or reads two elements ([0] and [1]). This is out-of-bounds access. The accepted code allocates sizeof(int) * 2.",
+    "descripcion" : "The result array holds two values (`result[0]` and `result[1]`) but is allocated with `malloc(sizeof(int))`, which writes out of bounds. S001 also allocates a single int for each input interval, which needs two.",
     "ejemplos" : [
       "P51126: 3 failed attempts (WA x3)"
     ],
-    "id" : "91B0B2E2-E75C-4E61-A4C9-0B8A1AB7B321",
+    "id" : "B638D0DC-0F5F-4C13-83A7-93E53B5665C6",
     "jutge" : {
       "P51126" : 3
     },
     "patron" : "Allocates too little memory for several elements",
     "primera" : "2026-09-14T06:05:35Z",
-    "refuerzo" : "Match each malloc size to the number of elements you index, and check that every index used is below that count.",
+    "refuerzo" : "Allocate `sizeof(int) * n` for n elements, with n equal to the highest index used plus one.",
     "tema" : "Introduction",
     "ultima" : "2026-09-14T06:21:30Z",
     "veces" : 3
   },
   {
-    "descripcion" : "The vowel set is \"aeiou\" only, so uppercase vowels such as 'A' or 'E' are reported as consonants.",
+    "descripcion" : "The vowel string is \"aeiou\" without the uppercase vowels, so 'A', 'E', 'I', 'O' and 'U' are classified as consonants.",
     "ejemplos" : [
       "P42042: 3 failed attempts (WA x2, EE x1)"
     ],
-    "id" : "052968CC-709F-40DD-9BD4-1F6E1397A4A9",
+    "id" : "C02D2F3E-8CD3-49CC-8A97-9191F534DA14",
     "jutge" : {
       "P42042" : 3
     },
     "patron" : "Forgets uppercase letters in a letter classification",
     "primera" : "2026-09-11T12:26:11Z",
-    "refuerzo" : "Include both cases in the vowel set (\"aeiouAEIOU\") and test one uppercase vowel, one lowercase vowel and one uppercase consonant.",
+    "refuerzo" : "Include both cases in the vowel set (\"aeiouAEIOU\") and test with an uppercase vowel.",
     "tema" : "Introduction",
     "ultima" : "2026-09-11T12:40:23Z",
     "veces" : 3
   },
   {
-    "descripcion" : "Stores the numbers as int and computes (a + b) \/ 2 with integer division, so the .5 of an odd sum is lost and the average comes out wrong.",
+    "descripcion" : "The average is computed with ints, so `(a + b) \/ 2` truncates. The result is wrong when the sum is odd, for example 3 and 4 give 3 instead of 3.5.",
     "ejemplos" : [
       "P99182: 3 failed attempts (WA x3)"
     ],
-    "id" : "F953DAA2-4CD3-4029-ACD3-A7E27DBB4B08",
+    "id" : "809BBF42-C3D8-4244-A465-5176BE61386E",
     "jutge" : {
       "P99182" : 3
     },
     "patron" : "Uses integer division when the result is real",
     "primera" : "2026-09-10T16:32:27Z",
-    "refuerzo" : "When the result can have a fractional part, read and compute with float or double and test an odd sum such as 1 and 2.",
+    "refuerzo" : "Use float or double for the operands and result when the answer can have decimals, then test with an odd sum.",
     "tema" : "Introduction",
     "ultima" : "2026-09-10T16:35:09Z",
     "veces" : 3
   },
   {
-    "descripcion" : "Every row starts with the initial color `c`, so all rows are identical (`BNBN...` repeated). Colors must also alternate between rows, so odd rows must start with the opposite color.",
+    "descripcion" : "Every row begins with the initial color `c` and is repeated unchanged. Colors must also alternate between rows, so even-numbered rows must start with the opposite color.",
     "ejemplos" : [
       "Y40576: 2 failed attempts (WA x2)"
     ],
-    "id" : "0750B69F-D039-4285-AB50-E4F52EBE0619",
+    "id" : "9649F2F5-18F5-4798-A120-97B5CF1AE4B6",
     "jutge" : {
       "Y40576" : 2
     },
     "patron" : "Repeats the same row instead of alternating colors",
     "primera" : "2026-10-29T18:32:01Z",
-    "refuerzo" : "Decide each cell's color from the parity of row plus column (or swap the starting color after each row) and check a 4x4 board by hand.",
+    "refuerzo" : "Choose the first color of each row from the parity of the row index (or the sum of row and column) and check a 4x4 board by hand.",
     "tema" : "Iterations 2",
     "ultima" : "2026-10-29T18:39:46Z",
     "veces" : 2
   },
   {
-    "descripcion" : "After converting, it runs `if (c == 47) c = 63;` to handle '\/'. Since 'v' converts to 47, it is changed to 63 by mistake. The '\/' case should be an `else if` branch on the original character.",
+    "descripcion" : "After the conversion it tests `c == 47` (the ASCII code of '\/') on the already converted value. The letter 'v' converts to 47 and is wrongly turned into 63.",
     "ejemplos" : [
       "Z32581: 2 failed attempts (WA x2)"
     ],
-    "id" : "9479231E-F3FD-49DD-8F03-573965B7E70F",
+    "id" : "C16BCB41-5D08-447C-8D79-5094ECEA12B5",
     "jutge" : {
       "Z32581" : 2
     },
     "patron" : "Checks the converted value as if it were the original character",
     "primera" : "2026-10-29T10:37:46Z",
-    "refuerzo" : "Handle every input class in a single if\/else-if chain on the original character, and don't test `c` again after it has been overwritten.",
+    "refuerzo" : "Handle '\/' in its own `else if (c == '\/')` branch on the original character, before any conversion.",
     "tema" : "Functions",
     "ultima" : "2026-10-29T10:52:24Z",
     "veces" : 2
   },
   {
-    "descripcion" : "The leading spaces per row are `mid - 1 - i`, which goes negative after a few rows, so it prints no indentation. The shape should be indented by `h - 1 - r`, with `h` the total height, so the figure comes out misaligned.",
+    "descripcion" : "The leading spaces per row are computed as `mid - 1 - i` instead of `4*mid - 1 - i`, using the wrong total height. The rows are shifted left, so the figure does not match the expected output.",
     "ejemplos" : [
       "X46364: 2 failed attempts (PE x1, WA x1)"
     ],
-    "id" : "638B5C62-09ED-4923-91FB-7D4B9D89E6E4",
+    "id" : "9A30518F-DA37-47BD-8E35-9246652E8660",
     "jutge" : {
       "X46364" : 2
     },
     "patron" : "Miscalculates leading spaces when drawing figure rows",
     "primera" : "2026-10-26T17:21:27Z",
-    "refuerzo" : "Make the indentation of the first row equal to the total height minus 1 and decrease it by one per row. Check that the last row has 0 leading spaces.",
+    "refuerzo" : "Compute the leading spaces as total height minus 1 minus the row index, and compare the first row character by character with the example.",
     "tema" : "Iterations 2",
     "ultima" : "2026-10-26T17:23:38Z",
     "veces" : 2
   },
   {
-    "descripcion" : "It defines `void pocker_Hand(char*, char*, char*)` and prints the result. The statement asks for `string poker_hand(char, char, char)` that returns it. The grader ignores main, so `poker_hand` is never defined and the build fails.",
+    "descripcion" : "It defines `void pocker_Hand(char *a, char *b, char *c)`, which has a different name, takes pointers and prints instead of returning a string. The required `string poker_hand(char c1, char c2, char c3)` is never defined, so the submission doesn't compile.",
     "ejemplos" : [
       "V43542: 2 failed attempts (CE x2)"
     ],
-    "id" : "9AE308B6-55EA-495F-963F-53511254C70E",
+    "id" : "5FFE256C-004A-4EB4-A6BF-B6210E6CC1CC",
     "jutge" : {
       "V43542" : 2
     },
     "patron" : "Ignores the exact header of the requested function",
     "primera" : "2026-10-11T08:00:16Z",
-    "refuerzo" : "Copy the header from the statement exactly (name, parameter types, return type) and return the value instead of printing it.",
+    "refuerzo" : "Copy the header from the statement character by character, including the return type and parameter types, and return the value instead of printing it.",
     "tema" : "Functions",
     "ultima" : "2026-10-11T08:01:58Z",
     "veces" : 2
   },
   {
-    "descripcion" : "The harmonic sum and the final scaling use `float`. Rounding error accumulates over many terms, so the fourth decimal comes out wrong for some inputs. The accepted code does the same computation in `double`.",
+    "descripcion" : "The harmonic sum is accumulated in a float and then rounded to 4 decimals. float precision is too low, so the last decimal differs from the expected output on some inputs.",
     "ejemplos" : [
       "P59539: 2 failed attempts (WA x2)"
     ],
-    "id" : "A31A09BD-224B-4E40-A964-48BB2676DEAF",
+    "id" : "9DA970CD-2F0D-428D-8BC7-96FF6D6952D7",
     "jutge" : {
       "P59539" : 2
     },
     "patron" : "Uses float where double precision is needed",
     "primera" : "2026-09-30T10:55:39Z",
-    "refuerzo" : "Use `double` for sums of real terms that you print with fixed decimals, and write the literals as `1.0` and `0.5`.",
+    "refuerzo" : "Use double for real-valued accumulators whenever the output needs fixed decimals, and compare against a few large n values.",
     "tema" : "Iterations 1",
     "ultima" : "2026-09-30T10:58:17Z",
-    "veces" : 2
-  },
-  {
-    "descripcion" : "Reads only two integers (*arry1 and *arry2) when the input has four, so the second ends of both intervals are never read.",
-    "ejemplos" : [
-      "P51126: 1 failed attempt (WA x1)",
-      "P70955: 1 failed attempt (WA x1)"
-    ],
-    "id" : "F14FB050-AA9E-43E1-BCDE-222216AF041A",
-    "jutge" : {
-      "P51126" : 1,
-      "P70955" : 1
-    },
-    "patron" : "Reads fewer values than the input provides",
-    "primera" : "2026-09-14T06:05:35Z",
-    "refuerzo" : "Count the values in the statement's Input section and read exactly that many, for example four with cin >> a1 >> b1 >> a2 >> b2.",
-    "tema" : "Introduction",
-    "ultima" : "2026-09-21T09:32:35Z",
-    "veces" : 2
-  },
-  {
-    "descripcion" : "In S003, disjoint intervals print nothing because the \"?\" output was removed. In S004, overlapping intervals where neither contains the other reach no branch, because the final else printing \"?\" is missing.",
-    "ejemplos" : [
-      "P56559: 2 failed attempts (WA x2)"
-    ],
-    "id" : "80212069-0D81-48A9-89B7-7295F6F25DCE",
-    "jutge" : {
-      "P56559" : 2
-    },
-    "patron" : "Some case prints nothing in the output",
-    "primera" : "2026-09-14T06:39:44Z",
-    "refuerzo" : "List all the cases in the statement (=, 1, 2, ?) and check that each one prints something, including the final else.",
-    "tema" : "Introduction",
-    "ultima" : "2026-09-14T06:40:55Z",
     "veces" : 2
   },
   {
@@ -398,193 +427,305 @@
     "veces" : 1
   },
   {
-    "descripcion" : "`cout << result` is after the `while (cin >> base >> n)` loop, so only the last pair's result is printed. The statement asks for one result per pair.",
+    "descripcion" : "The `cout` of the digit count is after the `while (std::cin >> base >> n)` loop. Only the last pair is printed, and one line per pair is required.",
     "ejemplos" : [
       "X08783: 1 failed attempt (WA x1)"
     ],
-    "id" : "FB444E95-BFD6-4CD3-B402-252BC1952C23",
+    "id" : "9788918A-85D9-4C8D-B591-9464F1BD9CAD",
     "jutge" : {
       "X08783" : 1
     },
     "patron" : "Prints the result outside the case loop",
     "primera" : "2026-12-11T10:50:30Z",
-    "refuerzo" : "Put the output statement inside the case loop, right after computing each case, and test with an input of several pairs.",
+    "refuerzo" : "Put the output statement inside the loop body, right after computing each case, and check that the number of output lines equals the number of input pairs.",
     "tema" : "Iterations 2",
     "ultima" : "2026-12-11T10:50:30Z",
     "veces" : 1
   },
   {
-    "descripcion" : "It divides numerator and denominator by their gcd before printing, so an input such as `2\/4` is printed as `1\/2`. The statement asks for the smallest rational of the sequence, and the inputs need not be simplified.",
+    "descripcion" : "Digits 10 to 15 are built from 'a' instead of 'A', so the output shows a to f where the statement requires A to F. That makes it a presentation error.",
+    "ejemplos" : [
+      "P60816: 1 failed attempt (PE x1)"
+    ],
+    "id" : "B144FE39-67B4-4487-B6F1-E913C5D74660",
+    "jutge" : {
+      "P60816" : 1
+    },
+    "patron" : "Prints hex digits in lowercase instead of uppercase",
+    "primera" : "2026-11-19T08:24:55Z",
+    "refuerzo" : "Reread the output format for exact letter case and test a value that produces digits above 9, such as 255.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-11-19T08:24:55Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "The error message always writes `5` instead of printing the value read, so it only works when n is 5.",
+    "ejemplos" : [
+      "Y40576: 1 failed attempt (WA x1)"
+    ],
+    "id" : "1809E2E3-471E-4E49-8A7E-B2B867470AF8",
+    "jutge" : {
+      "Y40576" : 1
+    },
+    "patron" : "Hardcodes a sample value instead of the input",
+    "primera" : "2026-10-29T18:39:46Z",
+    "refuerzo" : "Print the variable that holds the input in the message and test with other odd values such as 3 or 7.",
+    "tema" : "Iterations 2",
+    "ultima" : "2026-10-29T18:39:46Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "It has no variable that stores the smallest rational so far and no comparison between fractions. It prints the first element, not the minimum.",
     "ejemplos" : [
       "X28296: 1 failed attempt (WA x1)"
     ],
-    "id" : "51BC6721-401B-44F0-AD4D-1410FCDF42ED",
+    "id" : "15521674-FA86-486C-8CDA-D2ADFB90448A",
     "jutge" : {
       "X28296" : 1
     },
-    "patron" : "Prints a simplified value instead of the original",
+    "patron" : "Never keeps a running minimum of the sequence",
     "primera" : "2026-10-29T11:05:08Z",
-    "refuerzo" : "Store the numerator and denominator of the minimum exactly as read, compare with cross-multiplication (`a*d < c*b`), and print them unchanged.",
+    "refuerzo" : "Store the best numerator and denominator, and for each new `a\/b` compare with integer cross-multiplication, `a * bestB < bestA * b`, without using reals.",
     "tema" : "Data structures (Tuples)",
     "ultima" : "2026-10-29T11:05:08Z",
     "veces" : 1
   },
   {
-    "descripcion" : "It writes `c -= 'a' + 26`, which subtracts `'a'+26` instead of computing `c - 'a' + 26`. The same happens for digits and for '+'\/'\/', and the '+' case also falls into the next subtraction.",
+    "descripcion" : "It divides numerator and denominator by `gcd` before printing. The output must be the smallest rational as it appears in the input, so a non-simplified minimum such as `2\/4` is printed as `1\/2`.",
+    "ejemplos" : [
+      "X28296: 1 failed attempt (WA x1)"
+    ],
+    "id" : "4E5BC442-E980-4B3B-810C-B4EC19D76176",
+    "jutge" : {
+      "X28296" : 1
+    },
+    "patron" : "Prints a simplified value instead of the original",
+    "primera" : "2026-10-29T11:05:08Z",
+    "refuerzo" : "Use `gcd` only if you need it, and print the stored numerator and denominator of the minimum unchanged, in the `a\/b` format.",
+    "tema" : "Data structures (Tuples)",
+    "ultima" : "2026-10-29T11:05:08Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "It writes `c -= 'a' + 26`, `c -= '0' + 52` and `c -= '+' + 62`, which subtract the base offset instead of computing `c - 'a' + 26`. The `'+'` branch also falls through to a second wrong subtraction. The digit values come out wrong.",
     "ejemplos" : [
       "Z32581: 1 failed attempt (WA x1)"
     ],
-    "id" : "FE117EBE-5C8F-410E-9A57-B3CFFB7659AF",
+    "id" : "8D4F9B47-B349-46B9-9991-839844C7FA5C",
     "jutge" : {
       "Z32581" : 1
     },
     "patron" : "Subtracts the offset wrongly when converting characters",
     "primera" : "2026-10-29T10:25:22Z",
-    "refuerzo" : "Write the conversion as `c - 'a' + 26`, and check the first and last symbol of each group, for example 'a' gives 26 and '9' gives 61.",
+    "refuerzo" : "For each range compute `c - first_char_of_range + first_digit_value_of_range` and test it with 'a', '0', '+' and '\/'.",
     "tema" : "Functions",
     "ultima" : "2026-10-29T10:25:22Z",
     "veces" : 1
   },
   {
-    "descripcion" : "It compares `2 * a` with `(b + c) \/ 2`, which is a wrong formula. It should compare `2 * a == b + c`, as the accepted code does. The integer division also truncates.",
+    "descripcion" : "It prints h, m and s as plain integers, so values below 10 appear as `5` instead of `05`. The required format is `HH:MM:SS`.",
+    "ejemplos" : [
+      "P34279: 1 failed attempt (WA x1)"
+    ],
+    "id" : "C30C56B8-1A1E-4522-9FA0-6843F17A9B0E",
+    "jutge" : {
+      "P34279" : 1
+    },
+    "patron" : "Missing zero padding in time output",
+    "primera" : "2026-10-29T08:50:48Z",
+    "refuerzo" : "For fields below 10, print a leading '0' (or use `setw(2)` with `setfill('0')`) before the number.",
+    "tema" : "Introduction",
+    "ultima" : "2026-10-29T08:50:48Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "It prints the time with no end-of-line at the end. The accepted code ends the output with a newline, so the output differs.",
+    "ejemplos" : [
+      "P34279: 1 failed attempt (WA x1)"
+    ],
+    "id" : "0F5B1859-DB4C-4480-88C6-90F034665B2E",
+    "jutge" : {
+      "P34279" : 1
+    },
+    "patron" : "Omits the final newline after the result",
+    "primera" : "2026-10-29T08:50:48Z",
+    "refuerzo" : "End every output line with `endl` or `'\\n'`, unless the statement says otherwise.",
+    "tema" : "Introduction",
+    "ultima" : "2026-10-29T08:50:48Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "It compares `2*a == (b+c)\/2`, and the extra division by 2 makes the condition wrong. The correct test is `2*a == b+c` for each of the three numbers.",
     "ejemplos" : [
       "X81984: 1 failed attempt (WA x1)"
     ],
-    "id" : "6DFA0804-4A92-42BF-A2F3-31E7294CC1E6",
+    "id" : "DCDD1D0E-934E-4B6D-B855-FD5A2C8469F1",
     "jutge" : {
       "X81984" : 1
     },
     "patron" : "Wrong formula in the average equality condition",
     "primera" : "2026-10-28T10:23:25Z",
-    "refuerzo" : "Rewrite the average condition without division (`2 * a == b + c`) and test with values like 1 2 4, where the average is not an integer.",
+    "refuerzo" : "Rewrite 'a is the average of b and c' as `2*a == b+c`, so no division is needed. Test it with a=1, b=0, c=2.",
     "tema" : "Introduction",
     "ultima" : "2026-10-28T10:23:25Z",
     "veces" : 1
   },
   {
-    "descripcion" : "The function already prints \"YES\\n\" or \"NO\\n\", and main then prints another '\\n'. The output gets an extra blank line that the accepted code does not print.",
+    "descripcion" : "The function already prints `YES\\n` or `NO\\n`, and `main` prints another `'\\n'`. The output ends with a blank line that the accepted code does not print.",
     "ejemplos" : [
       "X81984: 1 failed attempt (WA x1)"
     ],
-    "id" : "6931153A-918D-457B-BFC0-AE495A62A346",
+    "id" : "7B3D3D8A-5D88-4CBB-8CFA-5293BC8B9FB6",
     "jutge" : {
       "X81984" : 1
     },
     "patron" : "Prints an extra newline after the result",
     "primera" : "2026-10-28T10:23:25Z",
-    "refuerzo" : "Decide which function prints the newline and print it only once, then check that the output has exactly one line.",
+    "refuerzo" : "Decide which part of the program prints the end-of-line and print it only once.",
     "tema" : "Introduction",
     "ultima" : "2026-10-28T10:23:25Z",
     "veces" : 1
   },
   {
-    "descripcion" : "The literal `“Trio d'Asos!”` uses curly quotes instead of straight `\"`. The compiler rejects them as invalid characters and the apostrophe opens a character literal.",
+    "descripcion" : "The literal “Trio d'Asos!” uses curly quotes instead of straight quotes, so it doesn't compile.",
     "ejemplos" : [
       "V43542: 1 failed attempt (CE x1)"
     ],
-    "id" : "F8517EEC-0E01-43AD-B5BF-ED4E1A8BC93A",
+    "id" : "E23E6B19-9A8C-4247-8D58-1A69B55D898E",
     "jutge" : {
       "V43542" : 1
     },
     "patron" : "Typographic quotes in string literals",
     "primera" : "2026-10-28T08:47:53Z",
-    "refuerzo" : "Type string literals with straight `\"` quotes, and if you paste text from the statement, check that the quotes did not turn into curly ones.",
+    "refuerzo" : "Type string literals with straight `\"` quotes and don't paste text from documents into the code.",
     "tema" : "Functions",
     "ultima" : "2026-10-28T08:47:53Z",
     "veces" : 1
   },
   {
-    "descripcion" : "It draws the `A` with `n` rows and a different shape from the expected one. The expected figure's height and width are derived from `n` (the accepted code uses `m = n\/2 + 1` and `4*m` rows), so the output is wrong.",
+    "descripcion" : "Draws the A with about n rows and a width of n, but the accepted solution uses 4*(n\/2+1) rows with an apex of width n. The shape and the size therefore do not match the examples.",
     "ejemplos" : [
       "X46364: 1 failed attempt (WA x1)"
     ],
-    "id" : "1702692A-9DEE-4E5E-9AA2-A6DDFB49B7F9",
+    "id" : "30277D6E-B99C-4DAD-8957-D593B5DEE081",
     "jutge" : {
       "X46364" : 1
     },
     "patron" : "Assumes wrong figure size instead of deriving it",
     "primera" : "2026-10-25T12:01:51Z",
-    "refuerzo" : "Work out the exact number of rows and the width of each row for n=1, 2, 3 from the examples before writing loops, and compare your output with them.",
+    "refuerzo" : "Work out the number of rows and the width of each part from the examples for n=1, 2, 3 and 4 before coding, then check that the generated size matches.",
     "tema" : "Iterations 2",
     "ultima" : "2026-10-25T12:01:51Z",
     "veces" : 1
   },
   {
-    "descripcion" : "It prints `valores[letter - 'A']`, which assumes the three numbers arrive in order A<B<C. The statement says they come in any order, so A, B and C must first be found by sorting the numbers.",
+    "descripcion" : "It treats the first number as A, the second as B and the third as C, but the statement says they come in any order. It prints the wrong numbers whenever the input is not already ascending.",
     "ejemplos" : [
       "P57315: 1 failed attempt (WA x1)"
     ],
-    "id" : "C72069DF-9825-4936-89C8-66158EB8E9AA",
+    "id" : "4ED14C01-718D-4651-BFF1-345A8B01BABB",
     "jutge" : {
       "P57315" : 1
     },
     "patron" : "Assumes input values arrive already sorted",
     "primera" : "2026-09-29T05:19:24Z",
-    "refuerzo" : "Sort the three numbers (or find the min, middle and max) before mapping the letters A, B and C to them, and test with an unsorted input such as 7 3 5.",
+    "refuerzo" : "Sort the three numbers first (or find the min, middle and max), then index them by 'A', 'B' and 'C'.",
     "tema" : "Introduction",
     "ultima" : "2026-09-29T05:19:24Z",
     "veces" : 1
   },
   {
-    "descripcion" : "main is empty: it reads no input and prints nothing, so no output can match.",
+    "descripcion" : "`main` has an empty body. It reads nothing and prints nothing, so every test fails.",
     "ejemplos" : [
       "P57315: 1 failed attempt (WA x1)"
     ],
-    "id" : "36972C2E-6417-42EF-9616-17D46D6BAE86",
+    "id" : "94F3A891-6A69-456B-A9E6-D8B2D63C85DC",
     "jutge" : {
       "P57315" : 1
     },
     "patron" : "Submits an empty main without solving the task",
     "primera" : "2026-09-29T05:18:38Z",
-    "refuerzo" : "Before submitting, run the sample input and check that your program reads all of it and prints a line.",
+    "refuerzo" : "Before submitting, check that the program reads the input and writes the output for at least the sample case.",
     "tema" : "Introduction",
     "ultima" : "2026-09-29T05:18:38Z",
     "veces" : 1
   },
   {
-    "descripcion" : "The carry loop never starts from the seconds field: the pointer is not moved to the last element, so `*arry > *pArry` is false and the loop does not run. The hour check also compares values (`**pos == **satrt`) instead of positions, so 59 seconds or hour 24 do not carry or wrap correctly.",
+    "descripcion" : "The loop condition `*arry > *pArry` and the hour wrap check `**pos == **satrt` compare the numbers stored in the array, not the pointer positions. The carry loop and the 24h wrap trigger at the wrong times.",
     "ejemplos" : [
       "P34279: 1 failed attempt (WA x1)"
     ],
-    "id" : "0FAA1508-31C1-4C5C-BA7A-F8AFE975E138",
+    "id" : "24F822BB-0A1B-4D6A-8BA2-03CD62990772",
     "jutge" : {
       "P34279" : 1
     },
-    "patron" : "Wrong carry logic when incrementing time fields",
+    "patron" : "Compares pointed values instead of pointer positions",
     "primera" : "2026-09-23T14:08:18Z",
-    "refuerzo" : "Test 23 59 59, 10 59 59 and 0 0 59 by hand, and check that the carry starts at the seconds and the 24 wrap applies only to the hours.",
+    "refuerzo" : "When you compare cursors, compare the pointers themselves (`p == start`). Dereference only to read the data.",
     "tema" : "Introduction",
     "ultima" : "2026-09-23T14:08:18Z",
     "veces" : 1
   },
   {
-    "descripcion" : "When the intersection is empty it prints \"[]\" and then returns 1 from main. This is a normal case, and the accepted code finishes with return 0.",
+    "descripcion" : "It never moves the cursor to the seconds field (`pArry + 3`) before the carry loop, and it decrements the base pointer `arry` below the array. The carry is not propagated correctly from seconds to hours, and the later `free` gets a moved pointer.",
     "ejemplos" : [
-      "P51126: 1 failed attempt (WA x1)"
+      "P34279: 1 failed attempt (WA x1)"
     ],
-    "id" : "DCF18CB3-A706-4B82-B7FC-9E53E632AAD9",
+    "id" : "8462BA3F-C671-4C98-A871-9C62B519EF1B",
     "jutge" : {
-      "P51126" : 1
+      "P34279" : 1
     },
-    "patron" : "Returns a failure exit code on a valid input",
-    "primera" : "2026-09-14T06:16:33Z",
-    "refuerzo" : "Return 0 from main for every valid input, including the case where the answer is the empty result.",
+    "patron" : "Carry cursor does not start at the last field",
+    "primera" : "2026-09-23T14:08:18Z",
+    "refuerzo" : "Set the cursor to the last element before you scan backwards, and keep the base pointer unchanged until the final `free`.",
     "tema" : "Introduction",
-    "ultima" : "2026-09-14T06:16:33Z",
+    "ultima" : "2026-09-23T14:08:18Z",
     "veces" : 1
   },
   {
-    "descripcion" : "Takes the numbers from main's argv with stoi. The judge supplies the data on standard input, so the program gets no values and returns without printing.",
+    "descripcion" : "It prints the symbol and the comma with no space between them (`=, [x,y]`, `?, []`). The accepted code prints a space before the comma, so the output text differs and the verdict is WA.",
+    "ejemplos" : [
+      "P89265: 1 failed attempt (WA x1)"
+    ],
+    "id" : "75CACB7D-C7F0-4EB2-B775-A95ADD7340CC",
+    "jutge" : {
+      "P89265" : 1
+    },
+    "patron" : "Output spacing differs from the expected text",
+    "primera" : "2026-09-14T06:54:46Z",
+    "refuerzo" : "Compare your output with the sample output character by character, spaces included, before submitting.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-14T06:54:46Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "After computing the max of the lower ends and the min of the upper ends, extra ifs replace those bounds with the original endpoints. This gives wrong intersections.",
+    "ejemplos" : [
+      "P51126: 1 failed attempt (WA x1)"
+    ],
+    "id" : "BA3FD56C-01C0-4401-9873-92EA93760E9F",
+    "jutge" : {
+      "P51126" : 1
+    },
+    "patron" : "Overwrites intersection bounds with original endpoints",
+    "primera" : "2026-09-14T06:05:35Z",
+    "refuerzo" : "The intersection is `[max(a1,a2), min(b1,b2)]`. It is empty when the first is greater than the second, so add no other adjustments.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-14T06:05:35Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "The program takes the numbers from argv, but the judge gives them on standard input. It also returns 1 when argv is missing, so it produces no output.",
     "ejemplos" : [
       "P99182: 1 failed attempt (WA x1)"
     ],
-    "id" : "36156BE1-7808-49B4-A26D-01C5B7908863",
+    "id" : "FA46B384-EFBD-4033-9852-5B9A046FD585",
     "jutge" : {
       "P99182" : 1
     },
     "patron" : "Reads input from argv instead of cin",
     "primera" : "2026-09-10T16:32:27Z",
-    "refuerzo" : "Declare main(void) and read all input with std::cin >> ..., as in the accepted solution.",
+    "refuerzo" : "Read the input with `std::cin >> a >> b` and keep `main(void)`, as the accepted code does.",
     "tema" : "Introduction",
     "ultima" : "2026-09-10T16:32:27Z",
     "veces" : 1
