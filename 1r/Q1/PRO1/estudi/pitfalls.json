@@ -551,5 +551,44 @@
     "tema" : "Introduction",
     "ultima" : "2026-09-13T09:57:07Z",
     "veces" : 1
+  },
+  {
+    "descripcion" : "`double rectangle(double &higth, double &withd)` and `circle(double &higth)` take scalar doubles by non-const reference with no need.",
+    "ejemplos" : [
+      "`double rectangle(double &higth, double &withd)` and `circle(double &higth)` take scalar doubles by non-const reference with no need."
+    ],
+    "id" : "8D561C0B-E1EF-4825-B99A-42563ABDF04C",
+    "patron" : "Paso de parámetros por valor o referencia inadecuado",
+    "primera" : "2026-12-29T12:07:17Z",
+    "refuerzo" : "Pass small scalar types (int, double, char) by value. Use `&` only for output parameters and `const &` for large structures.",
+    "tema" : "Functions",
+    "ultima" : "2026-12-29T12:07:17Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "`higth` and `withd` are misspelled, and `higth` is used for the circle's radius.",
+    "ejemplos" : [
+      "`higth` and `withd` are misspelled, and `higth` is used for the circle's radius."
+    ],
+    "id" : "5C674FDC-766D-4968-8023-8F209AF884C2",
+    "patron" : "Nombres de variables que dificultan la lectura",
+    "primera" : "2026-12-29T12:07:17Z",
+    "refuerzo" : "Name each variable after what it contains (`llargada`, `amplada`, `radi`) and reread the names before submitting.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-12-29T12:07:17Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "`name`, `higth`, `withd` and `result` are declared in `main` outside the loop, but they are only used inside each iteration.",
+    "ejemplos" : [
+      "`name`, `higth`, `withd` and `result` are declared in `main` outside the loop, but they are only used inside each iteration."
+    ],
+    "id" : "AF58FD81-F2EC-48AD-913B-70ECA09C9301",
+    "patron" : "Variables declaradas en un ámbito más amplio del necesario",
+    "primera" : "2026-12-29T12:07:17Z",
+    "refuerzo" : "Declare each variable in the innermost block where it is used, inside the `while`\/`for` body.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-12-29T12:07:17Z",
+    "veces" : 1
   }
 ]

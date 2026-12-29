@@ -169,7 +169,7 @@
       ]
     },
     "E\/S con std::cin\/std::cout" : {
-      "dominio" : 6.678461382185054,
+      "dominio" : 6.678461382185053,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -281,7 +281,7 @@
       ]
     },
     "Funciones auxiliares" : {
-      "dominio" : 2.453190857248781,
+      "dominio" : 2.4531908572487806,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -385,13 +385,19 @@
       ]
     },
     "Iterations 1" : {
-      "dominio" : 4.838709677419355,
+      "dominio" : 6.419354838709389,
       "evaluaciones" : [
         {
           "evidencia" : "15\/31",
           "fecha" : "2026-12-29T10:58:12Z",
           "fuente" : "jutge-curso",
           "nota" : 4.838709677419355
+        },
+        {
+          "evidencia" : "Ejercicio · Iterations 1 · P39057: 8.0",
+          "fecha" : "2026-12-29T12:07:17Z",
+          "fuente" : "ejercicio",
+          "nota" : 8
         }
       ]
     },
@@ -500,7 +506,7 @@
       ]
     },
     "Recursividad" : {
-      "dominio" : 1.515547135107843,
+      "dominio" : 1.5155471351078424,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -593,7 +599,7 @@
       ]
     },
     "Tipos básicos" : {
-      "dominio" : 3.6016165507698936,
+      "dominio" : 3.6016165507698923,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -915,7 +921,7 @@
       ]
     },
     "std::string" : {
-      "dominio" : 1.007692221157213,
+      "dominio" : 1.0076922211572126,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
