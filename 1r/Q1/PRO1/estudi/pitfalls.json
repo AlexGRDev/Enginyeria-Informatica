@@ -1,289 +1,536 @@
 [
   {
-    "descripcion" : "Entrega main vacío, sin lectura ni salida.",
+    "descripcion" : "The search counts every place where the pattern appears inside the text, even in the middle of a longer word. The statement asks for whole words, so the count is too high. The accepted version checks the separators before and after the match.",
     "ejemplos" : [
-      "No sabe leer racionales con separador '\/' en una secuencia sin sentinela.",
-      "Falta cin >> c al final del bucle; se usa s++ en vez de leer, y la racha no se calcula.",
-      "El main no lee la entrada con cin; hardcodea los datos y lee fuera del array.",
-      "Ejercicio en blanco: no sabe abordar la lectura con centinela y contador de racha.",
-      "Ejercicio en blanco.",
-      "No suma un segundo ni propaga el acarreo entre segundos, minutos y horas. Tampoco formatea la salida con dos dígitos ni con salto de línea.",
-      "No recorre una secuencia sin sentinela leyendo hasta fin de entrada.",
-      "Pregunta en blanco."
+      "X50286: 7 failed attempts (WA x7)"
     ],
-    "id" : "9B332E4F-C8B2-439A-B5F0-B3A78367A0B8",
-    "patron" : "No sabe abordar E\/S con std::cin\/std::cout",
-    "primera" : "2026-10-25T20:40:13Z",
-    "racha" : 0,
-    "refuerzo" : "Practicar el esquema de lectura de secuencia sin sentinela y mantener el mínimo en curso.",
-    "tema" : "E\/S con std::cin\/std::cout",
-    "ultima" : "2026-11-19T09:11:53Z",
-    "veces" : 16
+    "id" : "A7DDC484-314E-49BB-B2EB-A10332EC2994",
+    "jutge" : {
+      "X50286" : 7
+    },
+    "patron" : "Counts substrings instead of whole words",
+    "primera" : "2026-10-07T15:51:20Z",
+    "refuerzo" : "When counting words, check that the match is delimited by a space or by the start or end of the text. Better still, read word by word with `cin >> word` and compare the whole string.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-10-07T16:16:17Z",
+    "veces" : 7
   },
   {
-    "descripcion" : "Sin intento de manipular dígitos de un entero con +,-,*,\/,%.",
+    "descripcion" : "It makes a single `getline` and processes just that line, but the input is a sequence of words that can span several lines. The count ignores the rest of the input.",
     "ejemplos" : [
-      "Ejercicio en blanco: no construye el valor del byte ni escribe char(valor).",
-      "Pregunta en blanco: conversión binario a decimal solo con aritmética de int.",
-      "Ejercicio en blanco.",
-      "Ejercicio de generación de números bicolor sin respuesta.",
-      "Ejercicio de capicúa con dígitos en blanco.",
-      "Extrae un único dígito con %10 y \/10 en vez de recorrer todos los dígitos con un bucle; solo cubre números de dos cifras.",
-      "No compara racionales con producto cruzado.",
-      "Ejercicio en blanco."
+      "X50286: 7 failed attempts (WA x7)"
     ],
-    "id" : "940E6304-9E04-488D-A50E-9FF07DEBAB17",
-    "patron" : "No sabe abordar Tipos básicos",
-    "primera" : "2026-10-25T20:40:13Z",
-    "racha" : 1,
-    "refuerzo" : "Practicar esquemas de recorrido de secuencias con comparación de elementos consecutivos.",
-    "superadas" : 1,
-    "tema" : "Tipos básicos",
-    "ultima" : "2026-10-29T11:38:27Z",
-    "veces" : 17
+    "id" : "0F2D9256-7CDC-4A38-BAF1-FFE2FFC56F76",
+    "jutge" : {
+      "X50286" : 7
+    },
+    "patron" : "Reads only the first line of input",
+    "primera" : "2026-10-07T15:51:20Z",
+    "refuerzo" : "Use the course's reading scheme `while (cin >> word)` until the end of the input, and test it with input that spans several lines.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-10-07T16:16:17Z",
+    "veces" : 7
   },
   {
-    "descripcion" : "Falta ';', identificador mal escrito, comillas tipográficas y condición sin cerrar.",
+    "descripcion" : "The code or output text from a previous problem is kept as is. In X71570 it computes the average instead of the difference. In P56559 an empty intersection prints \"[]\" instead of \"?\".",
     "ejemplos" : [
-      "Falta ';', identificador mal escrito, comillas tipográficas y condición sin cerrar."
+      "P56559: 4 failed attempts (WA x4)",
+      "X71570: 1 failed attempt (WA x1)"
     ],
-    "id" : "EBF1EB1F-8D20-4D54-A6D2-9035ECB36EAF",
-    "patron" : "Código que no compila por descuido de sintaxis",
-    "primera" : "2026-10-25T20:40:13Z",
-    "refuerzo" : "Compilar antes de entregar y escribir comillas rectas.",
-    "tema" : "Tipos básicos",
-    "ultima" : "2026-10-25T20:40:13Z",
-    "veces" : 1
-  },
-  {
-    "descripcion" : "No implementa la función pedida.",
-    "ejemplos" : [
-      "canvis no extrae dígitos; el bucle no modifica n y no termina.",
-      "No extrae dígitos con %10 y \/10 ni compara dígitos consecutivos; usa punteros sin sentido sobre n.",
-      "Pregunta en blanco: recorrido de dígitos contando cambios entre dígitos consecutivos.",
-      "No extrae una función `valor(char)` que traduzca cada carta a su valor numérico antes de comparar.",
-      "No recorre los dígitos con `%10` y `\/10` comparando el primero, el último y los intermedios.",
-      "Función is_sandwich sin escribir.",
-      "Ejercicio en blanco.",
-      "Pregunta en blanco."
-    ],
-    "id" : "FC1EE0B2-27F1-446F-9AB2-9E5D554AF4FD",
-    "patron" : "No sabe abordar Funciones auxiliares",
-    "primera" : "2026-10-25T20:40:13Z",
-    "racha" : 0,
-    "refuerzo" : "Recorrido de dígitos con %10 y \/10, aquí en base 256, separando en funciones.",
-    "tema" : "Funciones auxiliares",
-    "ultima" : "2026-11-19T09:11:53Z",
-    "veces" : 18
-  },
-  {
-    "descripcion" : "ft_draw_a no tiene @pre\/@post.",
-    "ejemplos" : [
-      "La función auxiliar no lleva @pre ni @post.",
-      "La función no tiene @pre\/@post propios; el comentario es del main y no coincide con el problema.",
-      "La @pre\/@post contiene el ejemplo de entrada y salida, no el contrato de la función.",
-      "La función pujades no lleva @pre ni @post.",
-      "No hay función ni especificación.",
-      "ft_ABC sin @pre ni @post.",
-      "No hay @pre\/@post sobre la función.",
-      "La función rev_hexa no tiene especificación @pre\/@post."
-    ],
-    "id" : "50F48229-0E9F-4EB8-B8BF-AA5E260EE795",
-    "patron" : "No documentar las funciones con especificación pre\/post",
-    "primera" : "2026-10-26T17:41:32Z",
-    "racha" : 0,
-    "refuerzo" : "Escribir @pre y @post sobre cada función antes de implementarla.",
-    "tema" : "Funciones auxiliares",
-    "ultima" : "2026-11-19T08:50:35Z",
-    "veces" : 10
-  },
-  {
-    "descripcion" : "Bucles de impresión de espacios y 'A' repetidos dentro de una sola función.",
-    "ejemplos" : [
-      "Bucles de impresión de espacios y 'A' repetidos dentro de una sola función."
-    ],
-    "id" : "FAF51989-5182-47D8-9264-403403C3E2D1",
-    "patron" : "No aplicar diseño descendente",
-    "primera" : "2026-10-26T17:41:32Z",
-    "refuerzo" : "Extraer una acción escriu(n, c) que escriba n veces un carácter.",
-    "tema" : "Funciones auxiliares",
-    "ultima" : "2026-10-26T17:41:32Z",
-    "veces" : 1
-  },
-  {
-    "descripcion" : "Array con los dígitos 9..0 en lugar de calcularlos con aritmética.",
-    "ejemplos" : [
-      "Array con los dígitos 9..0 en lugar de calcularlos con aritmética."
-    ],
-    "id" : "CDBA296E-D0A6-45EB-AA8B-B693C129EF69",
-    "patron" : "Guardar una secuencia en un vector cuando no hace falta",
-    "primera" : "2026-10-26T17:41:32Z",
-    "refuerzo" : "Calcular el dígito con 9 - (cont % 10) y llevar un solo contador.",
-    "tema" : "Tipos básicos",
-    "ultima" : "2026-10-26T17:41:32Z",
-    "veces" : 1
-  },
-  {
-    "descripcion" : "Función poker_hand sin implementar.",
-    "ejemplos" : [
-      "Función poker_hand sin implementar."
-    ],
-    "id" : "CE3862D0-0795-4FAB-908D-8EA36EC31D52",
-    "patron" : "No sabe abordar std::string",
-    "primera" : "2026-10-26T17:41:32Z",
-    "refuerzo" : "Comparar c1, c2, c3 entre sí y devolver el string según los casos.",
-    "tema" : "std::string",
-    "ultima" : "2026-10-26T17:41:32Z",
-    "veces" : 1
-  },
-  {
-    "descripcion" : "Usa std::string cuando el enunciado exige solo int con operaciones aritméticas.",
-    "ejemplos" : [
-      "Usa std::string cuando el enunciado exige solo int con operaciones aritméticas."
-    ],
-    "id" : "43BC58F3-0336-4EAC-99BC-95DD7ECE4223",
-    "patron" : "Incumplir restricción explícita del enunciado",
-    "primera" : "2026-10-26T20:37:15Z",
-    "refuerzo" : "Releer la sección Observació antes de elegir la representación; extraer dígitos con %10 y \/10.",
-    "tema" : "Tipos básicos",
-    "ultima" : "2026-10-26T20:37:15Z",
-    "veces" : 1
-  },
-  {
-    "descripcion" : "No escribe la función recursiva de diferencia de dígitos.",
-    "ejemplos" : [
-      "No escribe la función recursiva de diferencia de dígitos.",
-      "Pregunta en blanco.",
-      "Ejercicio en blanco: no plantea caso base ni paso recursivo sobre dígitos.",
-      "Pregunta en blanco: recursión sobre dígitos de dos números.",
-      "Pregunta en blanco."
-    ],
-    "id" : "4E7AC40B-6660-47FA-9721-2892B1D212D9",
-    "patron" : "No sabe abordar Recursividad",
-    "primera" : "2026-10-26T20:37:15Z",
-    "racha" : 0,
-    "refuerzo" : "Practicar recursión sobre dígitos con caso base x==0 and y==0 y paso x\/10, y\/10.",
-    "tema" : "Recursividad",
-    "ultima" : "2026-11-19T09:11:53Z",
+    "id" : "05B77303-24F8-4B56-85B8-B83020C6EDC3",
+    "jutge" : {
+      "P56559" : 4,
+      "X71570" : 1
+    },
+    "patron" : "Reuses code from another problem without adapting it",
+    "primera" : "2026-09-11T07:58:08Z",
+    "refuerzo" : "Before submitting, reread the statement and check that the operation and the exact output text match this problem, not the one you copied from.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-14T06:40:55Z",
     "veces" : 5
   },
   {
-    "descripcion" : "Usa ft_strchr(\"a\", c) != NULL para comparar con un único carácter, en lugar de c == 'a'.",
+    "descripcion" : "The program reads a single input case with one `cin` and then ends, so it only answers the first case. The accepted version wraps the read in `while (cin >> ...)` and resets the variables for each case.",
     "ejemplos" : [
-      "Usa ft_strchr(\"a\", c) != NULL para comparar con un único carácter, en lugar de c == 'a'."
+      "P79817: 1 failed attempt (WA x1)",
+      "X46364: 3 failed attempts (WA x2, PE x1)"
     ],
-    "id" : "AAAE4C57-0AD5-4342-877A-B226139FC091",
-    "patron" : "Código redundante o innecesariamente complicado",
-    "primera" : "2026-10-27T10:19:56Z",
-    "refuerzo" : "Comparar caracteres sueltos directamente con == y no crear helpers para condiciones triviales.",
-    "tema" : "Cadenas estilo C (char*)",
-    "ultima" : "2026-10-27T10:19:56Z",
-    "veces" : 1
-  },
-  {
-    "descripcion" : "`if (c1 > c2) return true; return false;` en vez de `return c1 > c2;`.",
-    "ejemplos" : [
-      "`if (c1 > c2) return true; return false;` en vez de `return c1 > c2;`.",
-      "Tres `if` independientes para casos mutuamente excluyentes en vez de una cadena `if \/ else if`.",
-      "`if (!mod)` con ramas idénticas que escriben lo mismo."
-    ],
-    "id" : "4F54407A-15EF-45A7-949F-6ABAAD9FD2D8",
-    "patron" : "Código redundante o innecesariamente complicado",
-    "primera" : "2026-10-28T08:32:09Z",
-    "racha" : 0,
-    "refuerzo" : "Antes de añadir un condicional, comprobar que las ramas hacen cosas distintas. Si no, escribir directamente la salida.",
-    "tema" : "Tipos básicos",
-    "ultima" : "2026-12-25T08:39:33Z",
-    "veces" : 3
-  },
-  {
-    "descripcion" : "Aritmética de punteros sobre `&esquerra`, fuera de cualquier array (comportamiento indefinido).",
-    "ejemplos" : [
-      "Aritmética de punteros sobre `&esquerra`, fuera de cualquier array (comportamiento indefinido).",
-      "Se crean punteros a los parámetros char solo para desreferenciarlos, sin ningún motivo.",
-      "malloc y doble puntero para 3 enteros y 3 chars, en vez de variables simples o vector, contra el estilo del curso."
-    ],
-    "id" : "68E2FE23-962D-4531-BD00-9110C3EFB75C",
-    "patron" : "Uso incorrecto de punteros sobre variables escalares",
-    "primera" : "2026-10-28T08:32:09Z",
-    "racha" : 0,
-    "refuerzo" : "Usar variables enteras\/char o vector con índices; reservar memoria dinámica solo cuando el enunciado lo pida.",
-    "tema" : "Punteros y aritmética de punteros",
-    "ultima" : "2026-10-28T19:43:44Z",
-    "veces" : 3
-  },
-  {
-    "descripcion" : "Parser genérico con estado static para un formato fijo de 5 caracteres.",
-    "ejemplos" : [
-      "Parser genérico con estado static para un formato fijo de 5 caracteres.",
-      "Cálculos como c - '+' + 62 y parche final if (c == 47) que provoca un bug.",
-      "Reimplements strlen with pointers to count digits, instead of counting digits of an int with a while loop using n\/10."
-    ],
-    "id" : "42D01F56-D815-441E-B0DE-8DB98654B113",
-    "patron" : "Código redundante o innecesariamente complicado",
-    "primera" : "2026-10-28T11:11:03Z",
-    "racha" : 0,
-    "refuerzo" : "Practise the digit-counting loop with %10 and \/10 on an int, in a small function with a clear pre\/post.",
-    "tema" : "Funciones auxiliares",
-    "ultima" : "2026-12-26T17:30:48Z",
-    "veces" : 3
-  },
-  {
-    "descripcion" : "while (std::cin.get(c)) carácter a carácter hasta EOF, sin estructura por caso.",
-    "ejemplos" : [
-      "while (std::cin.get(c)) carácter a carácter hasta EOF, sin estructura por caso.",
-      "Usa while (std::cin >> h >> m >> s) cuando el enunciado da una única hora.",
-      "Uso de `while (cin >> ...)` para leer un único caso cuyo número de datos es fijo y conocido.",
-      "Uso de `while (std::cin >> n)` cuando el enunciado da un único dato de entrada."
-    ],
-    "id" : "22E2E27D-4584-4D7D-A6E8-5A88798DB6DA",
-    "patron" : "Esquemas de lectura no recomendados",
-    "primera" : "2026-10-28T11:11:03Z",
-    "racha" : 0,
-    "refuerzo" : "Leer una sola vez `std::cin >> n` y resolver el caso sin bucle de lectura.",
-    "tema" : "E\/S con std::cin\/std::cout",
-    "ultima" : "2026-12-25T08:26:03Z",
+    "id" : "EDA54CF8-A5DD-4AAF-B258-E7FD764C5C13",
+    "jutge" : {
+      "P79817" : 1,
+      "X46364" : 3
+    },
+    "patron" : "Reads only one case instead of looping to EOF",
+    "primera" : "2026-10-25T12:01:51Z",
+    "refuerzo" : "When the statement says there are several or an arbitrary number of cases, write the `while (cin >> ...)` read first. Then check that every per-case variable is reset inside the loop.",
+    "tema" : "Iterations 2",
+    "ultima" : "2026-12-09T16:01:33Z",
     "veces" : 4
   },
   {
-    "descripcion" : "Se reordenan los tres números dentro del bucle de salida, una vez por letra.",
+    "descripcion" : "En el primer envío usa otro nombre (`pocker_Hand`), devuelve `void` en lugar de `string`, imprime en vez de devolver y recibe punteros. Además compara con cartas concretas en lugar de comparar los tres parámetros entre sí, y deja un `main` que no se usa. No aparece `poker_hand` con la firma pedida, así que no compila ni enlaza.",
     "ejemplos" : [
-      "Se reordenan los tres números dentro del bucle de salida, una vez por letra."
+      "V43542: 4 failed attempts (CE x3, WA x1)"
     ],
-    "id" : "2182732D-3C47-4290-8593-DF2714FF8A36",
-    "patron" : "Código redundante o innecesariamente complicado",
-    "primera" : "2026-10-28T19:43:44Z",
-    "refuerzo" : "Ordenar una sola vez antes del bucle de escritura, o separar ordenar y escribir en funciones distintas.",
-    "tema" : "E\/S con std::cin\/std::cout",
-    "ultima" : "2026-10-28T19:43:44Z",
-    "veces" : 1
+    "id" : "7D0923ED-D4C6-48D4-8101-348AB17CD640",
+    "jutge" : {
+      "V43542" : 4
+    },
+    "patron" : "Ignora la cabecera exacta de la función pedida",
+    "primera" : "2026-10-11T08:00:16Z",
+    "refuerzo" : "Copia la cabecera del enunciado tal cual (nombre, tipos de parámetros y de retorno) y comprueba que la función devuelve el valor en lugar de imprimirlo.",
+    "tema" : "Functions",
+    "ultima" : "2026-10-28T08:47:53Z",
+    "veces" : 4
   },
   {
-    "descripcion" : "Usa while con contador en lugar de for cuando la iteración depende de un contador conocido.",
+    "descripcion" : "Escribe `“Trio d'Asos!”` con comillas curvas, probablemente copiadas de un editor de texto. El compilador no las reconoce como delimitadores y falla con errores de carácter extendido y de `'` sin cerrar.",
     "ejemplos" : [
-      "Usa while con contador en lugar de for cuando la iteración depende de un contador conocido."
+      "V43542: 4 failed attempts (CE x3, WA x1)"
     ],
-    "id" : "F6ED692E-A4BF-446D-B8D6-8095A5E63D81",
-    "patron" : "for en lugar de while cuando la iteración depende de una condición",
-    "primera" : "2026-11-19T09:11:53Z",
-    "refuerzo" : "Usar for (int i = 1; i < n; ++i) para recorrer n elementos conocidos.",
-    "tema" : "Tipos básicos",
-    "ultima" : "2026-11-19T09:11:53Z",
-    "veces" : 1
+    "id" : "70AEAF85-3C67-4079-AF48-25D6CDE59540",
+    "jutge" : {
+      "V43542" : 4
+    },
+    "patron" : "Comillas tipográficas en los literales de cadena",
+    "primera" : "2026-10-11T08:00:16Z",
+    "refuerzo" : "Escribe o revisa las cadenas con comillas rectas `\"` en el editor de código y busca caracteres raros antes de enviar.",
+    "tema" : "Functions",
+    "ultima" : "2026-10-28T08:47:53Z",
+    "veces" : 4
   },
   {
-    "descripcion" : "Declara curr, i y demás variables en el ámbito de main en lugar de dentro del bucle.",
+    "descripcion" : "Only two integers are read (into one-int buffers) when the input has four (a1, b1, a2, b2). The intervals are wrong from the start.",
     "ejemplos" : [
-      "Declara curr, i y demás variables en el ámbito de main en lugar de dentro del bucle.",
-      "len is declared at the top of main and assigned later, instead of being initialised where it is computed."
+      "P51126: 3 failed attempts (WA x3)",
+      "P70955: 1 failed attempt (WA x1)"
     ],
-    "id" : "BC021EA6-D786-4CE5-9E11-934C8B2D3D98",
-    "patron" : "Variables declaradas en un ámbito más amplio del necesario",
-    "primera" : "2026-11-19T09:11:53Z",
-    "racha" : 0,
-    "refuerzo" : "Declare each variable at the point of first use, initialised.",
-    "tema" : "Tipos básicos",
-    "ultima" : "2026-12-26T17:30:48Z",
+    "id" : "40957AE6-6704-4222-B73B-85BC36CA1167",
+    "jutge" : {
+      "P51126" : 3,
+      "P70955" : 1
+    },
+    "patron" : "Reads fewer values than the input provides",
+    "primera" : "2026-09-14T06:05:35Z",
+    "refuerzo" : "Count the values in the Entrada section and check that your cin reads exactly that many into variables with enough room.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-21T09:32:35Z",
+    "veces" : 4
+  },
+  {
+    "descripcion" : "The disjoint-interval branch returns without printing, or the final else that prints \"?\" is removed. Overlapping intervals that are not nested then produce no output.",
+    "ejemplos" : [
+      "P56559: 4 failed attempts (WA x4)"
+    ],
+    "id" : "04BD2C8C-23C5-43B8-95AB-7D47E8C3D470",
+    "jutge" : {
+      "P56559" : 4
+    },
+    "patron" : "Some case prints nothing in the output",
+    "primera" : "2026-09-14T06:38:06Z",
+    "refuerzo" : "Check that every possible case ends in one output line, with a final else for 'anything else', and test with disjoint and partially overlapping intervals.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-14T06:40:55Z",
+    "veces" : 4
+  },
+  {
+    "descripcion" : "Usa `c -= 'a' + 26`, `c -= '0' + 52` o `c -= '+' + 62`, que restan el desplazamiento en vez de restar la base y sumar el desplazamiento. El resultado queda negativo o fuera de rango, y en el caso de `+` y `\/` además se aplican dos restas seguidas.",
+    "ejemplos" : [
+      "Z32581: 3 failed attempts (WA x3)"
+    ],
+    "id" : "7C49A89F-A157-4E5F-9332-85926BA25AA8",
+    "jutge" : {
+      "Z32581" : 3
+    },
+    "patron" : "Resta mal el desplazamiento al convertir caracteres",
+    "primera" : "2026-10-29T10:25:22Z",
+    "refuerzo" : "Escribe cada conversión como `c - base + desplazamiento` y prueba a mano un carácter de cada rango, por ejemplo 'a' debe dar 26, '0' debe dar 52 y '+' debe dar 62.",
+    "tema" : "Functions",
+    "ultima" : "2026-10-29T10:52:24Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "Escribe `c < 'Z'` en lugar de `c <= 'z'` para las minúsculas, así que ninguna minúscula entra en la rama. También comprueba `'-'` en lugar de `'\/'` (y en el primer envío usa `'-'` dentro de la rama de `\/`), de modo que el símbolo 63 se trata mal.",
+    "ejemplos" : [
+      "Z32581: 3 failed attempts (WA x3)"
+    ],
+    "id" : "1508942A-FD50-451B-A950-AA4B5F0694BD",
+    "jutge" : {
+      "Z32581" : 3
+    },
+    "patron" : "Límites o símbolos erróneos en condiciones de caracteres",
+    "primera" : "2026-10-29T10:25:22Z",
+    "refuerzo" : "Recorre los extremos de cada rango ('A', 'Z', 'a', 'z', '0', '9', '+', '\/') y comprueba que cada uno cae en la rama correcta.",
+    "tema" : "Functions",
+    "ultima" : "2026-10-29T10:52:24Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "Sobrescribe `c` con el valor convertido y después hace `if (c == 47) c = 63`, pensando en el carácter '\/'. Como 47 también es el valor de la letra 'v' ya convertida, 'v' devuelve 63 en vez de 47.",
+    "ejemplos" : [
+      "Z32581: 3 failed attempts (WA x3)"
+    ],
+    "id" : "02E26411-4ECA-4048-B09F-49A4308A2633",
+    "jutge" : {
+      "Z32581" : 3
+    },
+    "patron" : "Reutiliza la variable de entrada como resultado",
+    "primera" : "2026-10-29T10:25:22Z",
+    "refuerzo" : "Guarda el resultado en una variable aparte y trata cada carácter de entrada en su propia rama, sin volver a comprobar `c` después de convertirlo.",
+    "tema" : "Functions",
+    "ultima" : "2026-10-29T10:52:24Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "The code takes only one or two digits with `% 10` and `\/ 10`. In the loop version it reads a new `nbr` from `cin` instead of doing `nbr \/= 10`. It never walks through all the digits of the number.",
+    "ejemplos" : [
+      "P50327: 3 failed attempts (WA x3)"
+    ],
+    "id" : "4EA571F2-8A04-4B08-8602-BA0687834D74",
+    "jutge" : {
+      "P50327" : 3
+    },
+    "patron" : "Digit loop does not divide the number each iteration",
+    "primera" : "2026-10-29T09:18:49Z",
+    "refuerzo" : "Write the extraction loop as `while (n > 0) { d = n % 10; ...; n \/= 10; }` and trace it by hand on a number with 3 or more digits.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-10-29T09:30:23Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "The left indentation of each row uses `mid - 1 - i`, but the figure's total height is `4 * mid`. The right-aligned shape comes out shifted, which gives a WA or PE. The accepted version indents with `h - 1 - r`.",
+    "ejemplos" : [
+      "X46364: 3 failed attempts (WA x2, PE x1)"
+    ],
+    "id" : "202B4933-AD80-454A-B1C9-0FEB0A5E8076",
+    "jutge" : {
+      "X46364" : 3
+    },
+    "patron" : "Miscalculates leading spaces when drawing figure rows",
+    "primera" : "2026-10-25T12:01:51Z",
+    "refuerzo" : "Draw the output for n=1, 2 and 3 on paper. For each row, write down the number of spaces, the number of `A`s and the number of inner spaces before coding the loops.",
+    "tema" : "Iterations 2",
+    "ultima" : "2026-10-26T17:23:38Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "malloc(sizeof(int)) is used to store two ints (the result array, or the input arrays). This writes out of bounds and gives undefined behavior. The accepted version only changed the size to sizeof(int) * 2.",
+    "ejemplos" : [
+      "P51126: 3 failed attempts (WA x3)"
+    ],
+    "id" : "C6EB6625-05A4-4C7E-BFDD-CCC42A16827E",
+    "jutge" : {
+      "P51126" : 3
+    },
+    "patron" : "Allocates too little memory for several elements",
+    "primera" : "2026-09-14T06:05:35Z",
+    "refuerzo" : "When reserving an array, multiply sizeof by the number of elements you will store. Better, use local int variables when no dynamic memory is needed.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-14T06:21:30Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "In ft_strchr, ptrs++ moves the pointer to the pointer instead of advancing the string (*ptrs)++. After the first character it reads garbage memory, which gives a wrong answer or a failing run.",
+    "ejemplos" : [
+      "P42042: 3 failed attempts (WA x2, EE x1)"
+    ],
+    "id" : "40B6F8F9-E421-4B57-A24D-71EC7D7F82D3",
+    "jutge" : {
+      "P42042" : 3
+    },
+    "patron" : "Advances the wrong pointer when scanning a string",
+    "primera" : "2026-09-11T12:26:11Z",
+    "refuerzo" : "Scan the string with a single index or pointer (s[i] or s++) and trace by hand a letter that is not the first one in the string.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-11T12:40:23Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "The vowel set is \"aeiou\" without \"AEIOU\", so uppercase vowels are classified as consonants.",
+    "ejemplos" : [
+      "P42042: 3 failed attempts (WA x2, EE x1)"
+    ],
+    "id" : "340E5FF9-2A87-457C-85BA-F7A20561F2DE",
+    "jutge" : {
+      "P42042" : 3
+    },
+    "patron" : "Forgets uppercase letters in a letter classification",
+    "primera" : "2026-09-11T12:26:11Z",
+    "refuerzo" : "List the cases with uppercase and lowercase for every category in the statement and test a capital vowel such as 'A'.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-11T12:40:23Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "The program takes the numbers from main's arguments (std::stoi(av[1])), but the Jutge gives the data on standard input. It returns 1 without reading anything.",
+    "ejemplos" : [
+      "P99182: 3 failed attempts (WA x3)"
+    ],
+    "id" : "FE053D8C-57A8-4B20-A2C3-4F7448D0694D",
+    "jutge" : {
+      "P99182" : 3
+    },
+    "patron" : "Reads input from argv instead of cin",
+    "primera" : "2026-09-10T16:32:27Z",
+    "refuerzo" : "Always read from std::cin in Jutge problems and declare main without arguments.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-10T16:35:09Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "The average of two ints is computed and stored as int, so (a+b)\/2 truncates and the .5 is lost. It only passes with float.",
+    "ejemplos" : [
+      "P99182: 3 failed attempts (WA x3)"
+    ],
+    "id" : "FB447698-3639-420F-8B2C-EF380A9CFEFE",
+    "jutge" : {
+      "P99182" : 3
+    },
+    "patron" : "Uses integer division when the result is real",
+    "primera" : "2026-09-10T16:32:27Z",
+    "refuerzo" : "When a result can have decimals, use float\/double for the operands or the return type, and test with an odd sum such as 1 and 2.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-10T16:35:09Z",
+    "veces" : 3
+  },
+  {
+    "descripcion" : "Every row starts with the initial color `c` and writes the same `cN` or `cB` pattern. Rows don't alternate, so the board comes out as vertical stripes instead of a checkerboard.",
+    "ejemplos" : [
+      "Y40576: 2 failed attempts (WA x2)"
+    ],
+    "id" : "C5F9FB4C-B2F0-4691-AE78-C42456B97784",
+    "jutge" : {
+      "Y40576" : 2
+    },
+    "patron" : "Repeats the same row instead of alternating colors",
+    "primera" : "2026-10-29T18:32:01Z",
+    "refuerzo" : "Make the color of cell (i,j) depend on the parity of `i + j`, or flip the starting color after each row. Check a 2x2 board by hand.",
+    "tema" : "Iterations 2",
+    "ultima" : "2026-10-29T18:39:46Z",
     "veces" : 2
+  },
+  {
+    "descripcion" : "The odd-size message is not exactly the one in the statement. One attempt has an extra space before the newline, and the other writes a fixed `5` instead of printing the value of `n`.",
+    "ejemplos" : [
+      "Y40576: 2 failed attempts (WA x2)"
+    ],
+    "id" : "2CDFCFF3-1921-46FF-BB52-9BDDA8E29A16",
+    "jutge" : {
+      "Y40576" : 2
+    },
+    "patron" : "Error message text differs from the required output",
+    "primera" : "2026-10-29T18:32:01Z",
+    "refuerzo" : "Copy the message literally from the statement and print the variable `n` in it. Don't add extra spaces or fixed values.",
+    "tema" : "Iterations 2",
+    "ultima" : "2026-10-29T18:39:46Z",
+    "veces" : 2
+  },
+  {
+    "descripcion" : "The rollover from seconds to minutes to hours is not done correctly. One attempt walks the pointer from the wrong end and compares the wrong values. The other divides the fields instead of carrying, and it prints no zero padding or newline.",
+    "ejemplos" : [
+      "P34279: 2 failed attempts (WA x2)"
+    ],
+    "id" : "2CD1FF0D-5B25-44AF-B3BD-2F91A628F6E5",
+    "jutge" : {
+      "P34279" : 2
+    },
+    "patron" : "Wrong carry logic when incrementing time fields",
+    "primera" : "2026-09-23T14:08:18Z",
+    "refuerzo" : "Write the carry as explicit steps (s+1; if s==60 then s=0 and m++; and so on up to h==24) and test 23:59:59, 00:00:59 and 12:59:59.",
+    "tema" : "Introduction",
+    "ultima" : "2026-10-29T08:50:48Z",
+    "veces" : 2
+  },
+  {
+    "descripcion" : "Guarda la secuencia en un array de 17 chars, aunque el enunciado dice que no tiene longitud máxima y que hay que tratarla carácter a carácter. Las secuencias más largas desbordan el buffer y dan una salida incorrecta. Agrandar el array a 256 lo hizo pasar, pero sigue siendo un límite arbitrario.",
+    "ejemplos" : [
+      "V43042: 2 failed attempts (WA x2)"
+    ],
+    "id" : "67DF165E-FC8F-496B-B4B2-9E8E6B075DFB",
+    "jutge" : {
+      "V43042" : 2
+    },
+    "patron" : "Buffer de tamaño fijo para entrada sin longitud máxima",
+    "primera" : "2026-10-11T10:22:20Z",
+    "refuerzo" : "Si el enunciado no da una longitud máxima, no guardes la entrada en un array. Lee con `cin >> c` o `cin.get`, y lleva solo el carácter anterior y un contador de repeticiones consecutivas.",
+    "tema" : "Sequence extension",
+    "ultima" : "2026-10-11T10:22:23Z",
+    "veces" : 2
+  },
+  {
+    "descripcion" : "The code uses `M_PI` without `#include <cmath>`, so it fails to compile with an undeclared identifier. The only change in the accepted version is adding the include.",
+    "ejemplos" : [
+      "P39057: 2 failed attempts (CE x2)"
+    ],
+    "id" : "C82B7289-75BD-4FB1-AF37-C476CD94D52D",
+    "jutge" : {
+      "P39057" : 2
+    },
+    "patron" : "Uses a library symbol without including its header",
+    "primera" : "2026-10-08T06:30:58Z",
+    "refuerzo" : "For each library function or constant you use (`M_PI`, `sqrt`, `setprecision`), check that its header is included before sending.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-10-08T06:32:35Z",
+    "veces" : 2
+  },
+  {
+    "descripcion" : "The harmonic sum is accumulated in a `float`. Rounding errors build up, and the 4-decimal rounding comes out wrong for some inputs. The same code with `double` was accepted.",
+    "ejemplos" : [
+      "P59539: 2 failed attempts (WA x2)"
+    ],
+    "id" : "1CDAE19C-38D7-46F0-AB5F-1AFE463FF6DF",
+    "jutge" : {
+      "P59539" : 2
+    },
+    "patron" : "Uses float where double precision is needed",
+    "primera" : "2026-09-30T10:55:39Z",
+    "refuerzo" : "Use `double` by default for real-number accumulations and rounding to fixed decimals. Only use `float` if the statement asks for it.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-09-30T10:58:17Z",
+    "veces" : 2
+  },
+  {
+    "descripcion" : "It prints valores[letter-'A'] directly, as if the numbers came in the order A<B<C. The statement says they come in any order, so the three values must be sorted before choosing which to print. The other attempt is an empty main that prints nothing.",
+    "ejemplos" : [
+      "P57315: 2 failed attempts (WA x2)"
+    ],
+    "id" : "53606872-0049-4248-9C0D-36DFD3B0687A",
+    "jutge" : {
+      "P57315" : 2
+    },
+    "patron" : "Assumes input values arrive already sorted",
+    "primera" : "2026-09-29T05:18:38Z",
+    "refuerzo" : "Before using the input as ordered, reread whether the statement guarantees an order, and if not, sort or compare the values first.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-29T05:19:24Z",
+    "veces" : 2
+  },
+  {
+    "descripcion" : "The `cout` of the result is placed after the `while` that reads the cases, so only the last case is printed. If there is no input, the variable is also uninitialized.",
+    "ejemplos" : [
+      "X08783: 1 failed attempt (WA x1)"
+    ],
+    "id" : "2C6FBDE4-5073-4D51-91DB-92D187422730",
+    "jutge" : {
+      "X08783" : 1
+    },
+    "patron" : "Prints the result outside the case loop",
+    "primera" : "2026-12-11T10:50:30Z",
+    "refuerzo" : "Test with an input of 3 cases and check that the output has 3 lines. Put the output inside the loop body, right after computing each case.",
+    "tema" : "Iterations 2",
+    "ultima" : "2026-12-11T10:50:30Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "The statement asks for hex digits 10 to 15 as the uppercase letters 'A' to 'F'. The code prints lowercase 'a' to 'f', so the output differs and gets PE.",
+    "ejemplos" : [
+      "P60816: 1 failed attempt (PE x1)"
+    ],
+    "id" : "AC69CB4B-A015-4918-9432-3E800FEA40D3",
+    "jutge" : {
+      "P60816" : 1
+    },
+    "patron" : "Output ignores the format fixed by the statement",
+    "primera" : "2026-11-19T08:24:55Z",
+    "refuerzo" : "Before sending, reread the Output section and compare each literal detail (case, separators, decimals) with the sample output.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-11-19T08:24:55Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "It uses sum % 9 == 0 or 1 to pick the winner. The rule is that a sum is valid if it is >= 9, and the winner is the valid sum closest to 9 (the smallest). The code never compares the two sums and never handles ties or the case where neither is valid.",
+    "ejemplos" : [
+      "X63477: 1 failed attempt (WA x1)"
+    ],
+    "id" : "DEB0BE84-3921-469A-BF61-E81A48090F88",
+    "jutge" : {
+      "X63477" : 1
+    },
+    "patron" : "Invents a condition that ignores the statement's rule",
+    "primera" : "2026-10-29T18:02:38Z",
+    "refuerzo" : "Turn the rule into an explicit table of cases (both valid, one valid, neither valid, tie) and check each case with an example.",
+    "tema" : "Introduction",
+    "ultima" : "2026-10-29T18:02:38Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "The code reads a single rational, simplifies it and prints it. It never loops over the rest of the sequence, which has no sentinel and so must be read until EOF. It also never compares fractions to find the minimum, so it fails whenever the sequence has more than one element.",
+    "ejemplos" : [
+      "X28296: 1 failed attempt (WA x1)"
+    ],
+    "id" : "F7BA68BE-D334-4E90-887C-C9A114FA4626",
+    "jutge" : {
+      "X28296" : 1
+    },
+    "patron" : "Lee solo un elemento de la secuencia",
+    "primera" : "2026-10-29T11:05:08Z",
+    "refuerzo" : "Before submitting, test a sequence with 2 or 3 elements. Use a `while (cin >> a >> c >> b)` loop that keeps the current minimum and updates it on every iteration.",
+    "tema" : "Data structures (Tuples)",
+    "ultima" : "2026-10-29T11:05:08Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "The condition 2*a == (b+c)\/2 doubles one side and halves the other, so it does not test a == (b+c)\/2, and the integer division also truncates. It also prints an extra newline after the answer.",
+    "ejemplos" : [
+      "X81984: 1 failed attempt (WA x1)"
+    ],
+    "id" : "62D8E4EB-0B78-4521-86C3-DD14526E5963",
+    "jutge" : {
+      "X81984" : 1
+    },
+    "patron" : "Wrong formula in the average equality condition",
+    "primera" : "2026-10-28T10:23:25Z",
+    "refuerzo" : "Rewrite the condition without division (2*a == b+c) and test it on simple examples such as 1 2 3 and 1 2 4.",
+    "tema" : "Introduction",
+    "ultima" : "2026-10-28T10:23:25Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "The number is read into a `char[6]`, which overflows or truncates when it has more digits. The same code with a 256-char buffer was accepted.",
+    "ejemplos" : [
+      "P55622: 1 failed attempt (WA x1)"
+    ],
+    "id" : "EE69DD73-577C-49AB-9828-CAB38546334D",
+    "jutge" : {
+      "P55622" : 1
+    },
+    "patron" : "Input buffer too small for possible inputs",
+    "primera" : "2026-10-06T15:44:55Z",
+    "refuerzo" : "Size buffers for the largest possible input, not for the sample. Prefer reading into a `string` or a number when the length is unknown.",
+    "tema" : "Iterations 1",
+    "ultima" : "2026-10-06T15:44:55Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "The values are right, but the output line is written as \"=, [..]\" and the expected text has a space before the comma (\"= , [..]\"). The same code passed once the exact spacing matched the judge's output.",
+    "ejemplos" : [
+      "P89265: 1 failed attempt (WA x1)"
+    ],
+    "id" : "034A7F31-336D-426D-BF08-E2C04B036C1C",
+    "jutge" : {
+      "P89265" : 1
+    },
+    "patron" : "Output separators differ from the expected format",
+    "primera" : "2026-09-14T06:54:46Z",
+    "refuerzo" : "Compare your output character by character with the sample output, spaces included, before submitting.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-14T06:54:46Z",
+    "veces" : 1
+  },
+  {
+    "descripcion" : "std::pow is used without #include <cmath>, so the code does not compile. The rest of the code was already correct.",
+    "ejemplos" : [
+      "P66529: 1 failed attempt (CE x1)"
+    ],
+    "id" : "045652B6-B5C9-4B9A-9B34-3EEE5B8958FA",
+    "jutge" : {
+      "P66529" : 1
+    },
+    "patron" : "Uses a library function without including its header",
+    "primera" : "2026-09-13T09:57:07Z",
+    "refuerzo" : "For each library function you use (pow, sqrt, abs...), check that its header is included before submitting.",
+    "tema" : "Introduction",
+    "ultima" : "2026-09-13T09:57:07Z",
+    "veces" : 1
   }
 ]
