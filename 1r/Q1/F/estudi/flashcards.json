@@ -218,5 +218,82 @@
     "repeticiones" : 0,
     "respuesta" : "**10000 Hz**",
     "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "4D5E6965-6382-4BF8-9B09-D59A26C693C0",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-29",
+    "pregunta" : "Peak to peak spans **5 divisions** at **1 V\/div**. Vpp and amplitude?",
+    "proxima" : "2026-12-29T12:15:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "Vpp = **5 V**; amplitud = **2.5 V**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "57634C22-407A-4383-A62B-ACF9C7CF2BAB",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-29",
+    "pregunta" : "Series resistors: **70 Ω**, **80 Ω** and **50 Ω**. Total?",
+    "proxima" : "2026-12-29T12:15:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**200 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "C914A610-C5DF-4E0D-943D-888178D4132B",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-29",
+    "pregunta" : "Voltage divider: Vin = **4 V**, R1 = **10 kΩ** (top), R2 = **30 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-29T12:15:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**3 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "B8AFB13D-2593-4EED-9BA7-ABC39B7ABCB5",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-29",
+    "pregunta" : "R = **120 Ω**, I = **4 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-29T12:15:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.48 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "5C8E55E2-3F07-4A51-9B79-B2877E048DC1",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-29",
+    "pregunta" : "R = **30 Ω**, I = **7 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-29T12:15:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.21 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "670EA74D-216D-4F07-A0C1-4C0845C00A15",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-29",
+    "pregunta" : "**36 V** across **200 Ω**. Current? Power?",
+    "proxima" : "2026-12-29T12:15:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**180 mA**; **6.48 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "E153767C-0563-46F5-99E4-E1DF525A0C66",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-29",
+    "pregunta" : "**33 V** across **200 Ω**. Current? Power?",
+    "proxima" : "2026-12-29T12:15:20Z",
+    "repeticiones" : 0,
+    "respuesta" : "**165 mA**; **5.445 W**",
+    "tema" : "Ohm"
   }
 ]
