@@ -81,7 +81,7 @@
   ],
   "temas" : {
     "Cadenas estilo C (char*)" : {
-      "dominio" : 2.0450230003534764,
+      "dominio" : 2.0450230003534773,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -157,8 +157,19 @@
         }
       ]
     },
+    "Data structures (Tuples)" : {
+      "dominio" : 0,
+      "evaluaciones" : [
+        {
+          "evidencia" : "0\/22",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0
+        }
+      ]
+    },
     "E\/S con std::cin\/std::cout" : {
-      "dominio" : 6.678461382185055,
+      "dominio" : 6.678461382185054,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -258,8 +269,19 @@
         }
       ]
     },
+    "First contact" : {
+      "dominio" : 5,
+      "evaluaciones" : [
+        {
+          "evidencia" : "1\/2",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 5
+        }
+      ]
+    },
     "Funciones auxiliares" : {
-      "dominio" : 2.4531908572487806,
+      "dominio" : 2.453190857248781,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -326,6 +348,72 @@
           "fecha" : "2026-10-28T11:11:03Z",
           "fuente" : "jutge",
           "nota" : 3
+        }
+      ]
+    },
+    "Functions" : {
+      "dominio" : 0.6666666666666666,
+      "evaluaciones" : [
+        {
+          "evidencia" : "2\/30",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0.6666666666666666
+        }
+      ]
+    },
+    "Fundamental Algorithms & Advanced Exercises" : {
+      "dominio" : 0,
+      "evaluaciones" : [
+        {
+          "evidencia" : "0\/21",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0
+        }
+      ]
+    },
+    "Introduction" : {
+      "dominio" : 8.695652173913043,
+      "evaluaciones" : [
+        {
+          "evidencia" : "20\/23",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 8.695652173913043
+        }
+      ]
+    },
+    "Iterations 1" : {
+      "dominio" : 4.838709677419355,
+      "evaluaciones" : [
+        {
+          "evidencia" : "15\/31",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 4.838709677419355
+        }
+      ]
+    },
+    "Iterations 2" : {
+      "dominio" : 1.875,
+      "evaluaciones" : [
+        {
+          "evidencia" : "6\/32",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 1.875
+        }
+      ]
+    },
+    "Multidimensional Vectors" : {
+      "dominio" : 0,
+      "evaluaciones" : [
+        {
+          "evidencia" : "0\/17",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0
         }
       ]
     },
@@ -400,8 +488,19 @@
         }
       ]
     },
+    "Recursion" : {
+      "dominio" : 0.47619047619047616,
+      "evaluaciones" : [
+        {
+          "evidencia" : "1\/21",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0.47619047619047616
+        }
+      ]
+    },
     "Recursividad" : {
-      "dominio" : 1.5155471351078424,
+      "dominio" : 1.515547135107843,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -471,8 +570,30 @@
         }
       ]
     },
+    "Sequence basics" : {
+      "dominio" : 0,
+      "evaluaciones" : [
+        {
+          "evidencia" : "0\/18",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0
+        }
+      ]
+    },
+    "Sequence extension" : {
+      "dominio" : 0.43478260869565216,
+      "evaluaciones" : [
+        {
+          "evidencia" : "1\/23",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0.43478260869565216
+        }
+      ]
+    },
     "Tipos básicos" : {
-      "dominio" : 3.6016165472292623,
+      "dominio" : 3.6016165507698936,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
@@ -782,8 +903,19 @@
         }
       ]
     },
+    "Vectors" : {
+      "dominio" : 0,
+      "evaluaciones" : [
+        {
+          "evidencia" : "0\/28",
+          "fecha" : "2026-12-29T10:58:12Z",
+          "fuente" : "jutge-curso",
+          "nota" : 0
+        }
+      ]
+    },
     "std::string" : {
-      "dominio" : 1.0076922211572126,
+      "dominio" : 1.007692221157213,
       "evaluaciones" : [
         {
           "evidencia" : "Simulacro Jutge · 9 problemas: 0,0",
