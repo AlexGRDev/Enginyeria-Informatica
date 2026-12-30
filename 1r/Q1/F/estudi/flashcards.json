@@ -295,5 +295,71 @@
     "repeticiones" : 0,
     "respuesta" : "**165 mA**; **5.445 W**",
     "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "0FD7F3BF-4BC0-422A-8FD9-C73FB013E562",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-30",
+    "pregunta" : "Period **0.2 ms**. Frequency?",
+    "proxima" : "2026-12-30T05:46:40Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5000 Hz**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F0CE1330-F07C-4DED-8EA0-D5329D7CB4D0",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-30",
+    "pregunta" : "R = **100 Ω**, I = **5 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-30T05:46:40Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.5 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "AF92098F-4755-4550-8282-7EB46FF44A8D",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-30",
+    "pregunta" : "Frequency **200 Hz**. Period?",
+    "proxima" : "2026-12-30T05:46:40Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 ms**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "50780F89-AE57-4240-9107-5BB872A7A374",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-30",
+    "pregunta" : "R = **120 Ω**, I = **7 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-30T05:46:40Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.84 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "886EF372-6A3C-47A7-9DFB-74B3CCD4B54D",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-30",
+    "pregunta" : "Voltage divider: Vin = **4 V**, R1 = **2 kΩ** (top), R2 = **6 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-30T05:46:40Z",
+    "repeticiones" : 0,
+    "respuesta" : "**3 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "EBF845A9-E5E0-497C-ACBF-303B9155926A",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-30",
+    "pregunta" : "**12 Ω** in parallel with **4 Ω**. Equivalent resistance?",
+    "proxima" : "2026-12-30T05:46:40Z",
+    "repeticiones" : 0,
+    "respuesta" : "**3 Ω**",
+    "tema" : "Circuitos"
   }
 ]
