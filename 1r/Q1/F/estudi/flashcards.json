@@ -361,5 +361,82 @@
     "repeticiones" : 0,
     "respuesta" : "**3 Ω**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "5A3D0860-71DE-4F87-8104-B687DE68CFB6",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-31",
+    "pregunta" : "Voltage divider: Vin = **6 V**, R1 = **20 kΩ** (top), R2 = **10 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-31T09:00:39Z",
+    "repeticiones" : 0,
+    "respuesta" : "**2 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "489B1734-58FC-4454-B569-632053A8F645",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-31",
+    "pregunta" : "**15 V** across **200 Ω**. Current? Power?",
+    "proxima" : "2026-12-31T09:00:39Z",
+    "repeticiones" : 0,
+    "respuesta" : "**75 mA**; **1.125 W**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "7DA485BB-D325-4974-80BB-EDDFC8D43C46",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-31",
+    "pregunta" : "Period **10 ms**. Frequency?",
+    "proxima" : "2026-12-31T09:00:39Z",
+    "repeticiones" : 0,
+    "respuesta" : "**100 Hz**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "B6F195CE-053F-47FC-A006-D2E3F4A69891",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-31",
+    "pregunta" : "R = **160 Ω**, I = **9 mA**. Voltage across the resistor?",
+    "proxima" : "2026-12-31T09:00:39Z",
+    "repeticiones" : 0,
+    "respuesta" : "**1.44 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F34A7FE8-0526-41F1-A304-14E8F5A4C26F",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-31",
+    "pregunta" : "Voltage divider: Vin = **8 V**, R1 = **1 kΩ** (top), R2 = **1 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-31T09:00:39Z",
+    "repeticiones" : 0,
+    "respuesta" : "**4 V**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "1C67F3A2-299D-464E-A7A9-F877905F26BB",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-31",
+    "pregunta" : "**6 Ω** in parallel with **3 Ω**. Equivalent resistance?",
+    "proxima" : "2026-12-31T09:00:39Z",
+    "repeticiones" : 0,
+    "respuesta" : "**2 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "F02C413D-3571-4293-9CED-0608B9D36A91",
+    "intervalo" : 0,
+    "origen" : "diaria-2026-12-31",
+    "pregunta" : "Voltage divider: Vin = **12 V**, R1 = **5 kΩ** (top), R2 = **10 kΩ** (bottom). Vout?",
+    "proxima" : "2026-12-31T09:00:39Z",
+    "repeticiones" : 0,
+    "respuesta" : "**8 V**",
+    "tema" : "Circuitos"
   }
 ]
