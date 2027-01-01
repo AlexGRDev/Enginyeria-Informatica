@@ -1,4 +1,77 @@
 {
+  "correccion" : {
+    "dominioPorTema" : [
+      {
+        "nota" : 4,
+        "tema" : "Inducció"
+      },
+      {
+        "nota" : 4,
+        "tema" : "Sumatoris"
+      },
+      {
+        "nota" : 0,
+        "tema" : "Conjunts i Relacions"
+      },
+      {
+        "nota" : 0,
+        "tema" : "Funcions"
+      },
+      {
+        "nota" : 1,
+        "tema" : "Demostracions"
+      }
+    ],
+    "notaTotal" : 1.75,
+    "preguntas" : [
+      {
+        "errores" : [
+          {
+            "descripcion" : "The H.I. is not written as a full proposition with its domain, and the T.I. is not stated before the proof.",
+            "patron" : "H.I. y T.I. mal formuladas",
+            "refuerzo" : "Plantilla: H.I. = l'enunciat amb n−1 al lloc de n; T.I. = l'enunciat amb n; especifica sempre n > 1.",
+            "tema" : "Inducció"
+          },
+          {
+            "descripcion" : "No explicit separation of the last term and no step marked 'H.I.' on the $\\le$ in the chain.",
+            "patron" : "no separa el último sumando ni aplica la H.I.",
+            "refuerzo" : "Esquema fix: separa l'últim terme, aplica la H.I. (marca-ho amb H.I. sobre ≤), i redueix la desigualtat restant a una de certa.",
+            "tema" : "Inducció"
+          }
+        ],
+        "feedback" : "Criteria applied: induction proof graded per step, with every step needing a justification.\n- Base case: 0.5\/0.5. You evaluate both sides, $\\sum_{k=1}^{1}\\frac1{k^2}=1$ and $2-\\frac11=1$, and conclude $1\\le1$.\n- H.I. and T.I.: 0.5\/1.25. You write the hypothesis with a generic $k$ (I read it as \"H.I.: $n=k$\") and aim at $k+1$, which is equivalent to the $n-1$ \/ $n$ formulation. But the H.I. is not written out as a full proposition with its domain, and the T.I. only appears as the boxed result at the end, not as the goal before the proof. Missing domain: -0.4. T.I. not stated as the objective up front: -0.35.\n- Separating the last summand: 0.25\/0.5. The step $\\sum_{k=1}^{k+1}=\\sum_{k=1}^{k}+\\frac1{(k+1)^2}$ is never written. Only the term $\\frac1{(k+1)^2}$ shows up in the remaining inequality: -0.25.\n- Applying the H.I. and saying where: 0\/0.5. There is no chain $\\sum\\le 2-\\frac1k+\\frac1{(k+1)^2}$ with \"H.I.\" marked on the $\\le$. The criterion gives -0.25 for applying it without marking it. I give 0 because the application is not visible at all.\n- Reduction to a true inequality: 0.5\/1. You correctly reduce the proof to $\\frac1{(k+1)^2}\\le\\frac1k-\\frac1{k+1}=\\frac1{k(k+1)}$ and clear denominators. The written algebra (something like $(k+1)(k+1-1)$, $k^2+2k+1$, $2(k^2+1)$) is hard to follow. The justification that the product you multiply by is positive is missing, and one line looks wrong. Unjustified steps: -0.25 each, twice.\n- Conclusion: 0.25\/0.25. You box $\\sum\\le2-\\frac1{k+1}$.\nTotal 1.75\/4. An induction proof needs the H.I. and T.I. written out and the point of use marked. Here that is only partly done, so it is incomplete and losing points is consistent with the official criteria.",
+        "id" : "P1",
+        "puntosObtenidos" : 1.75
+      },
+      {
+        "errores" : [
+          {
+            "descripcion" : "Blank problem on well-defined functions and an equivalence relation on $\\mathcal{P}(A)$ with its classes, quotient set and partition.",
+            "patron" : "no sabe abordar Conjunts i Relacions",
+            "refuerzo" : "Una partición tiene subconjuntos no vacíos, disjuntos dos a dos, con unión $A$. Las clases cumplen las tres. La unión es $A$ por doble inclusión con $x$ genérico.",
+            "tema" : "Funcions"
+          }
+        ],
+        "feedback" : "Blank, 0\/3. Part 1 needs existence and uniqueness checked for each rule, and a counterexample when one fails ($f(2)=\\frac32\\notin\\mathbb Z$; $\\frac12=\\frac24$ gives $g=3$ and $g=6$). Part 2 needs reflexive, symmetric and transitive for $R$, the four classes, the quotient set, and the partition check.",
+        "id" : "P2",
+        "puntosObtenidos" : 0
+      },
+      {
+        "errores" : [
+          {
+            "descripcion" : "Blank problem on set identities: proof by implications and double inclusion, plus a counterexample.",
+            "patron" : "no sabe abordar Conjunts i Relacions",
+            "refuerzo" : "Practica 5 igualtats de conjunts amb l'esquema 'sigui x ∈ X qualsevol' + definicions de ∪, ∩ i ⊆ (exàmens 2021-2022 de EXAMFM.pdf). Per a relacions: escriu les tres propietats amb la definició i calcula les classes una a una.",
+            "tema" : "Conjunts i Relacions"
+          }
+        ],
+        "feedback" : "Blank, 0\/3. Part 1 needs two implications: reduction to absurdity for $\\Rightarrow$ with the case split, and double inclusion for $\\Leftarrow$. Part 2 needs the inclusion $A-(B\\cup C)\\subseteq(A-B)\\cup(A-C)$ proved with a generic $x$. It also needs a counterexample such as $A=B=\\{1\\}$, $C=\\emptyset$ for the reverse.",
+        "id" : "P3",
+        "puntosObtenidos" : 0
+      }
+    ],
+    "resumen" : "Only P1 was attempted: 1.75\/4. Its base case is correct and the reduction to a final inequality is on the right track. The proof is incomplete by the official criteria. The H.I. and T.I. are not stated as propositions with their domain. The last summand is never separated explicitly. The H.I. is not marked where it is used. The algebra at the end is hard to follow and not justified step by step. P2 and P3 are blank, so 0\/6. Final total 1.75\/10. The blank problems are the main gap: one is on functions and relations, the other on set proofs. They are the core of the exam and worth 60%."
+  },
   "diagnostico" : false,
   "examen" : {
     "duracionMinutos" : 135,
@@ -69,6 +142,7 @@
   "minutos" : 9,
   "modo" : "estilo",
   "notaAntes" : 0.46316836772373604,
+  "notaDespues" : 0.664128362115925,
   "pizarras" : {
     "P1" : [
       "estudi\/simulacres\/2027-01-01-01B78234\/P1-1.png"
