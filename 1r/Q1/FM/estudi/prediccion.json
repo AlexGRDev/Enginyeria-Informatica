@@ -7,47 +7,591 @@
       "orden" : 200260,
       "temas" : [
         {
+          "tema" : "Lògica",
+          "tipo" : "syntactic equivalence of propositional formulas (no truth tables), 20-21 Q1 P1"
+        },
+        {
           "tema" : "Demostracions",
-          "tipo" : "demostración de equivalencia o implicación (paridad, desigualdades, racionales) con método explícito: contrarrecíproco, reducción al absurdo o disyunción en el consecuente"
+          "tipo" : "reductio ad absurdum, rational\/irrational quotient, plus counterexample"
         },
         {
           "tema" : "Inducció",
-          "tipo" : "inducción simple sobre desigualdad, múltiplo o fórmula (H.I. y T.I. explícitas, separando último término o factor)"
-        },
-        {
-          "tema" : "Sumatoris",
-          "tipo" : "inducción con sumatorio o productorio como enunciado, separando el último término y aplicando la H.I."
+          "tipo" : "inequality 2^(n-1) >= n"
         },
         {
           "tema" : "Conjunts i Relacions",
-          "tipo" : "igualdad o inclusión de conjuntos (⇔, ∪, ∩, −, ×) por doble inclusión con x genérico, o relación de equivalencia: probar reflexiva, simétrica, transitiva, calcular clases y conjunto cociente"
-        }
-      ]
-    },
-    {
-      "duracionMinutos" : 0,
-      "ejercicios" : 3,
-      "fuente" : "material\/EXAMFM.pdf",
-      "orden" : 0,
-      "temas" : [
+          "tipo" : "relation on Z via gcd: reflexive, symmetric, not transitive (counterexample)"
+        },
         {
-          "tema" : "Demostracions",
-          "tipo" : "demostración de equivalencia o implicación (paridad, desigualdades, racionales) con método explícito: contrarrecíproco, reducción al absurdo o disyunción en el consecuente"
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd and Gauss lemma"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "set identity by generic element, (B∪A)-A = B-A"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "composition on power set, not injective nor surjective"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "linear condition solved in Z_n"
         },
         {
           "tema" : "Inducció",
-          "tipo" : "inducción simple sobre desigualdad, múltiplo o fórmula (H.I. y T.I. explícitas, separando último término o factor)"
+          "tipo" : "alternating sum formula"
         },
         {
           "tema" : "Sumatoris",
-          "tipo" : "inducción con sumatorio o productorio como enunciado, separando el último término y aplicando la H.I."
+          "tipo" : "alternating sum with (-1)^(k-1)k^2"
         },
         {
           "tema" : "Conjunts i Relacions",
-          "tipo" : "igualdad o inclusión de conjuntos (⇔, ∪, ∩, −, ×) por doble inclusión con x genérico, o relación de equivalencia: probar reflexiva, simétrica, transitiva, calcular clases y conjunto cociente"
+          "tipo" : "equivalence classes of non-related elements are disjoint (contrapositive)"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "injective but not surjective composed map"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "linear Diophantine equation, Bézout, smallest solution above a bound"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "reductio ad absurd by cases, parity of a+b and b+c"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "product formula prod(1-1\/i^2)"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A-B = B-A iff A=B (contrapositive, cases)"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "equivalence relation on product A×(R-{0}), classes and quotient"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "well-defined, bijective, inverse function"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "primes dividing a+b and a-b, gcd with parity"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "divisibility by 33 using residues in Z_11"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "inequality 3^n < (n+2)!"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A∪B = A-B iff B=∅ (⇐ direct, ⇒ absurd)"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd via Euclid theorem, value 1 or 5"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "system of two linear congruences, largest negative solution"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "contrapositive and absurd for inequality on reals"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "product inequality prod (2i-1)\/2i >= 1\/2n"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A⊆B iff C-B⊆C-A, one implication true and one false (counterexample)"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "equivalence relation on N×N via max, classes and quotient"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "injectivity\/surjectivity with floor function, two composition identities"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd(p^2+q^2, pq)=1 for distinct primes"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "system with Diophantine equation, nonnegative integer solutions"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "system of equations in Z_25 with inverse"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "sum of factorials of form 90k+63"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "sum of i! in induction"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "preimage inclusion, counterexample, converse if surjective"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "divisibility by 43 in Z_43 and Fermat a^37 ≡ a mod 133"
+        },
+        {
+          "tema" : "Lògica",
+          "tipo" : "quantified statements with →, ←, ↔: which are true\/false"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "proving\/refuting quantified statements (squaring, counterexample)"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "Fibonacci sum of squares F1²+...+Fn² = Fn·Fn+1"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "equivalence relation |x-3|=|y-3| on Z, classes and quotient"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "affine map a·x+b on Z_17 bijective and its inverse"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "inverse modulo 17"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "linearity a | bd+c, a | b^2 and gcd of polynomials by Euclid"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "system of three congruences with solutions in an interval"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "strict product inequality prod (2i-1)\/2i > 1\/2n"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A⊆C from A∩B^c⊆C and C^c∩B=∅, proof by cases"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "bijectivity of mx+b over Z, R and Z→R"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "integrality hypothesis implies gcd(a,b) ≤ sqrt(a+b)"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "equivalence of four parity statements (chain, contrapositive)"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "harmonic sum bound sum 1\/i <= (n+1)\/2"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "harmonic sum in induction"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "(A-B)∪(B-A)=∅ iff A=B (direct and contrapositive)"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "composition g∘f=Id, f∘g≠Id and injectivity\/surjectivity of g (defined by parity)"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "coprime 2n+1 and n, Bézout, Diophantine solution"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "base 8 digit sum congruent mod 7"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "equivalence relation on A×A (odd entries), classes and quotient"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "composition on P(Z) with x-{1,2} and x∪{1,2}, injectivity\/surjectivity"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "Fibonacci gcd(F_{n-1},F_n)=1"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd with Euclid in Fibonacci induction"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "a^17 ≡ a mod 85 by Fermat and property IV"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "equivalence n+1 multiple of 3 and n^2-n+3 not multiple of 3 (cases, contrapositive)"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "Fibonacci sum F0+...+Fn = F_{n+2}-1"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "Fibonacci partial sums"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "equivalence relation on N×N with y'-y=3(x-x'), classes"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "g∘f=Id and f∘g≠Id"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "linearity: c|a^2+1 and c|b-1 implies c|a^2b+1"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "system of three linear congruences"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A×B=A×C iff A=∅ or B=C"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "Möbius function well-defined, f∘f, bijective, inverse"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd(a^3+1,a^2+1) by Euclid with parity"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "linear system in Z_12"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "inequalities on reals: contrapositive, absurd, consequent disjunction (three proofs)"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "product inequality prod (2i+1)\/2i < 2n"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A×B=A×C iff A=∅ or B=C"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "equivalence relation x=y or x+y=4 on Z, classes, quotient"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "well-defined, bijective, inverse of 1\/(x^2-1)"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd(2^{3n}+1, 2^{2n}+1) by repeated Euclid"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "sum identity with factorials and powers of 2"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "sum (i-1)i!\/2^{i+1}"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "(A-B)∪C ⊆ (A∪C)-B iff B∩C=∅ (⇒ absurd, ⇐ direct by cases)"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "f(x)=x\/(x-1) well-defined, f∘f=Id, bijective"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "n^6 ≡ n^2 mod 15, Fermat and property IV"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "a+b+c+d=1 implies a parity condition (contrapositive, absurd, consequent disjunction)"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "sum 1\/(3k+2) <= n\/5 + 1\/2"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "sum 1\/(3k+2) bound"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "(A-B)∪C = A-(B∪C) iff C=∅"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "injectivity, surjectivity and composition of piecewise maps on Z"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "coprimality of p^3-q^3 and p^2q^4, gcd and lcm of primes expressions"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "system of three linear congruences"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "sum 1\/(3k+2) <= n\/5 + 1\/2"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "sum 1\/(3k+2) bound"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "relation |x|=|y| on P(B), classes, quotient, counting classes"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "linearity and gcd(a^2+1,a^4+1)"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "bijectivity, injectivity, surjectivity of affine maps on Z_10"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "affine maps on Z_10, inverses"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "parity iff a+b even and direct proof using it (definitions only)"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "sum 1\/(k^2+k+1) <= 5\/6 - 1\/(n+1)"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "sum 1\/(k^2+k+1) bound"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "equivalence relation x1x2y1y2>0 on (R-{0})², classes, quotient"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "g∘f for piecewise maps, injective, not surjective"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "a,b coprime iff a,c coprime given a^2+b^3=c^4 (contrapositive, primes)"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "remainder of 123^1235 mod 30, Fermat and property IV"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "sum (2i-1)\/(2^i i!) = 1 - 1\/(2^n n!)"
+        },
+        {
+          "tema" : "Sumatoris",
+          "tipo" : "sum with factorials"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A×B ⊆ C×D iff A=∅ or B=∅ or (A⊆C and B⊆D)"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "piecewise map well-defined, injective, surjective on Z and N"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "remainder of 5555^2222 mod 42"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "equivalence of three inequalities on reals, direct proofs"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "divisibility: 7^(2n+1)+6^(n+2) multiple of 43"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "multiples of 43 in induction"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "(A∩B)∪C ⊆ A∩(B∪C) iff C⊆A"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "piecewise map injective, not surjective"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd(3^{2n}-1, 3^{3n}+1) by Euclid"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "a^15 ≡ a^3 mod 455 by Fermat and property IV"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "Fibonacci gcd(F_n,F_{n+1})=1"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd and Euclid in Fibonacci induction"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "relation min(x,5)=min(y,5) on N, classes, quotient"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "Möbius f(x)=x\/(x-1) well-defined, f∘f=Id, bijective"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "system of three linear congruences"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "irrational x iff x\/(x+1) irrational, contrapositive using definition of rational"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "product inequality prod (i+1\/2)\/(i+1\/3) <= (n+3)\/2"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "inclusion between A∪(B-C) and (A∪B)-C plus counterexample for the converse"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "injective\/surjective piecewise map on Z"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "classes of relation f(x)=f(y)"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd(a^2-a-1,a+1)=1 and divisibility solutions"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "polynomial with integer root parity, arithmetic in Z_2"
+        },
+        {
+          "tema" : "Demostracions",
+          "tipo" : "deduction by reductio ad absurdum with cases on parity"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "Fibonacci golden ratio identity phi^n = Fn\/phi + F_{n+1}"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "composition of maps on P(A) with ∩ and ∪, injectivity\/surjectivity"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "power set maps with intersection and union"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "a^3+7b^3+49c=0 implies multiples of 7 (Euclid lemma, descent)"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "linear system in Z_9"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "remainder of 158^1235 mod 60"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "divisibility: 7^(2n+1)+6^(n+2) multiple of 43"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "multiples of 43 in induction"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "relation x=2^n y on subset of Z, classes, quotient"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "(A-B)∪C ⊆ A-(B∪C) iff C=∅ (⇒ absurd)"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "f(x,y)=(x+y,x-y) injective, not surjective, preimage"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd(a+5, a^2+7a+5) and integer solutions of divisibility"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "remainder of 243^237 mod 42"
+        },
+        {
+          "tema" : "Inducció",
+          "tipo" : "product inequality prod (2i+5)\/(2i+4) <= (n+5)\/4"
+        },
+        {
+          "tema" : "Conjunts i Relacions",
+          "tipo" : "A∩C⊆B∩C and A∪C⊆B∪C implies A⊆B, converse"
+        },
+        {
+          "tema" : "Funcions",
+          "tipo" : "f(x)=gcd(x,20) not bijective, f∘f=f"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "gcd properties for f(x)=gcd(x,20)"
+        },
+        {
+          "tema" : "Congruències",
+          "tipo" : "divisibility by 19 using Z_19, then by 57"
+        },
+        {
+          "tema" : "Divisibilitat",
+          "tipo" : "multiple of 57 derived from multiple of 19"
         }
       ]
     }
   ],
-  "fecha" : "2026-10-26T17:56:45Z"
+  "fecha" : "2027-01-01T12:39:24Z"
 }
