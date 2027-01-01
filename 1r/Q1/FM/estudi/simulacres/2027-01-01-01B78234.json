@@ -1,0 +1,80 @@
+{
+  "diagnostico" : false,
+  "examen" : {
+    "duracionMinutos" : 135,
+    "preguntas" : [
+      {
+        "criterios" : "Total 4 p. Corrected as a proof: every step needs its justification.\n- Base case, correctly evaluated on both sides ($1 \\le 1$): 0.5 p. Not checking both sides: -0.25.\n- H.I. correctly formulated, i.e. the statement with $n-1$ in place of $n$, as a proposition, and stating $n>1$: 0.75 p. If the H.I. is written with $n+1$, or is not a proposition, or $n>1$ is missing: lose the whole 0.75 (incomplete proof).\n- T.I. equal to the statement for $n$: 0.5 p. If it does not match the statement: lose it.\n- Separating the last summand $\\frac{1}{n^2}$ correctly (index and limits of the sum read correctly): 0.5 p. Misreading the summation (e.g. powers of $k$ instead of $1\/k^2$): lose it.\n- Applying the H.I. and saying where: 0.5 p. If the H.I. is applied without marking it: -0.25.\n- Reducing the remaining inequality to a true one (including the justification that $n^2(n-1)>0$ when multiplying): 1 p. Each unjustified step: -0.25. Each false arithmetic equality: -0.25.\n- Conclusion chaining the inequalities: 0.25 p.\nChecking particular cases ($n=2,3,\\dots$) instead of a generic $n$ in the inductive step: the step scores 0. A proof without H.I. and T.I. explicitly stated is considered incomplete and cannot exceed 2 p.",
+        "ejercicio" : 1,
+        "enunciado" : "Problem 1 [4 p.]\n\nProve by induction that for all $n \\ge 1$:\n$$\\sum_{k=1}^{n} \\frac{1}{k^2} \\le 2 - \\frac{1}{n}.$$\nState what the induction hypothesis and the induction thesis (what has to be proved) are, justify all the steps, and indicate clearly where you use the induction hypothesis.",
+        "fuente" : "H.I. y T.I. mal formuladas (Inducció); lectura errónea de la notación de sumatorio (Sumatoris); errores aritméticos básicos (Inducció)",
+        "id" : "P1",
+        "opciones" : [
+
+        ],
+        "pagina" : 0,
+        "pdf" : "",
+        "puntos" : 4,
+        "solucionReferencia" : "Base case. $n=1$: $\\sum_{k=1}^{1} \\frac{1}{k^2} = 1$ and $2 - \\frac{1}{1} = 1$, so $1 \\le 1$ holds.\n\nInductive step. Let $n > 1$.\n- Induction hypothesis (H.I.): $\\sum_{k=1}^{n-1} \\frac{1}{k^2} \\le 2 - \\frac{1}{n-1}$.\n- Induction thesis (T.I.): $\\sum_{k=1}^{n} \\frac{1}{k^2} \\le 2 - \\frac{1}{n}$.\n\nProof of the thesis using the hypothesis:\n$$\\sum_{k=1}^{n} \\frac{1}{k^2} \\overset{\\text{sep. last term}}{=} \\sum_{k=1}^{n-1} \\frac{1}{k^2} + \\frac{1}{n^2} \\overset{\\text{H.I.}}{\\le} 2 - \\frac{1}{n-1} + \\frac{1}{n^2}.$$\nThe last inequality comes from adding $\\frac{1}{n^2}$ to both sides of the H.I.\n\nIt remains to see that $2 - \\frac{1}{n-1} + \\frac{1}{n^2} \\le 2 - \\frac{1}{n}$. Indeed:\n$$2 - \\frac{1}{n-1} + \\frac{1}{n^2} \\le 2 - \\frac{1}{n} \\iff \\frac{1}{n^2} \\le \\frac{1}{n-1} - \\frac{1}{n} = \\frac{1}{n(n-1)} \\iff n-1 \\le n,$$\nwhere in the last step we multiply both sides by $n^2(n-1)$, which is positive because $n>1$. Since $n-1 \\le n$ is obviously true, the inequality holds, and chaining everything gives $\\sum_{k=1}^{n} \\frac{1}{k^2} \\le 2 - \\frac{1}{n}$. $\\square$",
+        "tema" : "Inducció",
+        "tipo" : "desarrollo"
+      },
+      {
+        "criterios" : "Total 3 p.\nPart 1 (1.5 p., 0.5 p. per rule):\n- (i): 0.5 p. Saying 'not a function' without saying that existence fails and giving $f(2)=3\/2\\notin\\mathbb{Z}$ (or any even $x$): 0.15 p only.\n- (ii): 0.5 p. Must say uniqueness fails and give the two representations of $\\frac12$. Only saying 'not well defined': 0.15 p.\n- (iii): 0.5 p. 0.2 p for existence ($x-2\\ne0$), 0.3 p for the proof that $h(x)\\ne 1$. Not checking the codomain: -0.3.\nPart 2 (1.5 p.):\n- (a) 0.5 p: 0.15 per property plus 0.05 for naming the three; each property without justification of the step: -0.1.\n- (b) 0.5 p: 0.1 per class, 0.1 for arguing there are no more classes. A class with a wrong element: -0.1 per class.\n- (c) 0.5 p: quotient set correctly written 0.2 p (writing elements of $\\mathcal{P}(A)$ instead of classes: -0.1); partition check (non-empty, disjoint, union) 0.3 p, 0.1 each.\nUsing only particular examples to prove equivalence or partition properties: that item scores 0. Each false arithmetic equality: -0.1.",
+        "ejercicio" : 2,
+        "enunciado" : "Problem 2 [3 p.]\n\n1. [1.5 p.] For each of the following rules, decide whether it defines a function between the indicated sets. If it does, prove that it is well defined. If it does not, say exactly which condition fails and justify it.\n   (i) $f:\\mathbb{Z}\\to\\mathbb{Z}$, $f(x)=\\dfrac{x+1}{2}$.\n   (ii) $g:\\mathbb{Q}\\to\\mathbb{Z}$, $g\\!\\left(\\dfrac{a}{b}\\right)=a+b$, where $a,b\\in\\mathbb{Z}$, $b\\neq 0$.\n   (iii) $h:\\mathbb{R}-\\{2\\}\\to\\mathbb{R}-\\{1\\}$, $h(x)=\\dfrac{x}{x-2}$.\n\n2. [1.5 p.] Let $A=\\{1,2,3,4\\}$ and $B=\\{1,2\\}$. On the set $\\mathcal{P}(A)$ of subsets of $A$ define the relation\n$$x\\,R\\,y \\iff x\\cap B = y\\cap B.$$\n   (a) Prove that $R$ is an equivalence relation.\n   (b) Compute all the equivalence classes.\n   (c) Give the quotient set $\\mathcal{P}(A)\/R$ and prove that its classes form a partition of $\\mathcal{P}(A)$.\n\nJustify all the steps.",
+        "fuente" : "no sabe abordar Conjunts i Relacions (Funcions); no conoce las condiciones de función (Funcions)",
+        "id" : "P2",
+        "opciones" : [
+
+        ],
+        "pagina" : 0,
+        "pdf" : "",
+        "puntos" : 3,
+        "solucionReferencia" : "1. A function $f:X\\to Y$ needs: (existence) every $x\\in X$ has an image $f(x)$ in $Y$, and (uniqueness) that image is a single element.\n(i) Not a function. Existence fails: $f(2)=\\frac{3}{2}\\notin\\mathbb{Z}$, so $2$ has no image in the codomain $\\mathbb{Z}$ (the same happens for every even $x$).\n(ii) Not a function. Uniqueness fails: $\\frac12=\\frac24$, but using the representation $a=1,b=2$ we get $g=3$ and using $a=2,b=4$ we get $g=6$. The same element of $\\mathbb{Q}$ gets two different values.\n(iii) It is a function. For $x\\neq 2$, $x-2\\neq 0$, so $h(x)$ exists and is a unique real number (a formula evaluated at one point). It lies in $\\mathbb{R}-\\{1\\}$: by contradiction, if $\\frac{x}{x-2}=1$ then $x=x-2$, i.e. $0=-2$, absurd.\n\n2. (a) Reflexive: for every $x\\in\\mathcal{P}(A)$, $x\\cap B=x\\cap B$, so $xRx$. Symmetric: $xRy \\Rightarrow x\\cap B=y\\cap B \\Rightarrow y\\cap B=x\\cap B \\Rightarrow yRx$. Transitive: $xRy\\wedge yRz \\Rightarrow x\\cap B=y\\cap B \\wedge y\\cap B=z\\cap B \\Rightarrow x\\cap B=z\\cap B \\Rightarrow xRz$.\n(b) $\\overline{x}=\\{y\\in\\mathcal{P}(A)\\mid y\\cap\\{1,2\\}=x\\cap\\{1,2\\}\\}$. So:\n- $\\overline{\\emptyset}=\\{\\emptyset,\\{3\\},\\{4\\},\\{3,4\\}\\}$.\n- $\\overline{\\{1\\}}=\\{\\{1\\},\\{1,3\\},\\{1,4\\},\\{1,3,4\\}\\}$.\n- $\\overline{\\{2\\}}=\\{\\{2\\},\\{2,3\\},\\{2,4\\},\\{2,3,4\\}\\}$.\n- $\\overline{\\{1,2\\}}=\\{\\{1,2\\},\\{1,2,3\\},\\{1,2,4\\},\\{1,2,3,4\\}\\}$.\nThere are no more classes: every subset $y$ has $y\\cap B\\in\\{\\emptyset,\\{1\\},\\{2\\},\\{1,2\\}\\}$, so it lies in one of these four (also $4+4+4+4=16=|\\mathcal{P}(A)|$).\n(c) $\\mathcal{P}(A)\/R=\\{\\overline{\\emptyset},\\overline{\\{1\\}},\\overline{\\{2\\}},\\overline{\\{1,2\\}}\\}$. Partition: the four classes are non-empty (each contains its representative), pairwise disjoint (two subsets with different intersection with $B$ cannot lie in the same class; equivalently, non-related elements have disjoint classes), and their union is $\\mathcal{P}(A)$ (every $y$ belongs to its own class $\\overline{y}$, which is one of the four).",
+        "tema" : "Funcions",
+        "tipo" : "desarrollo"
+      },
+      {
+        "criterios" : "Total 3 p.\nPart 1 (1.5 p.):\n- Stating the plan (two implications and the method used in each): 0.2 p. Not stating the method: -0.2.\n- $\\Rightarrow$: 0.6 p. Supposition of the negation 0.15 p; taking $x$ in the triple intersection 0.15 p; the two cases with their contradictions 0.3 p (0.15 each). Reaching a contradiction in only one case: lose 0.15.\n- $\\Leftarrow$: 0.7 p. Inclusion $\\subseteq$ 0.2 p; inclusion $\\supseteq$ 0.5 p (taking a generic $x\\in A$ 0.1, case split on $x\\in B$ 0.1, use of the hypothesis to get $x\\notin C$ 0.2, conclusion 0.1).\nPart 2 (1.5 p.):\n- Answer 'false' with both parts: 0.1 p.\n- Proof of $A-(B\\cup C)\\subseteq(A-B)\\cup(A-C)$ with generic $x$: 0.7 p; each step without the property or definition used (def. of $-$ and $\\cup$, De Morgan, $p\\to p\\vee q$): -0.15.\n- Counterexample for the other inclusion: 0.7 p (valid sets 0.2, both sets computed correctly 0.3, explicit conclusion that one is not contained in the other 0.2).\nUsing examples to prove a universal statement: that item scores 0. Proving only one inclusion of the double inclusion in part 1: at most half the item. Confusing $A-B$ with $B-A$ or $\\subseteq$ with $\\in$: -0.15 each time.",
+        "ejercicio" : 3,
+        "enunciado" : "Problem 3 [3 p.]\n\nLet $A,B,C$ be arbitrary sets.\n\n1. [1.5 p.] Prove that\n$$(A-B)\\cup(A-C)=A \\iff A\\cap B\\cap C=\\emptyset.$$\n2. [1.5 p.] Is it true that $(A-B)\\cup(A-C)=A-(B\\cup C)$? Prove the inclusion that always holds between these two sets, and show by a counterexample that the other one does not hold in general.\n\nState the proof method you use in each case and justify all the steps.",
+        "fuente" : "no sabe abordar Conjunts i Relacions (Conjunts i Relacions)",
+        "id" : "P3",
+        "opciones" : [
+
+        ],
+        "pagina" : 0,
+        "pdf" : "",
+        "puntos" : 3,
+        "solucionReferencia" : "1. We prove two implications.\n$\\Rightarrow)$ By reduction to absurdity. Suppose $(A-B)\\cup(A-C)=A$ and $A\\cap B\\cap C\\neq\\emptyset$. Then there is $x$ with $x\\in A$, $x\\in B$, $x\\in C$. Since $x\\in A=(A-B)\\cup(A-C)$, we have $x\\in A-B$ or $x\\in A-C$. In the first case $x\\notin B$, contradicting $x\\in B$. In the second case $x\\notin C$, contradicting $x\\in C$. Contradiction in both cases.\n$\\Leftarrow)$ Hypothesis: $A\\cap B\\cap C=\\emptyset$. Direct proof by double inclusion.\n$\\subseteq$: let $x\\in(A-B)\\cup(A-C)$. Then $x\\in A-B$ or $x\\in A-C$, and in both cases $x\\in A$ (definition of $-$).\n$\\supseteq$: let $x\\in A$. Cases: if $x\\notin B$, then $x\\in A-B\\subseteq(A-B)\\cup(A-C)$. If $x\\in B$, then $x\\notin C$, because otherwise $x\\in A\\cap B\\cap C=\\emptyset$, absurd; so $x\\in A-C$ and hence $x\\in(A-B)\\cup(A-C)$.\n\n2. The equality is false in general. The inclusion $A-(B\\cup C)\\subseteq(A-B)\\cup(A-C)$ always holds: let $x\\in A-(B\\cup C)$. Then $x\\in A\\wedge x\\notin B\\cup C$, and by De Morgan $x\\in A\\wedge x\\notin B\\wedge x\\notin C$. From $x\\in A\\wedge x\\notin B$ we get $x\\in A-B$, and then $x\\in(A-B)\\cup(A-C)$ (since $p\\to p\\vee q$).\nThe reverse inclusion fails. Counterexample: $A=B=\\{1\\}$, $C=\\emptyset$. Then $(A-B)\\cup(A-C)=\\emptyset\\cup\\{1\\}=\\{1\\}$, while $A-(B\\cup C)=\\{1\\}-\\{1\\}=\\emptyset$. Since $\\{1\\}\\not\\subseteq\\emptyset$, the sets are different.",
+        "tema" : "Conjunts i Relacions",
+        "tipo" : "desarrollo"
+      }
+    ],
+    "titulo" : "Mis errores · Final FM (mock): induction, functions and relations, set proofs"
+  },
+  "fecha" : "2027-01-01T12:55:39Z",
+  "fuentes" : [
+    "material\/examenes\/22-23-Q1-1-parcial.pdf",
+    "material\/raco\/Examens_FM_(78).pdf",
+    "material\/EXAMFM.pdf",
+    "material\/raco\/Examens_FM_(79).pdf",
+    "material\/examenes\/21-22-Q1-1-parcial.pdf",
+    "material\/examenes\/20-21-Q1-1-parcial.pdf",
+    "material\/examenes\/20-21-Q1-2-parcial.pdf",
+    "material\/examenes\/21-22-Q1-2-parcial.pdf"
+  ],
+  "id" : "01B78234-A1D4-4D5B-83E5-CBBF8C1AD3AB",
+  "minutos" : 9,
+  "modo" : "estilo",
+  "notaAntes" : 0.46316836772373604,
+  "pizarras" : {
+    "P1" : [
+      "estudi\/simulacres\/2027-01-01-01B78234\/P1-1.png"
+    ]
+  },
+  "respuestas" : {
+
+  }
+}
