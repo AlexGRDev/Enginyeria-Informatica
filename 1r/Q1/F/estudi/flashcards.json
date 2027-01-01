@@ -438,5 +438,60 @@
     "repeticiones" : 0,
     "respuesta" : "**8 V**",
     "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "69B33284-B5A0-4B7A-AA35-88DC863F6407",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-01",
+    "pregunta" : "R = **110 Ω**, I = **6 mA**. Voltage across the resistor?",
+    "proxima" : "2027-01-01T12:13:35Z",
+    "repeticiones" : 0,
+    "respuesta" : "**0.66 V**",
+    "tema" : "Ohm"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "ADB7D885-3D76-4E71-A7EB-7D4142D57543",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-01",
+    "pregunta" : "Series resistors: **80 Ω**, **20 Ω** and **40 Ω**. Total?",
+    "proxima" : "2027-01-01T12:13:35Z",
+    "repeticiones" : 0,
+    "respuesta" : "**140 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "86A3760B-0ABE-4FFE-86A8-26B48E71F028",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-01",
+    "pregunta" : "**30 Ω** in parallel with **15 Ω**. Equivalent resistance?",
+    "proxima" : "2027-01-01T12:13:35Z",
+    "repeticiones" : 0,
+    "respuesta" : "**10 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "52D436E0-80B7-4C4E-A826-79EC8C06E17C",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-01",
+    "pregunta" : "Series resistors: **70 Ω**, **40 Ω** and **60 Ω**. Total?",
+    "proxima" : "2027-01-01T12:13:35Z",
+    "repeticiones" : 0,
+    "respuesta" : "**170 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "EB16B26E-2D36-4C00-A8BA-27B1420B99E5",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-01",
+    "pregunta" : "Frequency **250 Hz**. Period?",
+    "proxima" : "2027-01-01T12:13:35Z",
+    "repeticiones" : 0,
+    "respuesta" : "**4 ms**",
+    "tema" : "Oscilograma"
   }
 ]
