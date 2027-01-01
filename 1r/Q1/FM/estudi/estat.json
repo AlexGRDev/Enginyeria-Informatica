@@ -17,6 +17,12 @@
       "fecha" : "2026-12-15T17:11:43Z",
       "fuente" : "examen-parcial",
       "real" : 0
+    },
+    {
+      "estimado" : 1.3069617797068769,
+      "fecha" : "2027-01-01T13:05:57Z",
+      "fuente" : "estilo",
+      "real" : 1.75
     }
   ],
   "temas" : {
@@ -44,7 +50,7 @@
       ]
     },
     "Demostracions" : {
-      "dominio" : 0.6599519443996588,
+      "dominio" : 0.6599519443996587,
       "evaluaciones" : [
         {
           "evidencia" : "Test diagnóstico FM – Parcial 1 (Lògica, Inducció i Sumatoris, Demostracions i Conjunts): 2,0",
@@ -124,7 +130,7 @@
       ]
     },
     "Sumatoris" : {
-      "dominio" : 1.47500369205349,
+      "dominio" : 1.4750036920534897,
       "evaluaciones" : [
         {
           "evidencia" : "Test diagnóstico FM – Parcial 1 (Lògica, Inducció i Sumatoris, Demostracions i Conjunts): 2,0",

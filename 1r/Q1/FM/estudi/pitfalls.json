@@ -18,7 +18,8 @@
       "La H.I. no és cap proposició ('n+1') i la T.I. no correspon a l'enunciat per a n.",
       "H.I. y T.I. sobre un enunciado que no es el pedido, base en n=0 en vez de n=1, y la H.I. no es el enunciado con n−1 del problema.",
       "La H.I. incluye el último sumando y cota 1\/(n-1); la T.I. tiene una cota inventada 1\/((n-1)(n+2)).",
-      "No formula la H.I. (con $n-1$) ni la tesi (con $n$) y no indica $n>1$; escribe solo «$n\\geq 2$» y un caso concreto."
+      "No formula la H.I. (con $n-1$) ni la tesi (con $n$) y no indica $n>1$; escribe solo «$n\\geq 2$» y un caso concreto.",
+      "The H.I. is not written as a full proposition with its domain, and the T.I. is not stated before the proof."
     ],
     "id" : "9F8702B1-BAA9-4720-8B26-60DD4F5A6B49",
     "patron" : "H.I. y T.I. mal formuladas",
@@ -26,8 +27,8 @@
     "racha" : 0,
     "refuerzo" : "Plantilla: H.I. = l'enunciat amb n−1 al lloc de n; T.I. = l'enunciat amb n; especifica sempre n > 1.",
     "tema" : "Inducció",
-    "ultima" : "2026-12-15T07:10:45Z",
-    "veces" : 4
+    "ultima" : "2027-01-01T13:05:57Z",
+    "veces" : 5
   },
   {
     "descripcion" : "Al pas inductiu substitueix valors concrets (n=3, k=2) en lloc de raonar per a un n genèric.",
@@ -81,7 +82,8 @@
     "ejemplos" : [
       "No sap demostrar una igualtat o inclusió entre conjunts genèrics. Fa servir exemples concrets i mal construïts.",
       "No plantea 'sea x ∈ X cualquiera' ni usa definiciones de −, ∩, ∪, ⊆; escribe igualdades ajenas al enunciado.",
-      "Pregunta en blanco: ni propiedades de la relación de equivalencia ni clases ni conjunto cociente."
+      "Pregunta en blanco: ni propiedades de la relación de equivalencia ni clases ni conjunto cociente.",
+      "Blank problem on set identities: proof by implications and double inclusion, plus a counterexample."
     ],
     "id" : "983A3960-2EBE-4B04-95BD-78B2E153C294",
     "patron" : "no sabe abordar Conjunts i Relacions",
@@ -89,8 +91,8 @@
     "racha" : 0,
     "refuerzo" : "Practica 5 igualtats de conjunts amb l'esquema 'sigui x ∈ X qualsevol' + definicions de ∪, ∩ i ⊆ (exàmens 2021-2022 de EXAMFM.pdf). Per a relacions: escriu les tres propietats amb la definició i calcula les classes una a una.",
     "tema" : "Conjunts i Relacions",
-    "ultima" : "2026-10-27T14:33:15Z",
-    "veces" : 3
+    "ultima" : "2027-01-01T13:05:57Z",
+    "veces" : 4
   },
   {
     "descripcion" : "Per a un ⇔ no separa ⇒ i ⇐ ni diu quin mètode fa servir (directe, contrarecíproc, doble inclusió).",
@@ -150,7 +152,8 @@
     "descripcion" : "No aparece ∑_{k=1}^{n} = ∑_{k=1}^{n-1} + 1\/(n²+n+1) ni el paso con H.I. ni la reducción a 1\/(n²+n+1) ≤ 1\/n-1\/(n+1).",
     "ejemplos" : [
       "No aparece ∑_{k=1}^{n} = ∑_{k=1}^{n-1} + 1\/(n²+n+1) ni el paso con H.I. ni la reducción a 1\/(n²+n+1) ≤ 1\/n-1\/(n+1).",
-      "No separa $(-1)^{n-1}n^2$ del sumatorio ni usa la H.I. en ningún punto."
+      "No separa $(-1)^{n-1}n^2$ del sumatorio ni usa la H.I. en ningún punto.",
+      "No explicit separation of the last term and no step marked 'H.I.' on the $\\le$ in the chain."
     ],
     "id" : "7481E259-E8F5-4129-AB25-28D877E0132F",
     "patron" : "no separa el último sumando ni aplica la H.I.",
@@ -158,8 +161,8 @@
     "racha" : 0,
     "refuerzo" : "Esquema fix: separa l'últim terme, aplica la H.I. (marca-ho amb H.I. sobre ≤), i redueix la desigualtat restant a una de certa.",
     "tema" : "Inducció",
-    "ultima" : "2026-12-15T07:10:45Z",
-    "veces" : 2
+    "ultima" : "2027-01-01T13:05:57Z",
+    "veces" : 3
   },
   {
     "descripcion" : "Blurting: escribió mal «Definición de función»",
@@ -259,7 +262,8 @@
     "ejemplos" : [
       "Blurting: no recordó «Clase de equivalencia $[a]$ y conjunto cociente $A\/R$»",
       "Blurting: no recordó «Propiedades de las clases ($a \\in [a]$, $aRb \\Rightarrow [a]=[b]$, disjuntas si no relacionados)»",
-      "Blurting: no recordó «Partición y $A\/R$ como partición de $A$»"
+      "Blurting: no recordó «Partición y $A\/R$ como partición de $A$»",
+      "Blank problem on well-defined functions and an equivalence relation on $\\mathcal{P}(A)$ with its classes, quotient set and partition."
     ],
     "id" : "7611ECFA-624D-4250-918C-F15EB2566C61",
     "patron" : "no sabe abordar Conjunts i Relacions",
@@ -267,7 +271,7 @@
     "racha" : 0,
     "refuerzo" : "Una partición tiene subconjuntos no vacíos, disjuntos dos a dos, con unión $A$. Las clases cumplen las tres. La unión es $A$ por doble inclusión con $x$ genérico.",
     "tema" : "Funcions",
-    "ultima" : "2026-12-22T08:16:04Z",
-    "veces" : 3
+    "ultima" : "2027-01-01T13:05:57Z",
+    "veces" : 4
   }
 ]
