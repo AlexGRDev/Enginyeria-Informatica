@@ -493,5 +493,49 @@
     "repeticiones" : 0,
     "respuesta" : "**4 ms**",
     "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "2A954D5B-EF39-41BE-B93F-23B59490E309",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-02",
+    "pregunta" : "**30 Ω** in parallel with **6 Ω**. Equivalent resistance?",
+    "proxima" : "2027-01-02T14:27:50Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "152E1A22-39C9-451B-B547-050709F04C18",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-02",
+    "pregunta" : "Frequency **50 Hz**. Period?",
+    "proxima" : "2027-01-02T14:27:50Z",
+    "repeticiones" : 0,
+    "respuesta" : "**20 ms**",
+    "tema" : "Oscilograma"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "FB21B845-16F6-4DC3-86F0-26C53C549679",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-02",
+    "pregunta" : "**10 Ω** in parallel with **10 Ω**. Equivalent resistance?",
+    "proxima" : "2027-01-02T14:27:50Z",
+    "repeticiones" : 0,
+    "respuesta" : "**5 Ω**",
+    "tema" : "Circuitos"
+  },
+  {
+    "ease" : 2.5,
+    "id" : "7DE28E79-B97E-4628-BB5E-404B84A301D1",
+    "intervalo" : 0,
+    "origen" : "diaria-2027-01-02",
+    "pregunta" : "Frequency **100 Hz**. Period?",
+    "proxima" : "2027-01-02T14:27:50Z",
+    "repeticiones" : 0,
+    "respuesta" : "**10 ms**",
+    "tema" : "Oscilograma"
   }
 ]
